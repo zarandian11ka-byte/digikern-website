@@ -176,3 +176,30 @@ html[lang="ka"] h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 .nav a.btn--primary, .nav a.btn--primary:hover { color: var(--white); }
 .badge { align-self: flex-start; }
 .card__img--contain img { padding: 20px; }
+
+/* Product card actions */
+.btn--sm { padding: 9px 16px; font-size: .88rem; }
+.card__fit { color: var(--blue-dark) !important; font-size: .88rem !important; margin-top: 10px !important; padding-left: 22px; position: relative; }
+.card__fit::before { content: ""; position: absolute; left: 0; top: 3px; width: 15px; height: 15px; border-radius: 50%; background: var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center/10px no-repeat; }
+.card__actions { margin-top: auto; padding-top: 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.card__ext { font-size: .85rem; color: var(--text-muted); font-weight: 500; }
+.card__ext:hover { color: var(--blue); }
+.helpbar { margin-top: 32px; border: 1px dashed var(--blue); background: var(--blue-tint); border-radius: var(--radius); padding: 22px 28px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.helpbar p { margin: 0; font-weight: 500; max-width: 720px; }
+
+/* Use cases */
+.usecase { background: var(--white); border: 1px solid var(--blue-line); border-radius: var(--radius); padding: 26px; display: flex; flex-direction: column; }
+.usecase__top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.usecase__top .badge { margin: 0; }
+.usecase__sector { font-size: .8rem; color: var(--text-muted); font-weight: 500; }
+.usecase dl { margin: 6px 0 0; display: grid; gap: 4px; }
+.usecase dt { font-size: .78rem; font-weight: 700; color: var(--blue); letter-spacing: .04em; margin-top: 10px; }
+.usecase dd { margin: 0; color: var(--text-muted); font-size: .94rem; }
+
+/* Form */
+.form__submit { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.form__note { font-size: .85rem; color: var(--text-muted); }
+.form input::placeholder, .form textarea::placeholder { color: #93A3AB; }
+
+@media (max-width: 860px) { .helpbar { flex-direction: column; align-items: flex-start; } }
+.btn { white-space: nowrap; }
