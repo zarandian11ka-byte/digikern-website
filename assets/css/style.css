@@ -239,3 +239,18 @@ html[lang="ka"] h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 .nav { gap: 22px; }
 .nav a { white-space: nowrap; font-size: .92rem; }
 @media (max-width: 1280px) and (min-width: 861px) { .nav { gap: 16px; } .nav > .btn { display: none; } .header__logo img { height: 34px; } }
+.hero__img { position: relative; }
+.hero__flag { position: absolute; left: 16px; bottom: 16px; width: 72px; height: 48px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+@media (max-width: 560px) { .hero__flag { width: 54px; height: 36px; left: 12px; bottom: 12px; } }
+
+/* Certificates */
+.certs { display: grid; grid-template-columns: repeat(5, 1fr); gap: 18px; }
+.cert { background: var(--white); border: 1px solid var(--blue-line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: border-color .2s, transform .2s; color: var(--text); }
+.cert:hover { border-color: var(--blue); transform: translateY(-3px); text-decoration: none; }
+.cert__img { aspect-ratio: 3/4; background: #F4F8FA; display: flex; align-items: center; justify-content: center; padding: 14px; }
+.cert__img img { max-width: 100%; max-height: 100%; object-fit: contain; box-shadow: 0 1px 6px rgba(14,69,96,.15); }
+.cert__body { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 2px; }
+.cert__body strong { font-size: .95rem; }
+.cert__body span { font-size: .82rem; color: var(--blue); font-weight: 600; }
+@media (max-width: 1024px) { .certs { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 560px) { .certs { grid-template-columns: repeat(2, 1fr); } }
