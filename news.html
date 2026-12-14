@@ -1,0 +1,46 @@
+---
+title: სიახლეები
+description: Digikern-ის სიახლეები — სამრეწველო კომპიუტერები, ავტომატიზაცია და IoT საქართველოში.
+nav: news
+---
+{% include head.html %}
+<body data-page="news">
+{% include header.html %}
+<main>
+<section class="page-head">
+  <div class="container">
+    <span class="eyebrow" style="color:var(--blue-soft)" data-i18n="news.eyebrow">სიახლეები</span>
+    <h1 data-i18n="news.title">Digikern-ის სიახლეები</h1>
+    <p data-i18n="news.text">პროექტები, ახალი პროდუქცია და სასარგებლო რჩევები სამრეწველო ტექნოლოგიებზე.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    {% assign topics = site.posts | map: "topic" | compact | uniq | sort %}
+    {% if topics.size > 0 %}
+    <div class="filters" id="newsFilters">
+      <button type="button" class="filter on" data-topic-filter="" data-i18n="news.all">ყველა</button>
+      {% for t in topics %}<button type="button" class="filter" data-topic-filter="{{ t }}">{{ t }}</button>{% endfor %}
+    </div>
+    {% endif %}
+    <div class="grid grid--3" id="newsList">
+      {% for post in site.posts %}
+      <a class="card news-card" href="{{ post.url | relative_url }}" data-topic="{{ post.topic }}">
+        <div class="card__img{% unless post.image %} card__img--placeholder{% endunless %}">{% if post.image %}<img src="{{ post.image | relative_url }}" alt="" loading="lazy">{% else %}<img src="{{ site.baseurl }}/assets/img/logo.png" alt="">{% endif %}</div>
+        <div class="card__body">
+          <div class="news-card__meta"><span data-date="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d.%m.%Y' }}</span>{% if post.topic %}<span class="badge">{{ post.topic }}</span>{% endif %}</div>
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.excerpt | strip_html | strip_newlines | truncate: 140 }}</p>
+          <span class="card__link" data-i18n="news.read">წაიკითხეთ →</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% if site.posts.size == 0 %}<p data-i18n="news.empty">სიახლეები მალე დაემატება.</p>{% endif %}
+  </div>
+</section>
+</main>
+{% include footer.html %}
+<script src="{{ site.baseurl }}/assets/js/main.js"></script>
+</body>
+</html>

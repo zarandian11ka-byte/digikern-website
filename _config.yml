@@ -1,0 +1,19 @@
+# Jekyll settings (GitHub Pages builds the site with Jekyll automatically).
+title: Digikern
+# When the site moves to digikern.com, change baseurl to ""
+baseurl: "/digikern-website"
+url: "https://zarandian11ka-byte.github.io"
+timezone: Asia/Tbilisi
+lang: ka
+markdown: kramdown
+permalink: /news/:year/:month/:day/:title.html
+exclude:
+  - README.md
+  - NEWS-GUIDE.md
+  - scripts
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post

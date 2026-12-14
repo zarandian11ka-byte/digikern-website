@@ -24,8 +24,8 @@ Static HTML/CSS/JS, hosted on GitHub Pages. Georgian (default) and English.
 Only switch DNS when the new site is ready, because this replaces the current WordPress site.
 
 ## Editing texts
-- English: edit the text directly in the HTML.
-- Georgian: edit the matching key in `KA` at the top of `assets/js/main.js`.
+- The HTML is written in Georgian (default language). All texts in both languages are in `I18N` (`ka` and `en`) at the top of `assets/js/main.js`.
+- To change a Georgian text, change it in `main.js` and in the HTML. To change an English text, change it only in `main.js`.
 
 ## Contact form
 GitHub Pages can't send email by itself, so the form currently opens the visitor's email app addressed to sales@digikern.com.
@@ -33,3 +33,12 @@ To receive form submissions directly, connect a free form service (for example F
 
 ## Font
 FiraGO (SIL Open Font License, by bBox Type) — self-hosted in `assets/fonts`, subset to Latin + Georgian.
+
+## News (Digikern's own posts)
+Posts are Markdown files in `_posts` (GitHub Pages builds them with Jekyll). Step-by-step guide in Georgian: `NEWS-GUIDE.md`.
+- `news.html` — all posts with topic filter; `news.json` — latest posts for the homepage; `_layouts/post.html` — post page.
+- When moving to digikern.com, set `baseurl: ""` in `_config.yml`.
+
+## IPC2U news and articles (automatic)
+`scripts/fetch_ipc2u.py` reads the latest items from ipc2u.com/news and ipc2u.com/articles and writes `data/ipc2u.json`.
+`.github/workflows/ipc2u-feed.yml` runs it daily and commits changes. Manual run: Actions → Update IPC2U news → Run workflow.
