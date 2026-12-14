@@ -5,6 +5,13 @@
   // edit a text here AND, for Georgian, in the HTML so they stay identical.
   var I18N = {
     ka: {
+      "cert.eyebrow": "სერტიფიკატები",
+      "cert.title": "ოფიციალური პარტნიორობის სერტიფიკატები",
+      "cert.text": "Digikern-ის ავტორიზაცია მწარმოებლებისგან. დააჭირეთ სერტიფიკატს სრული დოკუმენტის სანახავად.",
+      "cert.view": "ნახვა (PDF) ↗",
+      "cert.viewimg": "ნახვა ↗",
+      "hero.imgalt": "თბილისი",
+      "hero.flag": "საქართველოს დროშა",
       "nav.news": "სიახლეები",
       "news.back": "← ყველა სიახლე",
       "news.cta": "გაინტერესებთ ეს გადაწყვეტა? დაგვიკავშირდით და შევარჩევთ თქვენთვის შესაფერის აპარატურას.",
@@ -175,6 +182,13 @@
       "map.title": "რუკა"
   },
     en: {
+      "cert.eyebrow": "Certificates",
+      "cert.title": "Official partnership certificates",
+      "cert.text": "Digikern's authorizations from manufacturers. Click a certificate to view the full document.",
+      "cert.view": "View (PDF) ↗",
+      "cert.viewimg": "View ↗",
+      "hero.imgalt": "Tbilisi",
+      "hero.flag": "Flag of Georgia",
       "nav.news": "News",
       "news.back": "← All news",
       "news.cta": "Interested in this solution? Contact us and we'll select the right hardware for you.",
@@ -363,6 +377,14 @@
     document.querySelectorAll("[data-i18n-ph]").forEach(function (el) {
       var v = t(el.getAttribute("data-i18n-ph"));
       if (v) el.setAttribute("placeholder", v);
+    });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      var v = t(el.getAttribute("data-i18n-alt"));
+      if (v) el.setAttribute("alt", v);
+    });
+    document.querySelectorAll("[data-i18n-aria]").forEach(function (el) {
+      var v = t(el.getAttribute("data-i18n-aria"));
+      if (v) el.setAttribute("aria-label", v);
     });
     document.querySelectorAll("[data-i18n-title]").forEach(function (el) {
       var v = t(el.getAttribute("data-i18n-title"));
