@@ -1,0 +1,28 @@
+{% include head.html %}
+<body data-page="post">
+{% include header.html %}
+<main>
+<section class="page-head">
+  <div class="container">
+    <a class="page-head__back" href="{{ site.baseurl }}/news.html" data-i18n="news.back">← ყველა სიახლე</a>
+    <h1>{{ page.title }}</h1>
+    <p class="post-meta"><span data-date="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</span>{% if page.topic %} · <span>{{ page.topic }}</span>{% endif %}</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container post">
+    {% if page.image %}<img class="post__img" src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% endif %}
+    <div class="post__body">
+      {{ content }}
+    </div>
+    <div class="post__cta">
+      <p data-i18n="news.cta">გაინტერესებთ ეს გადაწყვეტა? დაგვიკავშირდით და შევარჩევთ თქვენთვის შესაფერის აპარატურას.</p>
+      <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--primary" data-i18n="cta.quote">ფასის მოთხოვნა</a>
+    </div>
+  </div>
+</section>
+</main>
+{% include footer.html %}
+<script src="{{ site.baseurl }}/assets/js/main.js"></script>
+</body>
+</html>
