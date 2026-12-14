@@ -5,6 +5,26 @@
   // edit a text here AND, for Georgian, in the HTML so they stay identical.
   var I18N = {
     ka: {
+      "nav.news": "სიახლეები",
+      "news.back": "← ყველა სიახლე",
+      "news.cta": "გაინტერესებთ ეს გადაწყვეტა? დაგვიკავშირდით და შევარჩევთ თქვენთვის შესაფერის აპარატურას.",
+      "news.eyebrow": "სიახლეები",
+      "news.title": "Digikern-ის სიახლეები",
+      "news.text": "პროექტები, ახალი პროდუქცია და სასარგებლო რჩევები სამრეწველო ტექნოლოგიებზე.",
+      "news.all": "ყველა",
+      "news.read": "წაიკითხეთ →",
+      "news.empty": "სიახლეები მალე დაემატება.",
+      "feed.eyebrow": "სიახლეები",
+      "feed.title": "სიახლეები და სტატიები",
+      "feed.own": "Digikern-ის სიახლეები",
+      "feed.allown": "ყველა სიახლე →",
+      "feed.ipcnews": "IPC2U — სიახლეები",
+      "feed.ipcarticles": "IPC2U — სტატიები და მიმოხილვები",
+      "feed.allipc": "ყველა ipc2u.com-ზე ↗",
+      "feed.note": "IPC2U-ის მასალები ორიგინალ ენაზეა (ინგლისურად) და ავტომატურად ახლდება ყოველდღე.",
+      "tag.Knowledge Base": "ცოდნის ბაზა",
+      "tag.Product Reviews": "პროდუქტის მიმოხილვა",
+      "meta.news.title": "სიახლეები | Digikern",
       "nav.solutions": "გადაწყვეტილებები",
       "nav.products": "პროდუქცია",
       "nav.shop": "მაღაზია",
@@ -155,6 +175,26 @@
       "map.title": "რუკა"
   },
     en: {
+      "nav.news": "News",
+      "news.back": "← All news",
+      "news.cta": "Interested in this solution? Contact us and we'll select the right hardware for you.",
+      "news.eyebrow": "News",
+      "news.title": "Digikern news",
+      "news.text": "Projects, new products and practical tips on industrial technology.",
+      "news.all": "All",
+      "news.read": "Read more →",
+      "news.empty": "News coming soon.",
+      "feed.eyebrow": "News",
+      "feed.title": "News and articles",
+      "feed.own": "Digikern news",
+      "feed.allown": "All news →",
+      "feed.ipcnews": "IPC2U — News",
+      "feed.ipcarticles": "IPC2U — Articles and reviews",
+      "feed.allipc": "All on ipc2u.com ↗",
+      "feed.note": "IPC2U materials are in their original language (English) and update automatically every day.",
+      "tag.Knowledge Base": "Knowledge Base",
+      "tag.Product Reviews": "Product Reviews",
+      "meta.news.title": "News | Digikern",
       "nav.solutions": "Solutions",
       "nav.products": "Products",
       "nav.shop": "Shop",
@@ -336,6 +376,85 @@
       b.classList.toggle("on", b.getAttribute("data-lang") === l);
     });
     try { localStorage.setItem("dk-lang", l); } catch (e) {}
+    renderDynamic();
+  }
+
+  // ---- Dates, news and IPC2U feeds ----
+  var MONTHS = {
+    ka: ["იანვარი", "თებერვალი", "მარტი", "აპრილი", "მაისი", "ივნისი", "ივლისი", "აგვისტო", "სექტემბერი", "ოქტომბერი", "ნოემბერი", "დეკემბერი"],
+    en: ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+  };
+  function fmtDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || "");
+    if (!m) return "";
+    return parseInt(m[3], 10) + " " + MONTHS[lang][parseInt(m[2], 10) - 1] + " " + m[1];
+  }
+  var feedData = { own: null, ipc: null };
+
+  function el(tag, cls, text) {
+    var e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text != null) e.textContent = text;
+    return e;
+  }
+  function card(it, external) {
+    var a = el("a", "card feed-card");
+    a.href = it.url;
+    if (external) { a.target = "_blank"; a.rel = "noopener"; }
+    var im = el("div", "card__img");
+    if (it.image) { var img = el("img"); img.src = it.image; img.alt = ""; img.loading = "lazy"; im.appendChild(img); }
+    a.appendChild(im);
+    var b = el("div", "card__body");
+    var meta = el("div", "news-card__meta");
+    meta.appendChild(el("span", null, fmtDate(it.date)));
+    var tag = it.topic || (it.tag ? (t("tag." + it.tag) || it.tag) : "");
+    if (tag) meta.appendChild(el("span", "badge", tag));
+    b.appendChild(meta);
+    b.appendChild(el("h3", null, it.title));
+    if (it.excerpt) b.appendChild(el("p", null, it.excerpt));
+    a.appendChild(b);
+    return a;
+  }
+  function fill(id, items, max, external) {
+    var box = document.getElementById(id);
+    if (!box || !items || !items.length) return;
+    var list = box.querySelector(".feed__list");
+    list.innerHTML = "";
+    items.slice(0, max).forEach(function (it) { list.appendChild(card(it, external)); });
+    box.hidden = false;
+  }
+  function renderDynamic() {
+    document.querySelectorAll("[data-date]").forEach(function (e) {
+      var f = fmtDate(e.getAttribute("data-date"));
+      if (f) e.textContent = f;
+    });
+    if (feedData.own) fill("ownNews", feedData.own, 3, false);
+    if (feedData.ipc) {
+      fill("ipcNews", feedData.ipc.news, 4, true);
+      fill("ipcArticles", feedData.ipc.articles, 4, true);
+      var note = document.getElementById("ipcNote");
+      if (note) note.hidden = false;
+    }
+  }
+  if (document.getElementById("ipcNews")) {
+    fetch("news.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d && d.length) { feedData.own = d; renderDynamic(); } }).catch(function () {});
+    fetch("data/ipc2u.json", { cache: "no-cache" }).then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) { if (d) { feedData.ipc = d; renderDynamic(); } }).catch(function () {});
+  }
+
+  // News page topic filter
+  var filters = document.getElementById("newsFilters");
+  if (filters) {
+    filters.addEventListener("click", function (e) {
+      var b = e.target.closest("[data-topic-filter]");
+      if (!b) return;
+      var topic = b.getAttribute("data-topic-filter");
+      filters.querySelectorAll(".filter").forEach(function (x) { x.classList.toggle("on", x === b); });
+      document.querySelectorAll("#newsList [data-topic]").forEach(function (c) {
+        c.hidden = topic && c.getAttribute("data-topic") !== topic;
+      });
+    });
   }
 
   document.querySelectorAll("[data-lang]").forEach(function (b) {
