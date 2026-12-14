@@ -1,0 +1,21 @@
+<header class="header">
+  <div class="container header__inner">
+    <a href="{{ site.baseurl }}/index.html" class="header__logo" aria-label="Digikern home"><img src="{{ site.baseurl }}/assets/img/logo.png" alt="Digikern"></a>
+    <nav class="nav" id="nav">
+      <a href="{{ site.baseurl }}/index.html#industries" data-i18n="nav.solutions">გადაწყვეტილებები</a>
+      <a href="{{ site.baseurl }}/index.html#products" data-i18n="nav.products">პროდუქცია</a>
+      <a href="{{ site.baseurl }}/shop.html" data-i18n="nav.shop">მაღაზია</a>
+      <a href="{{ site.baseurl }}/news.html"{% if page.nav == "news" %} class="active"{% endif %} data-i18n="nav.news">სიახლეები</a>
+      <a href="{{ site.baseurl }}/index.html#about" data-i18n="nav.about">ჩვენ შესახებ</a>
+      <a href="{{ site.baseurl }}/index.html#contact" data-i18n="nav.contact">კონტაქტი</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ka">KA</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--primary" data-i18n="cta.quote">ფასის მოთხოვნა</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+    </button>
+  </div>
+</header>
