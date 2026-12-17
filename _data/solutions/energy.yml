@@ -1,0 +1,106 @@
+# Landing page data: Energy. Edit texts here; ka = Georgian, en = English.
+title: {ka: "გადაწყვეტილებები ენერგეტიკისთვის", en: "Solutions for the energy sector"}
+short: {ka: "ენერგეტიკა", en: "Energy"}
+lead: {ka: "ქვესადგურების ავტომატიზაცია, ენერგომონიტორინგი და დისპეტჩერული კავშირი — IEC 61850-3 სტანდარტის აპარატურა, რომელიც საიმედოდ მუშაობს მაღალი ძაბვისა და ელექტრომაგნიტური ხმაურის პირობებში.", en: "Substation automation, power monitoring and dispatch communication — IEC 61850-3 hardware that works reliably under high voltage and electromagnetic noise."}
+image: /assets/img/industries/energy.jpg
+vendors:
+  - {name: "MOXA", logo: /assets/img/partners/moxa.png, ka: "IEC 61850-3 კომუტატორები, ქვესადგურის კომპიუტერები და Modbus კარიბჭეები.", en: "IEC 61850-3 switches, substation computers and Modbus gateways."}
+  - {name: "Advantech", logo: /assets/img/partners/advantech.png, ka: "კარადაში სამონტაჟო კომუტატორები, უქულერო სისტემები და IoT შეტანა-გამოტანის მოდულები.", en: "Rackmount switches, fanless systems and IoT I/O modules."}
+  - {name: "ICP DAS", logo: /assets/img/partners/icpdas.png, ka: "დისტანციური შეტანა-გამოტანის მოდულები და კომპაქტური პროტოკოლის კარიბჭეები.", en: "Remote I/O modules and compact protocol gateways."}
+types:
+  - id: switches
+    name: {ka: "IEC 61850-3 ეთერნეტ-კომუტატორები", en: "IEC 61850-3 Ethernet switches"}
+    desc: {ka: "ქვესადგურის ქსელისთვის სერტიფიცირებული მართვადი კომუტატორები ოპტიკური პორტებით და ფართო ტემპერატურული დიაპაზონით.", en: "Certified managed switches for substation networks, with fiber ports and a wide temperature range."}
+    products:
+      - name: "PT-510-3S-SC-HV"
+        vendor: "MOXA"
+        url: "https://ipc2u.com/catalog/pt-510-3s-sc-hv/"
+        image: "/assets/img/solutions/energy/pt-510-3s-sc-hv.webp"
+        spec: {ka: "IEC 61850-3 მართვადი DIN-რელსის კომუტატორი: 8 × 10/100 Mbps პორტი, 3 ერთმოდიანი ოპტიკური პორტი (SC), იზოლირებული კვება 88–300 V DC / 85–264 V AC, −40…85 °C.", en: "IEC 61850-3 managed DIN-rail switch: 8 × 10/100 Mbps ports, 3 single-mode fiber ports (SC), isolated power 88–300 VDC / 85–264 VAC, −40…85 °C."}
+      - name: "PT-508-MM-LC-24"
+        vendor: "MOXA"
+        url: "https://ipc2u.com/catalog/pt-508-mm-lc-24/"
+        image: "/assets/img/solutions/energy/pt-508-mm-lc-24.webp"
+        spec: {ka: "IEC 61850-3 მართვადი კომუტატორი: 6 × 10/100 Mbps პორტი, 2 მრავალმოდიანი ოპტიკური პორტი (LC), კვება 24 V DC, −40…85 °C.", en: "IEC 61850-3 managed switch: 6 × 10/100 Mbps ports, 2 multi-mode fiber ports (LC), 24 VDC, −40…85 °C."}
+      - name: "EKI-9226G-20FMI-AE"
+        vendor: "Advantech"
+        url: "https://ipc2u.com/catalog/eki-9226g-20fmi-ae/"
+        image: "/assets/img/solutions/energy/eki-9226g-20fmi-ae.webp"
+        spec: {ka: "კარადაში სამონტაჟო L2 მართვადი კომუტატორი, IEC 61850-3: 6 გიგაბიტიანი + 20 გიგაბიტიანი SFP პორტი, კვება 48 V DC.", en: "Rackmount L2 managed switch, IEC 61850-3: 6 GbE + 20 Gigabit SFP ports, 48 VDC."}
+      - name: "EKI-9226G-20FOI-AE"
+        vendor: "Advantech"
+        url: "https://ipc2u.com/catalog/eki-9226g-20foi-ae/"
+        image: "/assets/img/solutions/energy/eki-9226g-20fmi-ae.webp"
+        spec: {ka: "კარადაში სამონტაჟო მართვადი კომუტატორი: 6 გიგაბიტიანი + 20 გიგაბიტიანი SFP პორტი, AC/DC კვება.", en: "Rackmount managed switch: 6 GbE + 20 Gigabit SFP ports, AC/DC power."}
+  - id: gateways
+    name: {ka: "პროტოკოლის კარიბჭეები", en: "Protocol gateways"}
+    desc: {ka: "ძველი სერიული მოწყობილობების (Modbus RTU) დაკავშირება ეთერნეტ-ქსელთან და SCADA-სისტემასთან.", en: "Connect legacy serial devices (Modbus RTU) to Ethernet networks and SCADA."}
+    products:
+      - name: "MGate MB3470-TB-G2-T"
+        vendor: "MOXA"
+        url: "https://ipc2u.com/catalog/mgate-mb3470-tb-g2-t/"
+        image: "/assets/img/solutions/energy/mgate-mb3470-tb-g2-t.webp"
+        spec: {ka: "Modbus კარიბჭე სერიულიდან ეთერნეტზე: 4 × RS-232/422/485, 2 × 10/100 Mbps, კვება 12–48 V DC, −40…75 °C.", en: "Serial-to-Ethernet Modbus gateway: 4 × RS-232/422/485, 2 × 10/100 Mbps, 12–48 VDC, −40…75 °C."}
+      - name: "MGate MB3470I-TB-G2-T"
+        vendor: "MOXA"
+        url: "https://ipc2u.com/catalog/mgate-mb3470i-tb-g2-t/"
+        image: "/assets/img/solutions/energy/mgate-mb3470-tb-g2-t.webp"
+        spec: {ka: "Modbus კარიბჭე 2 kV იზოლაციით: 4 × RS-232/422/485, 2 × 10/100 Mbps, კვება 12–48 V DC, −40…75 °C.", en: "Modbus gateway with 2 kV isolation: 4 × RS-232/422/485, 2 × 10/100 Mbps, 12–48 VDC, −40…75 °C."}
+      - name: "tGW-734"
+        vendor: "ICP DAS"
+        url: "https://ipc2u.com/catalog/tgw-734/"
+        image: "/assets/img/solutions/energy/tgw-734.webp"
+        spec: {ka: "კომპაქტური Modbus TCP ↔ RTU/ASCII კარიბჭე PoE კვებით: 2 × RS-232, 1 × RS-485.", en: "Compact Modbus TCP ↔ RTU/ASCII gateway with PoE: 2 × RS-232, 1 × RS-485."}
+      - name: "tGW-735i"
+        vendor: "ICP DAS"
+        url: "https://ipc2u.com/catalog/tgw-735i/"
+        image: "/assets/img/solutions/energy/tgw-735i.webp"
+        spec: {ka: "კომპაქტური Modbus TCP ↔ RTU/ASCII კარიბჭე PoE კვებით: 3 იზოლირებული RS-485.", en: "Compact Modbus TCP ↔ RTU/ASCII gateway with PoE: 3 isolated RS-485."}
+  - id: remoteio
+    name: {ka: "დისტანციური შეტანა-გამოტანის მოდულები", en: "Remote I/O modules"}
+    desc: {ka: "ციფრული და ანალოგური სიგნალების, ტემპერატურისა და რელეების მონაცემების შეგროვება.", en: "Collect digital and analog signals, temperature and relay data."}
+    products:
+      - name: "M-7058"
+        vendor: "ICP DAS"
+        url: "https://ipc2u.com/catalog/m-7058/"
+        image: "/assets/img/solutions/energy/m-7058.webp"
+        spec: {ka: "8-არხიანი იზოლირებული ციფრული შეტანის მოდული 80–250 V AC სიგნალებისთვის, 16-ბიტიანი მთვლელებით.", en: "8-channel isolated digital input module for 80–250 VAC, with 16-bit counters."}
+      - name: "M-7018Z-G/S2"
+        vendor: "ICP DAS"
+        url: "https://ipc2u.com/catalog/m-7018z-g_s2/"
+        image: "/assets/img/solutions/energy/m-7018z-g-s2.webp"
+        spec: {ka: "10-არხიანი თერმოწყვილის შეტანის მოდული DB-1820 დაფით.", en: "10-channel thermocouple input module with DB-1820 board."}
+      - name: "ADAM-6060-D"
+        vendor: "Advantech"
+        url: "https://ipc2u.com/catalog/adam-6060-d/"
+        image: "/assets/img/solutions/energy/adam-6060-d.webp"
+        spec: {ka: "Modbus TCP მოდული: 6 ციფრული შეტანა და 6 რელე, კვება 10–30 V DC.", en: "Modbus TCP module: 6 digital inputs and 6 relay outputs, 10–30 VDC."}
+      - name: "WISE-4010/LAN-AE"
+        vendor: "Advantech"
+        url: "https://ipc2u.com/catalog/wise-4010_lan-ae/"
+        image: "/assets/img/solutions/energy/wise-4010-lan-ae.webp"
+        spec: {ka: "IoT ეთერნეტ შეტანა-გამოტანის მოდული: 4 დენის შეტანა და 4 ციფრული გამოტანა.", en: "IoT Ethernet I/O module: 4 current inputs and 4 digital outputs."}
+  - id: computers
+    name: {ka: "ქვესადგურის სამრეწველო კომპიუტერები", en: "Substation computers"}
+    desc: {ka: "უქულერო, კარადაში სამონტაჟო კომპიუტერები SCADA-სთვის, მონაცემთა შეგროვებისა და პროტოკოლების კონვერტაციისთვის.", en: "Fanless rackmount computers for SCADA, data acquisition and protocol conversion."}
+    products:
+      - name: "DA-820C-KL5-H-T"
+        vendor: "MOXA"
+        url: "https://ipc2u.com/catalog/da-820c-kl5-h-t/"
+        image: "/assets/img/solutions/energy/da-820c-kl5-h-t.webp"
+        spec: {ka: "3U ქვესადგურის კომპიუტერი Intel Core i5-7442EQ პროცესორით, კვება 100–240 V AC/DC, −40…70 °C (მეხსიერების, დისკისა და ოპერაციული სისტემის გარეშე).", en: "3U substation computer, Intel Core i5-7442EQ, 100–240 VAC/VDC, −40…70 °C (without RAM, SSD and OS)."}
+      - name: "DA-682C-KL5-HH-T"
+        vendor: "MOXA"
+        url: "https://ipc2u.com/catalog/da-682c-kl5-hh-t/"
+        image: "/assets/img/solutions/energy/da-682c-kl5-hh-t.webp"
+        spec: {ka: "2U უქულერო სერვერი Intel Core i5-7300U პროცესორით, ორმაგი კვება 100–240 V AC/DC, −40…70 °C (მეხსიერების, დისკისა და ოპერაციული სისტემის გარეშე).", en: "2U fanless server, Intel Core i5-7300U, dual power 100–240 VAC/VDC, −40…70 °C (without RAM, SSD and OS)."}
+      - name: "ECU-4784-E15SAE"
+        vendor: "Advantech"
+        url: "https://ipc2u.com/catalog/ecu-4784-e15sae/"
+        image: "/assets/img/solutions/energy/ecu-4784-e15sae.webp"
+        spec: {ka: "2U უქულერო სისტემა Intel Core i3-4010U პროცესორით: 8 GB მეხსიერება, 10 COM პორტი, 8 LAN პორტი, RAID 0/1.", en: "2U fanless system, Intel Core i3-4010U: 8 GB RAM, 10 × COM, 8 × LAN, RAID 0/1."}
+      - name: "ECU-4674-A53SAE"
+        vendor: "Advantech"
+        url: "https://ipc2u.com/catalog/ecu-4674-a53sae/"
+        image: "/assets/img/solutions/energy/ecu-4674-a53sae.webp"
+        spec: {ka: "2U უქულერო სისტემა Intel Atom N2600 პროცესორით: 2 GB მეხსიერება, 18 COM პორტი, 8 გიგაბიტიანი LAN პორტი.", en: "2U fanless system, Intel Atom N2600: 2 GB RAM, 18 × COM, 8 × GbE LAN."}
