@@ -1,0 +1,54 @@
+{% assign c = site.data.categories[page.key] %}
+{% include head.html %}
+<body data-page="category">
+{% include header.html %}
+<main>
+<section class="sol-hero">
+  <div class="container sol-hero__grid">
+    <div>
+      <span class="eyebrow" style="color:var(--blue-soft)" data-i18n="prod.eyebrow">პროდუქცია</span>
+      <h1><span class="t-ka">{{ c.title.ka }}</span><span class="t-en">{{ c.title.en }}</span></h1>
+      <p><span class="t-ka">{{ c.lead.ka }}</span><span class="t-en">{{ c.lead.en }}</span></p>
+      <div class="hero__actions">
+        <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--white" data-quote-ka="{{ c.title.ka }}" data-quote-en="{{ c.title.en }}" data-i18n="cta.quote">ფასის მოთხოვნა</a>
+        <a href="#models" class="btn btn--outline-white" data-i18n="cat.view">მოდელების ნახვა ↓</a>
+      </div>
+    </div>
+    <div class="hero__img"><img src="{{ c.image | relative_url }}" alt=""></div>
+  </div>
+</section>
+
+<section class="section" id="models">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="cat.models.eyebrow">მოდელები</span>
+      <h2 data-i18n="cat.models">პოპულარული მოდელები სხვადასხვა მწარმოებლისგან</h2>
+      <p data-i18n="cat.models.text">ფასი დამოკიდებულია კონფიგურაციასა და რაოდენობაზე — დააჭირეთ „ფასის დაზუსტებას“ და 1 სამუშაო დღეში გიპასუხებთ.</p>
+    </div>
+    <div class="plist">
+      {% for p in c.products %}
+      {% if p.page %}{% assign link = p.page | relative_url %}{% assign ext = false %}{% else %}{% assign link = p.url %}{% assign ext = true %}{% endif %}
+      <div class="pcard">
+        <a class="pcard__img" href="{{ link }}"{% if ext %} target="_blank" rel="noopener"{% endif %}><img src="{{ p.image | relative_url }}" alt="{{ p.name }}" loading="lazy"></a>
+        <div class="pcard__body">
+          <span class="pcard__vendor">{{ p.vendor }}</span>
+          <h3 class="pcard__name"><a href="{{ link }}"{% if ext %} target="_blank" rel="noopener"{% endif %}>{{ p.name }}</a></h3>
+          <p class="pcard__desc"><span class="t-ka">{{ p.spec.ka }}</span><span class="t-en">{{ p.spec.en }}</span></p>
+          <div class="pcard__actions">
+            <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--primary btn--sm" data-quote="{{ p.vendor }} {{ p.name }}" data-i18n="sol.price">ფასის დაზუსტება</a>
+          </div>
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+    <div class="more-center">
+      <h3 data-i18n="cat.more.title">გაინტერესებთ სხვა მოდელები?</h3>
+      <a class="btn btn--outline btn--sm" href="{{ c.more_url }}" target="_blank" rel="noopener" data-i18n="cat.more">მეტი პროდუქტის ნახვა IPC2U-ზე ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+{% include footer.html %}
+<script src="{{ site.baseurl }}/assets/js/main.js"></script>
+</body>
+</html>

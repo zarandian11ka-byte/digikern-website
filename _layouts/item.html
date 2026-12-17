@@ -1,0 +1,97 @@
+{% assign d = site.data.items[page.key] %}
+{% include head.html %}
+<body data-page="item">
+{% include header.html %}
+<main>
+<section class="item-top">
+  <div class="container">
+    <nav class="crumbs">
+      <a href="{{ site.baseurl }}/index.html" data-i18n="crumb.home">მთავარი</a> <span>/</span>
+      <a href="{{ site.baseurl }}/products/{{ d.category }}.html"><span class="t-ka">{{ d.category_name.ka }}</span><span class="t-en">{{ d.category_name.en }}</span></a> <span>/</span>
+      <span>{{ d.name }}</span>
+    </nav>
+    <div class="item">
+      <div class="gallery">
+        <div class="gallery__main"><img id="galleryMain" src="{{ d.images[0] | relative_url }}" alt="{{ d.name }}"></div>
+        {% if d.images.size > 1 %}
+        <div class="gallery__thumbs">
+          {% for im in d.images %}<button type="button" class="gallery__thumb{% if forloop.first %} on{% endif %}" data-src="{{ im | relative_url }}" aria-label="{{ d.name }} {{ forloop.index }}"><img src="{{ im | relative_url }}" alt=""></button>{% endfor %}
+        </div>
+        {% endif %}
+      </div>
+      <div class="item__info">
+        <h1>{{ d.vendor }} – {{ d.name }}</h1>
+        <p class="item__type"><span class="t-ka">{{ d.type.ka }}</span><span class="t-en">{{ d.type.en }}</span></p>
+        <p class="item__short"><span class="t-ka">{{ d.short.ka }}</span><span class="t-en">{{ d.short.en }}</span></p>
+        <ul class="checklist item__hl">
+          {% for h in d.highlights %}<li><span class="t-ka">{{ h.ka }}</span><span class="t-en">{{ h.en }}</span></li>{% endfor %}
+        </ul>
+        <div class="item__buy">
+          <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--primary" data-quote="{{ d.vendor }} {{ d.name }}" data-i18n="cta.quote">ფასის მოთხოვნა</a>
+        </div>
+        <p class="item__note" data-i18n="item.note">ფასი და მიწოდების ვადა დამოკიდებულია კონფიგურაციასა და რაოდენობაზე. გიპასუხებთ 1 სამუშაო დღეში.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section item-tabs-wrap">
+  <div class="container">
+    <div class="item-tabs" role="tablist">
+      <a href="#description" class="on" data-i18n="item.desc">აღწერა</a>
+      <a href="#specs" data-i18n="item.specs">სპეციფიკაცია</a>
+      {% if d.files.size > 0 %}<a href="#files" data-i18n="item.files">ფაილები</a>{% endif %}
+    </div>
+
+    <div class="item-block" id="description">
+      <h2 data-i18n="item.desc">აღწერა</h2>
+      {% for p in d.description %}<p><span class="t-ka">{{ p.ka }}</span><span class="t-en">{{ p.en }}</span></p>{% endfor %}
+      {% if d.configs %}
+      <h3 class="item-sub" data-i18n="item.configs">კონფიგურაციები</h3>
+      <div class="configs">
+        {% for k in d.configs %}<div class="config"><strong>{{ k.name }}</strong><span><span class="t-ka">{{ k.ka }}</span><span class="t-en">{{ k.en }}</span></span></div>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+
+    <div class="item-block" id="specs">
+      <h2 data-i18n="item.specs">სპეციფიკაცია</h2>
+      <div class="spec">
+        {% for g in d.specs %}
+        <div class="spec__group">
+          <h3><span class="t-ka">{{ g.group.ka }}</span><span class="t-en">{{ g.group.en }}</span></h3>
+          <dl>
+            {% for r in g.rows %}<div class="spec__row"><dt><span class="t-ka">{{ r.name.ka }}</span><span class="t-en">{{ r.name.en }}</span></dt><dd><span class="t-ka">{{ r.value.ka }}</span><span class="t-en">{{ r.value.en }}</span></dd></div>{% endfor %}
+          </dl>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+
+    {% if d.files.size > 0 %}
+    <div class="item-block" id="files">
+      <h2 data-i18n="item.files">ფაილები</h2>
+      <div class="files">
+        {% for f in d.files %}<a class="file" href="{{ f.url }}" target="_blank" rel="noopener"><span class="file__ext">PDF</span><span><span class="t-ka">{{ f.ka }}</span><span class="t-en">{{ f.en }}</span></span><span class="file__go">↗</span></a>{% endfor %}
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2><span data-i18n="item.cta">გაინტერესებთ</span> {{ d.name }}?</h2>
+        <p data-i18n="item.cta.text">გამოგვიგზავნეთ მოთხოვნა — დაგიზუსტებთ კონფიგურაციას, ფასსა და მიწოდების ვადას.</p>
+      </div>
+      <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--white" data-quote="{{ d.vendor }} {{ d.name }}" data-i18n="cta.quote">ფასის მოთხოვნა</a>
+    </div>
+  </div>
+</section>
+</main>
+{% include footer.html %}
+<script src="{{ site.baseurl }}/assets/js/main.js"></script>
+</body>
+</html>

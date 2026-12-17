@@ -1,0 +1,135 @@
+{% assign s = site.data.solutions[page.key] %}
+{% include head.html %}
+<body data-page="solution">
+{% include header.html %}
+<main>
+<section class="sol-hero">
+  <div class="container sol-hero__grid">
+    <div>
+      <span class="eyebrow" style="color:var(--blue-soft)" data-i18n="sol.eyebrow">გადაწყვეტილება</span>
+      <h1><span class="t-ka">{{ s.title.ka }}</span><span class="t-en">{{ s.title.en }}</span></h1>
+      <p><span class="t-ka">{{ s.lead.ka }}</span><span class="t-en">{{ s.lead.en }}</span></p>
+      <div class="hero__actions">
+        <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--white" data-quote-ka="{{ s.title.ka }}" data-quote-en="{{ s.title.en }}" data-i18n="sol.request">მოთხოვნის გაგზავნა</a>
+        <a href="#products" class="btn btn--outline-white" data-i18n="sol.view">პროდუქციის ნახვა ↓</a>
+      </div>
+    </div>
+    <div class="hero__img"><img src="{{ s.image | relative_url }}" alt=""></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="sol.vendors.eyebrow">მწარმოებლები</span>
+      <h2 data-i18n="sol.vendors">ძირითადი მწარმოებლები</h2>
+      <p data-i18n="sol.vendors.text">ბრენდები, რომლებიც ამ სფეროში წამყვანია და რომელთა ოფიციალური პარტნიორიც ვართ.</p>
+    </div>
+    <div class="grid grid--3">
+      {% for v in s.vendors %}
+      <div class="vendor">
+        <div class="vendor__logo"><img src="{{ v.logo | relative_url }}" alt="{{ v.name }}"></div>
+        <h3>{{ v.name }}</h3>
+        <p><span class="t-ka">{{ v.ka }}</span><span class="t-en">{{ v.en }}</span></p>
+        <div class="chips">
+          {% for t in s.types %}{% assign has = t.products | where: "vendor", v.name %}{% if has.size > 0 %}<a class="chip" href="#type-{{ t.id }}"><span class="t-ka">{{ t.name.ka }}</span><span class="t-en">{{ t.name.en }}</span></a>{% endif %}{% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="sol.types.eyebrow">პროდუქციის ტიპები</span>
+      <h2 data-i18n="sol.types">ძირითადი პროდუქციის ტიპები</h2>
+    </div>
+    <div class="grid grid--4">
+      {% for t in s.types %}
+      <a class="ptype" href="#type-{{ t.id }}">
+        <span class="ptype__num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        <h3><span class="t-ka">{{ t.name.ka }}</span><span class="t-en">{{ t.name.en }}</span></h3>
+        <p><span class="t-ka">{{ t.desc.ka }}</span><span class="t-en">{{ t.desc.en }}</span></p>
+        <div class="ptype__vendors">{% assign vg = t.products | group_by: "vendor" %}{% for g in vg %}<span class="badge">{{ g.name }}</span>{% endfor %}</div>
+        <span class="card__link" data-i18n="sol.models">მოდელების ნახვა ↓</span>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="divider-cta">
+  <div class="container divider-cta__inner">
+    <div>
+      <h3 data-i18n="sol.div.title">გჭირდებათ კონფიგურაციის შერჩევა?</h3>
+      <p data-i18n="sol.div.text">გამოგვიგზავნეთ ამოცანა — შევარჩევთ თავსებად აპარატურას და დაგიზუსტებთ ფასსა და მიწოდების ვადას.</p>
+    </div>
+    <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--white" data-quote-ka="{{ s.title.ka }}" data-quote-en="{{ s.title.en }}" data-i18n="sol.req">მოთხოვნა</a>
+  </div>
+</section>
+
+<section class="section" id="products">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow" data-i18n="sol.products.eyebrow">პროდუქცია</span>
+      <h2 data-i18n="sol.products">პროდუქცია ტიპებისა და მწარმოებლების მიხედვით</h2>
+      <p data-i18n="sol.products.text">ფასი დამოკიდებულია კონფიგურაციასა და რაოდენობაზე — დააჭირეთ „ფასის დაზუსტებას“ და გიპასუხებთ 1 სამუშაო დღეში.</p>
+    </div>
+    {% for t in s.types %}
+    <div class="ptype-block" id="type-{{ t.id }}">
+      <div class="ptype-block__head">
+        <span class="ptype__num">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span>
+        <div><h3><span class="t-ka">{{ t.name.ka }}</span><span class="t-en">{{ t.name.en }}</span></h3>
+        <p><span class="t-ka">{{ t.desc.ka }}</span><span class="t-en">{{ t.desc.en }}</span></p></div>
+      </div>
+      {% assign vg = t.products | group_by: "vendor" %}
+      <div class="vendor-rows">
+      {% for g in vg %}
+      <div class="vendor-row">
+        <div class="vendor-row__label">{{ g.name }}</div>
+        <div class="grid grid--products">
+          {% for p in g.items %}
+          <div class="card product">
+            <div class="card__img card__img--contain"><img src="{{ p.image | relative_url }}" alt="{{ p.name }}" loading="lazy"></div>
+            <div class="card__body">
+              <span class="badge">{{ p.vendor }}</span>
+              <h4>{{ p.name }}</h4>
+              <p><span class="t-ka">{{ p.spec.ka }}</span><span class="t-en">{{ p.spec.en }}</span></p>
+              <div class="card__actions">
+                <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--primary btn--sm" data-quote="{{ p.vendor }} {{ p.name }}" data-i18n="sol.price">ფასის დაზუსტება</a>
+                <a class="card__ext" href="{{ p.url }}" target="_blank" rel="noopener">IPC2U ↗</a>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+      </div>
+      <div class="slim-cta">
+        <span><span class="t-ka">გჭირდებათ სხვა მოდელი — {{ t.name.ka }}?</span><span class="t-en">Need another model — {{ t.name.en }}?</span></span>
+        <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--outline btn--sm" data-quote-ka="{{ s.short.ka }} — {{ t.name.ka }}" data-quote-en="{{ s.short.en }} — {{ t.name.en }}" data-i18n="sol.req">მოთხოვნა</a>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="container">
+    <div class="cta">
+      <div>
+        <h2 data-i18n="cta.title">გაქვთ პროექტი?</h2>
+        <p data-i18n="cta.text">მოგვიყევით თქვენი ამოცანის შესახებ — შემოგთავაზებთ სწორ გადაწყვეტილებას და გამოგიგზავნით ფასს.</p>
+      </div>
+      <a href="{{ site.baseurl }}/index.html#contact" class="btn btn--white" data-quote-ka="{{ s.title.ka }}" data-quote-en="{{ s.title.en }}" data-i18n="sol.req">მოთხოვნა</a>
+    </div>
+  </div>
+</section>
+</main>
+{% include footer.html %}
+<script src="{{ site.baseurl }}/assets/js/main.js"></script>
+</body>
+</html>
