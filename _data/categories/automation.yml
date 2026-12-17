@@ -1,0 +1,41 @@
+# Category page data: Industrial automation. ka = Georgian, en = English.
+title: {ka: "ინდუსტრიული ავტომატიზაცია", en: "Industrial automation"}
+lead: {ka: "მართვის კონტროლერები (PLC), შეტანა-გამოტანის მოდულები და მონაცემთა შეგროვება. შევარჩევთ სიგნალის ტიპის, არხების რაოდენობისა და პროტოკოლის მიხედვით.", en: "PLC controllers, I/O modules and data acquisition. We select them by signal type, channel count and protocol."}
+image: /assets/img/products/automation.jpg
+more_url: https://ipc2u.com/catalog/process-automation/
+products:
+  - name: "WP-9821-CE7"
+    page: /products/automation/wp-9821-ce7.html
+    vendor: "ICP DAS"
+    url: "https://ipc2u.com/catalog/wp-9821-ce7/"
+    image: "/assets/img/items/wp-9821-ce7/1.jpg"
+    type: {ka: "სამრეწველო კონტროლერი", en: "Industrial controller"}
+    spec: {ka: "PC-თავსებადი სამრეწველო კონტროლერი Cortex-A8 (1 GHz) პროცესორით: 256 MB Flash, 128 KB MRAM, 1 × RS-232, 1 × RS-485, 2 × RS-232/485, 2 × ეთერნეტი, Windows CE 7.0, 8 გაფართოების სლოტი.", en: "PC-compatible industrial controller with Cortex-A8 (1 GHz): 256 MB Flash, 128 KB MRAM, 1 × RS-232, 1 × RS-485, 2 × RS-232/485, 2 × Ethernet, Windows CE 7.0, 8 expansion slots."}
+  - name: "PWR-960-48"
+    page: /products/automation/pwr-960-48.html
+    vendor: "Planet"
+    url: "https://ipc2u.com/catalog/pwr-960-48/"
+    image: "/assets/img/items/pwr-960-48/1.jpg"
+    type: {ka: "სამრეწველო კვების ბლოკი", en: "Industrial power supply"}
+    spec: {ka: "სამრეწველო კვების ბლოკი DIN-რელსზე სამონტაჟოდ: 960 W, გამოსავალი 48–56 V DC, შესავალი 200–240 V AC, −30…70 °C.", en: "Industrial DIN-rail power supply: 960 W, 48–56 VDC output, 200–240 VAC input, −30…70 °C."}
+  - name: "ioLogik R1210"
+    page: /products/automation/iologikr1210.html
+    vendor: "MOXA"
+    url: "https://ipc2u.com/catalog/iologikr1210/"
+    image: "/assets/img/items/iologikr1210/1.jpg"
+    type: {ka: "დისტანციური შეტანა-გამოტანის მოდული", en: "Remote I/O module"}
+    spec: {ka: "დისტანციური შეტანა-გამოტანის მოდული: 16 ციფრული შეტანა, RS-485 (Modbus RTU), კვება 12–48 V DC.", en: "Remote I/O module: 16 digital inputs, RS-485 (Modbus RTU), 12–48 VDC power."}
+  - name: "DIN-24R/24-01"
+    page: /products/automation/din-24r_24-01.html
+    vendor: "ADLink"
+    url: "https://ipc2u.com/catalog/din-24r_24-01/"
+    image: "/assets/img/items/din-24r_24-01/1.jpg"
+    type: {ka: "რელეების დაფა", en: "Relay board"}
+    spec: {ka: "24-არხიანი Form C რელეების (24 V) დამხმარე დაფა, Opto-22-თან თავსებადი, DB37 კონექტორი, DIN-რელსზე მონტაჟი.", en: "24-channel Form C relay (24 V) daughter board, Opto-22 compatible, DB37 connector, DIN-rail mounting."}
+  - name: "MDR-100-24"
+    page: /products/automation/mdr-100-24.html
+    vendor: "Korenix"
+    url: "https://ipc2u.com/catalog/mdr-100-24/"
+    image: "/assets/img/items/mdr-100-24/1.jpg"
+    type: {ka: "სამრეწველო კვების ბლოკი", en: "Industrial power supply"}
+    spec: {ka: "სამრეწველო კვების ბლოკი DIN-რელსზე: შესავალი 85–264 V AC / 120–370 V DC, გამოსავალი 24 V DC / 4 A.", en: "Industrial DIN-rail power supply: input 85–264 VAC / 120–370 VDC, output 24 VDC / 4 A."}

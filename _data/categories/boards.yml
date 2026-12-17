@@ -1,0 +1,41 @@
+# Category page data: Embedded boards. ka = Georgian, en = English.
+title: {ka: "ჩაშენებული დაფები", en: "Embedded boards"}
+lead: {ka: "ერთდაფიანი კომპიუტერები და სამრეწველო დედადაფები. შევარჩევთ ფორმ-ფაქტორის, პროცესორისა და სასიცოცხლო ციკლის მიხედვით.", en: "Single board computers and industrial motherboards. We select them by form factor, processor and product lifecycle."}
+image: /assets/img/products/embedded-board.jpg
+more_url: https://ipc2u.com/catalog/cpu-boards/
+products:
+  - name: "mITX-Q67EB"
+    page: /products/boards/mitx-q67eb.html
+    vendor: "GIGAIPC"
+    url: "https://ipc2u.com/catalog/mitx-q67eb/"
+    image: "/assets/img/items/mitx-q67eb/1.jpg"
+    type: {ka: "Mini-ITX დედადაფა", en: "Mini-ITX motherboard"}
+    spec: {ka: "Mini-ITX დედადაფა Intel Core i9/i7/i5/i3, Pentium ან Celeron (12/13 თაობა) პროცესორებისთვის: Q670E ჩიპსეტი, 64 GB-მდე DDR4, HDMI, DP, VGA, 1 × 2,5 GbE + 1 × GbE, 2 × COM, 4 × USB 3.2, 6 × USB 2.0, 4 × SATA, 2 × M.2, PCIe x16, 8-ბიტიანი GPIO, აუდიო, TPM, 0…60 °C.", en: "Mini-ITX motherboard for Intel 12th/13th Gen Core i9/i7/i5/i3, Pentium or Celeron: Q670E chipset, up to 64 GB DDR4, HDMI, DP, VGA, 1 × 2.5 GbE + 1 × GbE, 2 × COM, 4 × USB 3.2, 6 × USB 2.0, 4 × SATA, 2 × M.2, PCIe x16, 8-bit GPIO, audio, TPM, 0…60 °C."}
+  - name: "IMB760-C627A-IPMI SP"
+    page: /products/boards/imb760-c627a-ipmisp.html
+    vendor: "Axiomtek"
+    url: "https://ipc2u.com/catalog/imb760-c627a-ipmisp/"
+    image: "/assets/img/items/imb760-c627a-ipmisp/1.jpg"
+    type: {ka: "სერვერის ATX დედადაფა", en: "Server ATX motherboard"}
+    spec: {ka: "ATX დედადაფა ორი LGA4189 სოკეტით Intel Xeon Scalable (Ice Lake-SP) პროცესორებისთვის: Intel C627A, DDR4, VGA, 2 × GbE, IPMI, 1 × COM, 6 × USB 3.2, 6 × USB 2.0, 2 × M.2 Key-M NVMe, 4 × PCIe x16, 2 × PCIe x8.", en: "ATX motherboard with 2 × LGA4189 sockets for Intel Xeon Scalable (Ice Lake-SP): Intel C627A, DDR4, VGA, 2 × GbE, IPMI, 1 × COM, 6 × USB 3.2, 6 × USB 2.0, 2 × M.2 Key-M NVMe, 4 × PCIe x16, 2 × PCIe x8."}
+  - name: "X200-i5"
+    page: /products/boards/x200-i5.html
+    vendor: "NEXCOM"
+    url: "https://ipc2u.com/catalog/x200-i5/"
+    image: "/assets/img/items/x200-i5/1.jpg"
+    type: {ka: "ჩაშენებული დაფა", en: "Embedded board"}
+    spec: {ka: "დაბალი მოხმარების ჩაშენებული დაფა Intel Core i5-1145G7E პროცესორით: DDR4, HDMI, DP++, eDP, 2 × GbE, 4 × USB 3.2, 4 × USB 2.0, M.2 2280 Key-M, M.2 2230 Key-E, SATA 3, GPIO, აუდიო, კვება 12 V DC, −20…70 °C.", en: "Low-power embedded board with Intel Core i5-1145G7E: DDR4, HDMI, DP++, eDP, 2 × GbE, 4 × USB 3.2, 4 × USB 2.0, M.2 2280 Key-M, M.2 2230 Key-E, SATA 3, GPIO, audio, 12 VDC, −20…70 °C."}
+  - name: "WL051-ECC-8145UE"
+    page: /products/boards/wl051-ecc-8145ue.html
+    vendor: "DFI"
+    url: "https://ipc2u.com/catalog/wl051-ecc-8145ue/"
+    image: "/assets/img/items/wl051-ecc-8145ue/1.jpg"
+    type: {ka: "Pico-ITX დაფა", en: "Pico-ITX board"}
+    spec: {ka: "2,5″ Pico-ITX დაფა Intel Core i3-8145UE (2,2–3,9 GHz) პროცესორით: 16 GB-მდე DDR4 2400, DP++, HDMI + eDP, 2 × GbE, 4 × USB, 1 × RS-232/422/485, 8-ბიტიანი DIO, აუდიო, M.2 E-Key 2230, 2 × M.2 B-Key 3042, −30…80 °C.", en: "2.5″ Pico-ITX board with Intel Core i3-8145UE (2.2–3.9 GHz): up to 16 GB DDR4 2400, DP++, HDMI + eDP, 2 × GbE, 4 × USB, 1 × RS-232/422/485, 8-bit DIO, audio, M.2 E-Key 2230, 2 × M.2 B-Key 3042, −30…80 °C."}
+  - name: "MBD-X13SAE-B"
+    page: /products/boards/mbd-x13sae-b.html
+    vendor: "Supermicro"
+    url: "https://ipc2u.com/catalog/mbd-x13sae-b/"
+    image: "/assets/img/items/mbd-x13sae-b/1.jpg"
+    type: {ka: "ATX დედადაფა", en: "ATX motherboard"}
+    spec: {ka: "ATX დედადაფა Intel Core i9/i7/i5/i3 (12/13 თაობა, LGA1700) პროცესორებისთვის: Intel W680, 128 GB-მდე DDR5 ECC/non-ECC, HDMI/DP/DVI-D, 8 × SATA, 1 × GbE + 1 × 2,5 GbE, 4 × USB 2.0, 8 × USB 3.2, 3 × M.2 Key-M, 2 × PCIe x4, 2 × PCIe x16, 0…50 °C.", en: "ATX motherboard for Intel 12th/13th Gen Core i9/i7/i5/i3 (LGA1700): Intel W680, up to 128 GB DDR5 ECC/non-ECC, HDMI/DP/DVI-D, 8 × SATA, 1 × GbE + 1 × 2.5 GbE, 4 × USB 2.0, 8 × USB 3.2, 3 × M.2 Key-M, 2 × PCIe x4, 2 × PCIe x16, 0…50 °C."}

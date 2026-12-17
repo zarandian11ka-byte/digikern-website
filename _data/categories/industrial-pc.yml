@@ -1,0 +1,41 @@
+# Category page data: Industrial PCs. ka = Georgian, en = English.
+title: {ka: "სამრეწველო კომპიუტერები", en: "Industrial PCs"}
+lead: {ka: "უქულერო, ბლოკური, პანელური და კარადაში სამონტაჟო კომპიუტერები 24/7 მუშაობისთვის. შევარჩევთ ტემპერატურის, პორტებისა და მონტაჟის მიხედვით.", en: "Fanless, box, panel and rackmount computers for 24/7 operation. We select them by temperature range, ports and mounting."}
+image: /assets/img/products/industrial-pc.jpg
+more_url: https://ipc2u.com/catalog/industrial-computer/
+products:
+  - name: "MEGA-3113"
+    page: /products/industrial-pc/mega-3113.html
+    vendor: "Arestech"
+    url: "https://ipc2u.com/catalog/mega-3113/"
+    image: "/assets/img/products/industrial-pc/mega-3113.webp"
+    type: {ka: "GPU კომპიუტერი", en: "GPU computer"}
+    spec: {ka: "მაღალი წარმადობის GPU კომპიუტერი Intel Core i3/i5/i7 (8–9 თაობა) პროცესორით: VGA, DVI-D, DP, 3 × GbE, 6 × USB 3.2, 6 × RS-232/422/485, 2 × mSATA, 4 × 2,5″ SATA, 1 × PCIe x16 და 2 × PCIe x8 სლოტი, კვება 9–48 V DC, −40…60 °C.", en: "High-performance GPU computer with Intel 8th/9th Gen Core i3/i5/i7: VGA, DVI-D, DP, 3 × GbE, 6 × USB 3.2, 6 × RS-232/422/485, 2 × mSATA, 4 × 2.5″ SATA bays, 1 × PCIe x16 and 2 × PCIe x8 slots, 9–48 VDC, −40…60 °C."}
+  - name: "XPPC-24-200A"
+    page: /products/industrial-pc/xppc-24-200a.html
+    vendor: "NEXCOM"
+    url: "https://ipc2u.com/catalog/xppc-24-200a/"
+    image: "/assets/img/products/industrial-pc/xppc-24-200a.webp"
+    type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+    spec: {ka: "23,8″ უქულერო პანელური კომპიუტერი: 1920 × 1080, 350 cd/m², ოპტიკური შეწებება, PCAP სენსორი, Intel Core i5/i3 (11 თაობა), 32 GB-მდე DDR4, HDMI, DP, 2 × GbE, 1 × RS-232/422/485, 4 × USB 3.0, 2 × M.2, 0…50 °C.", en: "23.8″ fanless panel PC: 1920 × 1080, 350 cd/m², optical bonding, PCAP touch, Intel 11th Gen Core i5/i3, up to 32 GB DDR4, HDMI, DP, 2 × GbE, 1 × RS-232/422/485, 4 × USB 3.0, 2 × M.2, 0…50 °C."}
+  - name: "ROBUSTAB-RTC-M81-Tablet-M"
+    page: /products/industrial-pc/robustab-rtc-m81-tablet-m.html
+    vendor: "IPC2U"
+    url: "https://ipc2u.com/catalog/robustab-rtc-m81-tablet-m/"
+    image: "/assets/img/products/industrial-pc/robustab-rtc-m81-tablet-m.webp"
+    type: {ka: "დაცული პლანშეტი", en: "Rugged tablet"}
+    spec: {ka: "8″ დაცული IP67 პლანშეტი: MTK6771 რვაბირთვიანი პროცესორი, 1280 × 800, 700 nits, 4 GB მეხსიერება, 64–128 GB საცავი, USB-C, Mini-HDMI, LAN, NFC, LTE, GPS, Wi-Fi, Bluetooth 4.2, 13 და 5 MP კამერები, 10 000 mAh აკუმულატორი, Android 11.", en: "8″ rugged IP67 tablet: MTK6771 octa-core, 1280 × 800, 700 nits, 4 GB RAM, 64–128 GB storage, USB-C, Mini-HDMI, LAN, NFC, LTE, GPS, Wi-Fi, Bluetooth 4.2, 13 and 5 MP cameras, 10,000 mAh battery, Android 11."}
+  - name: "JBC511F9K-1047-B"
+    page: /products/industrial-pc/jbc511f9k-1047-b.html
+    vendor: "JetWay"
+    url: "https://ipc2u.com/catalog/jbc511f9k-1047-b/"
+    image: "/assets/img/products/industrial-pc/jbc511f9k-1047-b.webp"
+    type: {ka: "ჩაშენებული მინი-კომპიუტერი", en: "Embedded mini PC"}
+    spec: {ka: "ჩაშენებული მინი-კომპიუტერი Intel Celeron 1047UE (1,4 GHz) პროცესორით: 16 GB-მდე DDR3L, VGA, HDMI, 1 × GbE, 7 × USB, 4 × COM, 2,5″ დისკის ადგილი, Mini-PCIe, აუდიო, კვება 9–24 V DC.", en: "Embedded mini PC with Intel Celeron 1047UE (1.4 GHz): up to 16 GB DDR3L, VGA, HDMI, 1 × GbE, 7 × USB, 4 × COM, 2.5″ drive bay, Mini-PCIe, audio, 9–24 VDC."}
+  - name: "R12FA3S-GCM2"
+    page: /products/industrial-pc/r12fa3s-gcm2.html
+    vendor: "Winmate"
+    url: "https://ipc2u.com/catalog/r12fa3s-gcm2/"
+    image: "/assets/img/products/industrial-pc/r12fa3s-gcm2.webp"
+    type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+    spec: {ka: "12,1″ უქულერო პანელური კომპიუტერი: 1024 × 768, PCAP სენსორი, Freescale iMX6 ორბირთვიანი პროცესორი (1 GHz), 1 GB მეხსიერება, 64 GB eMMC, წინა პანელი IP65, კვება 9–24 V DC, Android 4.4.", en: "12.1″ fanless panel PC: 1024 × 768, PCAP touch, Freescale iMX6 dual-core (1 GHz), 1 GB RAM, 64 GB eMMC, IP65 front, 9–24 VDC, Android 4.4."}

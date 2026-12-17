@@ -1,0 +1,41 @@
+# Category page data: Touch panel PCs and displays. ka = Georgian, en = English.
+title: {ka: "სენსორული პანელური კომპიუტერები და ეკრანები", en: "Touch panel PCs and displays"}
+lead: {ka: "სენსორული პანელური კომპიუტერები და ოპერატორის პანელები (HMI) დანადგარებისა და კიოსკებისთვის. შევარჩევთ ზომის, დაცვის კლასის (IP) და სენსორის ტიპის მიხედვით.", en: "Touch panel computers and HMI for machines and kiosks. We select them by size, protection class (IP) and touch type."}
+image: /assets/img/products/panel-pc.jpg
+more_url: https://ipc2u.com/catalog/industrial-computer/panel-pc/
+products:
+  - name: "XPPC-24-200A"
+    page: /products/industrial-pc/xppc-24-200a.html
+    vendor: "NEXCOM"
+    url: "https://ipc2u.com/catalog/xppc-24-200a/"
+    image: "/assets/img/items/xppc-24-200a/1.jpg"
+    type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+    spec: {ka: "23,8″ უქულერო პანელური კომპიუტერი: 1920 × 1080, 350 cd/m², ოპტიკური შეწებება, PCAP სენსორი, Intel Core i5/i3 (11 თაობა), 32 GB-მდე DDR4, HDMI, DP, 2 × GbE, 1 × RS-232/422/485, 4 × USB 3.0, 2 × M.2, 0…50 °C.", en: "23.8″ fanless panel PC: 1920 × 1080, 350 cd/m², optical bonding, PCAP touch, Intel 11th Gen Core i5/i3, up to 32 GB DDR4, HDMI, DP, 2 × GbE, 1 × RS-232/422/485, 4 × USB 3.0, 2 × M.2, 0…50 °C."}
+  - name: "R12FA3S-GCM2"
+    page: /products/industrial-pc/r12fa3s-gcm2.html
+    vendor: "Winmate"
+    url: "https://ipc2u.com/catalog/r12fa3s-gcm2/"
+    image: "/assets/img/items/r12fa3s-gcm2/1.jpg"
+    type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+    spec: {ka: "12,1″ უქულერო პანელური კომპიუტერი: 1024 × 768, PCAP სენსორი, Freescale (NXP) iMX6 ორბირთვიანი პროცესორი (1 GHz), 1 GB მეხსიერება, 64 GB eMMC, წინა პანელი IP65, კვება 9–24 V DC, Android 4.4.", en: "12.1″ fanless panel PC: 1024 × 768, PCAP touch, Freescale (NXP) iMX6 dual-core (1 GHz), 1 GB RAM, 64 GB eMMC, IP65 front, 9–24 VDC, Android 4.4."}
+  - name: "CVP2150P-8GAD-M"
+    page: /products/panel-pc/cvp2150p-8gad-m.html
+    vendor: "IPC2U"
+    url: "https://ipc2u.com/catalog/cvp2150p-8gad-m/"
+    image: "/assets/img/items/cvp2150p-8gad-m/1.jpg"
+    type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+    spec: {ka: "21,5″ სენსორული პანელური კომპიუტერი Intel Core i9/i7/i5/i3, Pentium ან Celeron (10 თაობა) პროცესორით: H410 ჩიპსეტი, 32 GB-მდე DDR4, 2 × HDMI, 4 × USB 3.0, 2 × USB 2.0, 2 × M.2, Mini PCIe, 2 × RS-232 (სურვილისამებრ 2 × RS-232/422/485), 2 × LAN, აუდიო, კვება 12 V DC, 0…60 °C.", en: "21.5″ touch panel PC with Intel 10th Gen Core i9/i7/i5/i3, Pentium or Celeron: H410 chipset, up to 32 GB DDR4, 2 × HDMI, 4 × USB 3.0, 2 × USB 2.0, 2 × M.2, Mini PCIe, 2 × RS-232 (optional 2 × RS-232/422/485), 2 × LAN, audio, 12 VDC, 0…60 °C."}
+  - name: "WMP-24P-Series"
+    page: /products/panel-pc/wmp-24p-series.html
+    vendor: "Wincomm"
+    url: "https://ipc2u.com/catalog/wmp-24p-series/"
+    image: "/assets/img/items/wmp-24p-series/1.jpg"
+    type: {ka: "სამედიცინო პანელური კომპიუტერი", en: "Medical panel PC"}
+    spec: {ka: "23,8″ უქულერო სამედიცინო პანელური კომპიუტერი: 1920 × 1080, PCAP სენსორი, 250 cd/m², Intel Core i7/i5/i3 ან Celeron (12 თაობა), 64 GB-მდე DDR5, DP, 2 × HDMI, 1 × GbE + 1 × 2,5 GbE, 2 × COM, 4 × USB 3.2, PCIe x4, 2 × M.2, აუდიო, კვება 14–24 V DC, 0…40 °C.", en: "23.8″ fanless medical panel PC: 1920 × 1080, PCAP touch, 250 cd/m², Intel 12th Gen Core i7/i5/i3 or Celeron, up to 64 GB DDR5, DP, 2 × HDMI, 1 × GbE + 1 × 2.5 GbE, 2 × COM, 4 × USB 3.2, PCIe x4, 2 × M.2, audio, 14–24 VDC, 0…40 °C."}
+  - name: "V80J-M"
+    page: /products/panel-pc/v80j-m.html
+    vendor: "ONERugged"
+    url: "https://ipc2u.com/catalog/v80j-m/"
+    image: "/assets/img/items/v80j-m/1.jpg"
+    type: {ka: "ავტომობილის პანელური კომპიუტერი", en: "Vehicle panel PC"}
+    spec: {ka: "8″ ავტომობილის პანელური კომპიუტერი, სრული IP65: PCAP სენსორი, 1280 × 800, 1000 cd/m², Intel Celeron N5100, 8 GB LPDDR3, 128 GB eMMC, M12 GbE LAN, USB 3.0, M12 (USB/CAN/CVBS), M12 (RS-232/RS-485), SIM, Wi-Fi/Bluetooth, GPS, სურვილისამებრ აკუმულატორი, კვება 19 V DC (M12), −20…60 °C.", en: "8″ vehicle panel PC, full IP65: PCAP touch, 1280 × 800, 1000 cd/m², Intel Celeron N5100, 8 GB LPDDR3, 128 GB eMMC, M12 GbE LAN, USB 3.0, M12 (USB/CAN/CVBS), M12 (RS-232/RS-485), SIM, Wi-Fi/Bluetooth, GPS, optional battery, 19 VDC (M12), −20…60 °C."}

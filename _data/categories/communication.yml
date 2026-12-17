@@ -1,0 +1,41 @@
+# Category page data: Industrial communication. ka = Georgian, en = English.
+title: {ka: "სამრეწველო კავშირი", en: "Industrial communication"}
+lead: {ka: "ეთერნეტ-კომუტატორები, სერიული სერვერები, როუტერები და კარიბჭეები. შევარჩევთ პროტოკოლების, პორტებისა და გარემო პირობების მიხედვით.", en: "Ethernet switches, serial servers, routers and gateways. We select them by protocols, ports and environmental conditions."}
+image: /assets/img/products/communication.jpg
+more_url: https://ipc2u.com/catalog/industrial-communication/
+products:
+  - name: "NPort 5150"
+    page: /products/communication/nport5150.html
+    vendor: "MOXA"
+    url: "https://ipc2u.com/catalog/nport5150/"
+    image: "/assets/img/items/nport5150/1.jpg"
+    type: {ka: "სერიული მოწყობილობის სერვერი", en: "Serial device server"}
+    spec: {ka: "1-პორტიანი სერიული მოწყობილობის სერვერი RS-232/422/485 ინტერფეისით — სერიული მოწყობილობების ეთერნეტ-ქსელთან დასაკავშირებლად.", en: "1-port RS-232/422/485 serial device server — connects serial devices to an Ethernet network."}
+  - name: "RIO-9830"
+    page: /products/communication/rio-9830.html
+    vendor: "ICP DAS"
+    url: "https://ipc2u.com/catalog/rio-9830/"
+    image: "/assets/img/items/rio-9830/1.jpg"
+    type: {ka: "განაწილებული შეტანა-გამოტანის სისტემა", en: "Distributed I/O system"}
+    spec: {ka: "რეზერვირებული განაწილებული შეტანა-გამოტანის სისტემა Modbus TCP სერვერით: 8 გაფართოების სლოტი, კომპლექტში 2 × RPM-D24 და 2 × RCM-MTCP, კვება 24 V DC, რეზერვირებული კვება, −25…70 °C.", en: "Redundant distributed I/O system with Modbus TCP server: 8 expansion slots, includes 2 × RPM-D24 and 2 × RCM-MTCP, 24 VDC, redundant power, −25…70 °C."}
+  - name: "WDAP-3000AX"
+    page: /products/communication/wdap-3000ax.html
+    vendor: "Planet"
+    url: "https://ipc2u.com/catalog/wdap-3000ax/"
+    image: "/assets/img/items/wdap-3000ax/1.jpg"
+    type: {ka: "გარე უკაბელო წვდომის წერტილი", en: "Outdoor wireless access point"}
+    spec: {ka: "გარე უკაბელო წვდომის წერტილი IP67: Wi-Fi 6 (802.11ax), ორი დიაპაზონი 2,4/5 GHz, 1 × გიგაბიტიანი პორტი PoE+ კვებით, 4 გარე ანტენა (N-ტიპი), 8 SSID, 4094 VLAN, −40…70 °C.", en: "Outdoor wireless AP, IP67: Wi-Fi 6 (802.11ax), dual-band 2.4/5 GHz, 1 × Gigabit port with PoE+ power, 4 external antennas (N-type), 8 SSIDs, 4094 VLANs, −40…70 °C."}
+  - name: "IFA-1610"
+    page: /products/communication/ifa-1610.html
+    vendor: "NEXCOM"
+    url: "https://ipc2u.com/catalog/ifa-1610/"
+    image: "/assets/img/items/ifa-1610/1.jpg"
+    type: {ka: "სამრეწველო როუტერი ფაირვოლით", en: "Industrial firewall router"}
+    spec: {ka: "სამრეწველო როუტერი ფაირვოლითა და VPN-ით: 1 × გიგაბიტიანი WAN, 1 × გიგაბიტიანი LAN, 2 × USB, 1 × RS-232/422/485, კვება 24 V DC, 0…60 °C.", en: "Industrial firewall router with VPN: 1 × Gigabit WAN, 1 × Gigabit LAN, 2 × USB, 1 × RS-232/422/485, 24 VDC, 0…60 °C."}
+  - name: "STE100A-232"
+    page: /products/communication/ste100a-232.html
+    vendor: "CTC Union"
+    url: "https://ipc2u.com/catalog/ste100a-232/"
+    image: "/assets/img/items/ste100a-232/1.jpg"
+    type: {ka: "სერიული მოწყობილობის სერვერი", en: "Serial device server"}
+    spec: {ka: "სერიული მოწყობილობის სერვერი: 1 × RS-232 → ეთერნეტი (10/100 Mbps), კვება 12–48 V DC, 0…60 °C.", en: "Serial device server: 1 × RS-232 to Ethernet (10/100 Mbps), 12–48 VDC, 0…60 °C."}

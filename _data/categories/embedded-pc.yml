@@ -1,0 +1,41 @@
+# Category page data: Embedded systems. ka = Georgian, en = English.
+title: {ka: "ჩაშენებული სისტემები", en: "Embedded systems"}
+lead: {ka: "კომპაქტური ჩაშენებული კომპიუტერები და ადგილზე მონაცემთა დამუშავების მოწყობილობები. შევარჩევთ პროცესორის, ზომისა და კვების მიხედვით.", en: "Compact embedded and edge computers. We select them by processor, size and power supply."}
+image: /assets/img/products/embedded-pc.jpg
+more_url: https://ipc2u.com/catalog/industrial-computer/embedded-box-pc/
+products:
+  - name: "MEGA-3113"
+    page: /products/industrial-pc/mega-3113.html
+    vendor: "Arestech"
+    url: "https://ipc2u.com/catalog/mega-3113/"
+    image: "/assets/img/items/mega-3113/1.jpg"
+    type: {ka: "GPU კომპიუტერი", en: "GPU computer"}
+    spec: {ka: "მაღალი წარმადობის GPU კომპიუტერი Intel Core i3/i5/i7 (8–9 თაობა) პროცესორით: VGA, DVI-D, DP, 3 × GbE, 6 × USB 3.2, 6 × RS-232/422/485, 2 × mSATA, 4 × 2,5″ SATA, 1 × PCIe x16 და 2 × PCIe x8 სლოტი, კვება 9–48 V DC, −40…60 °C.", en: "High-performance GPU computer with Intel 8th/9th Gen Core i3/i5/i7: VGA, DVI-D, DP, 3 × GbE, 6 × USB 3.2, 6 × RS-232/422/485, 2 × mSATA, 4 × 2.5″ SATA bays, 1 × PCIe x16 and 2 × PCIe x8 slots, 9–48 VDC, −40…60 °C."}
+  - name: "JBC511F9K-1047-B"
+    page: /products/industrial-pc/jbc511f9k-1047-b.html
+    vendor: "JetWay"
+    url: "https://ipc2u.com/catalog/jbc511f9k-1047-b/"
+    image: "/assets/img/items/jbc511f9k-1047-b/1.jpg"
+    type: {ka: "ჩაშენებული მინი-კომპიუტერი", en: "Embedded mini PC"}
+    spec: {ka: "ჩაშენებული მინი-კომპიუტერი Intel Celeron 1047UE (1,4 GHz) პროცესორით: 16 GB-მდე DDR3L, VGA, HDMI, 1 × GbE, 7 × USB, 4 × COM, 2,5″ დისკის ადგილი, Mini-PCIe, აუდიო, კვება 9–24 V DC.", en: "Embedded mini PC with Intel Celeron 1047UE (1.4 GHz): up to 16 GB DDR3L, VGA, HDMI, 1 × GbE, 7 × USB, 4 × COM, 2.5″ drive bay, Mini-PCIe, audio, 9–24 VDC."}
+  - name: "ADX645-E0TL-M"
+    page: /products/embedded-pc/adx645-e0tl-m.html
+    vendor: "IPC2U"
+    url: "https://ipc2u.com/catalog/adx645-e0tl-m/"
+    image: "/assets/img/items/adx645-e0tl-m/1.jpg"
+    type: {ka: "DIN-რელსის ჩაშენებული კომპიუტერი", en: "DIN-rail embedded PC"}
+    spec: {ka: "ჩაშენებული კომპიუტერი DIN-რელსზე: Intel Core i3/i5/i7 (11 თაობა), 64 GB-მდე DDR4, HDMI/VGA, 3 × 2,5 GbE, 4 × RS-232/422/485, 4 × USB 2.0, 8-ბიტიანი DIO, SIM, M.2 Key-B, M.2 Key-M, Mini-PCIe, აუდიო, კვება 9–36 V DC, −20…60 °C.", en: "DIN-rail embedded PC: Intel 11th Gen Core i3/i5/i7, up to 64 GB DDR4, HDMI/VGA, 3 × 2.5 GbE, 4 × RS-232/422/485, 4 × USB 2.0, 8-bit DIO, SIM, M.2 Key-B, M.2 Key-M, Mini-PCIe, audio, 9–36 VDC, −20…60 °C."}
+  - name: "nROK-6222-IMIoT"
+    page: /products/embedded-pc/nrok-6222-imiot.html
+    vendor: "NEXCOM"
+    url: "https://ipc2u.com/catalog/nrok-6222-imiot/"
+    image: "/assets/img/items/nrok-6222-imiot/1.jpg"
+    type: {ka: "სატრანსპორტო ჩაშენებული კომპიუტერი", en: "In-vehicle embedded computer"}
+    spec: {ka: "სატრანსპორტო ჩაშენებული კომპიუტერი Intel Atom E3950 (1,6–2 GHz) პროცესორით: 4 GB DDR3L, Intel Movidius Myriad X VPU, 2 × HDMI, VGA, DIO, 5 × M12 გიგაბიტიანი LAN, 3 × COM, USB, CAN 2.0B, GPS, 2 × 2,5″ SATA, SD, 3 × mPCIe, 2 × SIM, კვება 9–48 V DC.", en: "In-vehicle embedded computer with Intel Atom E3950 (1.6–2 GHz): 4 GB DDR3L, Intel Movidius Myriad X VPU, 2 × HDMI, VGA, DIO, 5 × M12 Gigabit LAN, 3 × COM, USB, CAN 2.0B, GPS, 2 × 2.5″ SATA, SD, 3 × mPCIe, 2 × SIM, 9–48 VDC."}
+  - name: "QBiX-Jetson-NanoAHP-A1"
+    page: /products/embedded-pc/qbix-jetson-nanoahp-a1.html
+    vendor: "GIGAIPC"
+    url: "https://ipc2u.com/catalog/qbix-jetson-nanoahp-a1/"
+    image: "/assets/img/items/qbix-jetson-nanoahp-a1/1.jpg"
+    type: {ka: "AI კომპიუტერი NVIDIA Jetson-ზე", en: "NVIDIA Jetson AI computer"}
+    spec: {ka: "უქულერო სამრეწველო კომპიუტერი NVIDIA Jetson Nano-ზე: Arm Cortex-A57 ოთხბირთვიანი პროცესორი, 4 GB LPDDR4, NVIDIA Maxwell GPU (128 CUDA ბირთვი), 2 × GbE, 8 × GbE PoE (სულ 120 W), HDMI, DP, 5 × USB, 4 × COM, DIO, 16 GB eMMC, 2,5″ SATA, Mini PCIe, კვება 54 V DC, −20…70 °C.", en: "Fanless industrial PC on NVIDIA Jetson Nano: Arm Cortex-A57 quad-core, 4 GB LPDDR4, NVIDIA Maxwell GPU (128 CUDA cores), 2 × GbE, 8 × GbE PoE (120 W total), HDMI, DP, 5 × USB, 4 × COM, DIO, 16 GB eMMC, 2.5″ SATA, Mini PCIe, 54 VDC, −20…70 °C."}
