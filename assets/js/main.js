@@ -5,6 +5,50 @@
   // edit a text here AND, for Georgian, in the HTML so they stay identical.
   var I18N = {
     ka: {
+      "nav.back": "ყველა კატეგორია",
+      "nav.backHome": "მთავარი გვერდი",
+      "nav.backNews": "ყველა სიახლე",
+      "nav.backSol": "ყველა გადაწყვეტილება",
+      "item.configs": "კონფიგურაციები",
+      "wa.label": "მოგვწერეთ WhatsApp-ში",
+      "wa.text": "გამარჯობა, Digikern! მაქვს შეკითხვა.",
+      "wa.item": "გამარჯობა, Digikern! მაინტერესებს",
+      "crumb.home": "მთავარი",
+      "item.ipc": "IPC2U-ზე ნახვა ↗",
+      "item.note": "ფასი და მიწოდების ვადა დამოკიდებულია კონფიგურაციასა და რაოდენობაზე. გიპასუხებთ 1 სამუშაო დღეში.",
+      "item.desc": "აღწერა",
+      "item.specs": "სპეციფიკაცია",
+      "item.files": "ფაილები",
+      "item.cta": "გაინტერესებთ",
+      "item.cta.text": "გამოგვიგზავნეთ მოთხოვნა — დაგიზუსტებთ კონფიგურაციას, ფასსა და მიწოდების ვადას.",
+      "cat.back": "← ყველა კატეგორია",
+      "cat.view": "მოდელების ნახვა ↓",
+      "cat.models.eyebrow": "მოდელები",
+      "cat.models": "პოპულარული მოდელები სხვადასხვა მწარმოებლისგან",
+      "cat.models.text": "ფასი დამოკიდებულია კონფიგურაციასა და რაოდენობაზე — დააჭირეთ „ფასის დაზუსტებას“ და 1 სამუშაო დღეში გიპასუხებთ.",
+      "cat.details": "დეტალები IPC2U-ზე ↗",
+      "cat.more.title": "გაინტერესებთ სხვა მოდელები?",
+      "cat.more.text": "IPC2U-ის კატალოგში ამ კატეგორიაში ასობით მოდელია. იპოვეთ სასურველი და გამოგვიგზავნეთ მისი დასახელება — ფასს დაგიზუსტებთ.",
+      "cat.more": "მეტი პროდუქტის ნახვა IPC2U-ზე ↗",
+      "prod.models": "მოდელების ნახვა →",
+      "sol.eyebrow": "გადაწყვეტილება",
+      "sol.request": "მოთხოვნის გაგზავნა",
+      "sol.view": "პროდუქციის ნახვა ↓",
+      "sol.vendors.eyebrow": "მწარმოებლები",
+      "sol.vendors": "ძირითადი მწარმოებლები",
+      "sol.vendors.text": "ბრენდები, რომლებიც ამ სფეროში წამყვანია და რომელთა ოფიციალური პარტნიორიც ვართ.",
+      "sol.types.eyebrow": "პროდუქციის ტიპები",
+      "sol.types": "ძირითადი პროდუქციის ტიპები",
+      "sol.models": "მოდელების ნახვა ↓",
+      "sol.div.title": "გჭირდებათ კონფიგურაციის შერჩევა?",
+      "sol.div.text": "გამოგვიგზავნეთ ამოცანა — შევარჩევთ თავსებად აპარატურას და დაგიზუსტებთ ფასსა და მიწოდების ვადას.",
+      "sol.req": "მოთხოვნა",
+      "sol.products.eyebrow": "პროდუქცია",
+      "sol.products": "პროდუქცია ტიპებისა და მწარმოებლების მიხედვით",
+      "sol.products.text": "ფასი დამოკიდებულია კონფიგურაციასა და რაოდენობაზე — დააჭირეთ „ფასის დაზუსტებას“ და გიპასუხებთ 1 სამუშაო დღეში.",
+      "sol.price": "ფასის დაზუსტება",
+      "ind.more": "გადაწყვეტილების ნახვა →",
+      "sol.back": "← ყველა გადაწყვეტილება",
       "cert.eyebrow": "სერტიფიკატები",
       "cert.title": "ოფიციალური პარტნიორობის სერტიფიკატები",
       "cert.text": "Digikern-ის ავტორიზაცია მწარმოებლებისგან. დააჭირეთ სერტიფიკატს სრული დოკუმენტის სანახავად.",
@@ -120,7 +164,7 @@
       "help.text": "ვერ არჩევთ ზუსტ მოდელს? გამოგვიგზავნეთ ტექნიკური მოთხოვნა — შევარჩევთ თავსებად კონფიგურაციას და მოგაწვდით ფასს.",
       "help.btn": "შერჩევის მოთხოვნა",
       "srv.eyebrow": "სერვისები",
-      "srv.title": "იდეიდან მომუშავე სისტემამდე",
+      "srv.title": "როგორ ვმუშაობთ",
       "srv.1": "კონსულტაცია",
       "srv.1.d": "ვაანალიზებთ თქვენს ამოცანას და გირჩევთ შესაფერის აპარატურასა და არქიტექტურას.",
       "srv.2": "ინდივიდუალური გადაწყვეტილებები",
@@ -182,6 +226,50 @@
       "map.title": "რუკა"
   },
     en: {
+      "nav.back": "All categories",
+      "nav.backHome": "Home page",
+      "nav.backNews": "All news",
+      "nav.backSol": "All solutions",
+      "item.configs": "Configurations",
+      "wa.label": "Message us on WhatsApp",
+      "wa.text": "Hello Digikern! I have a question.",
+      "wa.item": "Hello Digikern! I'm interested in",
+      "crumb.home": "Home",
+      "item.ipc": "View on IPC2U ↗",
+      "item.note": "Price and delivery time depend on configuration and quantity. We reply within 1 business day.",
+      "item.desc": "Description",
+      "item.specs": "Specification",
+      "item.files": "Files",
+      "item.cta": "Interested in",
+      "item.cta.text": "Send us a request — we'll confirm configuration, price and delivery time.",
+      "cat.back": "← All categories",
+      "cat.view": "View models ↓",
+      "cat.models.eyebrow": "Models",
+      "cat.models": "Popular models from different vendors",
+      "cat.models.text": "Price depends on configuration and quantity — click “Get price” and we'll reply within 1 business day.",
+      "cat.details": "Details on IPC2U ↗",
+      "cat.more.title": "Looking for other models?",
+      "cat.more.text": "The IPC2U catalog has hundreds of models in this category. Find the one you need and send us its name — we'll confirm the price.",
+      "cat.more": "View more products on IPC2U ↗",
+      "prod.models": "View models →",
+      "sol.eyebrow": "Solution",
+      "sol.request": "Send a request",
+      "sol.view": "View products ↓",
+      "sol.vendors.eyebrow": "Vendors",
+      "sol.vendors": "Key vendors",
+      "sol.vendors.text": "Leading brands in this field that we officially partner with.",
+      "sol.types.eyebrow": "Product types",
+      "sol.types": "Key product types",
+      "sol.models": "View models ↓",
+      "sol.div.title": "Need help choosing a configuration?",
+      "sol.div.text": "Send us your task — we'll select compatible hardware and confirm price and delivery time.",
+      "sol.req": "Request",
+      "sol.products.eyebrow": "Products",
+      "sol.products": "Products by type and vendor",
+      "sol.products.text": "Price depends on configuration and quantity — click “Get price” and we'll reply within 1 business day.",
+      "sol.price": "Get price",
+      "ind.more": "View solution →",
+      "sol.back": "← All solutions",
       "cert.eyebrow": "Certificates",
       "cert.title": "Official partnership certificates",
       "cert.text": "Digikern's authorizations from manufacturers. Click a certificate to view the full document.",
@@ -297,7 +385,7 @@
       "help.text": "Not sure which model fits? Send us your technical requirements — we'll select a compatible configuration and send you a price.",
       "help.btn": "Request selection help",
       "srv.eyebrow": "Services",
-      "srv.title": "From idea to working system",
+      "srv.title": "How it works",
       "srv.1": "Consulting",
       "srv.1.d": "We analyze your task and recommend the right hardware and architecture.",
       "srv.2": "Custom solutions",
@@ -399,6 +487,59 @@
     });
     try { localStorage.setItem("dk-lang", l); } catch (e) {}
     renderDynamic();
+    if (typeof updateWa === "function" && wa) updateWa();
+  }
+
+  // ---- WhatsApp button (bottom-left on every page) ----
+  var WA_NUMBER = "995511241619";
+  var wa = document.createElement("a");
+  wa.className = "wa-btn";
+  wa.target = "_blank";
+  wa.rel = "noopener";
+  wa.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7S23 3 16 3zm0 23.1c-2 0-3.9-.6-5.6-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7 0-5.8 4.8-10.5 10.7-10.5s10.6 4.7 10.6 10.5S21.9 26.1 16 26.1zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.5c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>';
+  document.body.appendChild(wa);
+  function updateWa() {
+    var msg = t("wa.text");
+    if (document.body.getAttribute("data-page") === "item") {
+      var h = document.querySelector(".item__info h1");
+      if (h) msg = t("wa.item") + " " + h.textContent.trim() + ".";
+    }
+    wa.href = "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg);
+    wa.setAttribute("aria-label", t("wa.label"));
+    wa.title = t("wa.label");
+  }
+
+  // ---- Floating back button on every inner page (not on the homepage) ----
+  var pageType = document.body.getAttribute("data-page");
+  var logo = document.querySelector(".header__logo");
+  var homeUrl = logo ? logo.href.split("#")[0] : "index.html";
+  var siteBase = homeUrl.replace(/index\.html$/, "");
+  var BACK = {
+    category: { key: "nav.back", url: homeUrl + "#products" },
+    item: { key: "nav.back", url: homeUrl + "#products" },
+    post: { key: "nav.backNews", url: siteBase + "news.html" },
+    news: { key: "nav.backHome", url: homeUrl },
+    shop: { key: "nav.backHome", url: homeUrl },
+    solution: { key: "nav.backSol", url: homeUrl + "#industries" }
+  };
+  var backCfg = BACK[pageType];
+  if (backCfg) {
+    var backBtn = document.createElement("button");
+    backBtn.type = "button";
+    backBtn.className = "back-btn";
+    backBtn.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="' + backCfg.key + '">' + I18N[lang][backCfg.key] + '</span>';
+    document.body.appendChild(backBtn);
+    nodes = document.querySelectorAll("[data-i18n]");
+    backBtn.addEventListener("click", function () { location.href = backCfg.url; });
+    // always visible on inner pages
+    backBtn.classList.add("show");
+    // product pages: sit at the header until the tab bar sticks, then drop below it
+    var stickTabs = document.querySelector(".item-tabs");
+    if (stickTabs) {
+      var placeBack = function () { backBtn.classList.toggle("below-tabs", stickTabs.getBoundingClientRect().top <= 80); };
+      window.addEventListener("scroll", placeBack, { passive: true });
+      placeBack();
+    }
   }
 
   // ---- Dates, news and IPC2U feeds ----
@@ -498,9 +639,9 @@
   }
 
   // Shop "request a quote" buttons prefill the contact form
-  document.querySelectorAll("[data-quote]").forEach(function (b) {
+  document.querySelectorAll("[data-quote], [data-quote-ka]").forEach(function (b) {
     b.addEventListener("click", function () {
-      try { sessionStorage.setItem("dk-quote", b.getAttribute("data-quote")); } catch (e) {}
+      try { sessionStorage.setItem("dk-quote", b.getAttribute("data-quote-" + lang) || b.getAttribute("data-quote")); } catch (e) {}
     });
   });
 
@@ -540,6 +681,40 @@
       var body = "Name / company: " + f.name.value + "\nContact: " + c + "\nRequest type: " + topic + "\n\n" + f.message.value;
       window.location.href = "mailto:sales@digikern.com?subject=" + encodeURIComponent("[Website] " + topic) + "&body=" + encodeURIComponent(body);
     });
+  }
+
+  // Product page: gallery thumbnails and tabs
+  var gmain = document.getElementById("galleryMain");
+  document.querySelectorAll(".gallery__thumb").forEach(function (b) {
+    b.addEventListener("click", function () {
+      gmain.src = b.getAttribute("data-src");
+      document.querySelectorAll(".gallery__thumb").forEach(function (x) { x.classList.toggle("on", x === b); });
+    });
+  });
+  // Tabs: highlight the section whose heading has passed under the sticky tab bar
+  var tabs = Array.prototype.slice.call(document.querySelectorAll(".item-tabs a"));
+  var tabBar = document.querySelector(".item-tabs");
+  var blocks = Array.prototype.slice.call(document.querySelectorAll(".item-block"));
+  if (tabs.length && blocks.length) {
+    var lockUntil = 0;
+    var setOn = function (id) { tabs.forEach(function (a) { a.classList.toggle("on", a.getAttribute("href") === "#" + id); }); };
+    var spy = function () {
+      if (Date.now() < lockUntil) return;
+      var line = tabBar.getBoundingClientRect().bottom + 24;
+      var cur = blocks[0].id;
+      blocks.forEach(function (b) { if (b.getBoundingClientRect().top <= line) cur = b.id; });
+      if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) {
+        // at the very bottom: last block that is visible
+        blocks.forEach(function (b) { if (b.getBoundingClientRect().top < window.innerHeight) cur = b.id; });
+      }
+      setOn(cur);
+    };
+    tabs.forEach(function (a) {
+      a.addEventListener("click", function () { setOn(a.getAttribute("href").slice(1)); lockUntil = Date.now() + 900; });
+    });
+    window.addEventListener("scroll", spy, { passive: true });
+    window.addEventListener("resize", spy);
+    spy();
   }
 
   var y = document.getElementById("year");
