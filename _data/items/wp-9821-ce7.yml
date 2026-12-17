@@ -1,0 +1,92 @@
+# Product page data: WP-9821-CE7 (source: ipc2u.com). ka = Georgian, en = English.
+name: "WP-9821-CE7"
+vendor: "ICP DAS"
+category: "automation"
+url: "https://ipc2u.com/catalog/wp-9821-ce7/"
+category_name: {ka: "ინდუსტრიული ავტომატიზაცია", en: "Industrial automation"}
+type: {ka: "სამრეწველო კონტროლერი", en: "Industrial controller"}
+short: {ka: "PC-თავსებადი სამრეწველო კონტროლერი Cortex-A8 (1 GHz) პროცესორით: 256 MB Flash, 128 KB MRAM, 1 × RS-232, 1 × RS-485, 2 × RS-232/485, 2 × ეთერნეტი, Windows CE 7.0, 8 გაფართოების სლოტი.", en: "PC-compatible industrial controller with Cortex-A8 (1 GHz): 256 MB Flash, 128 KB MRAM, 1 × RS-232, 1 × RS-485, 2 × RS-232/485, 2 × Ethernet, Windows CE 7.0, 8 expansion slots."}
+images:
+  - "/assets/img/items/wp-9821-ce7/1.jpg"
+  - "/assets/img/items/wp-9821-ce7/2.jpg"
+  - "/assets/img/items/wp-9821-ce7/3.jpg"
+highlights:
+  - {ka: "ARM Cortex-A8, 1 GHz, Windows CE 7.0", en: "ARM Cortex-A8, 1 GHz, Windows CE 7.0"}
+  - {ka: "პროგრამირება C#, VB.NET, C++ (Visual Studio)", en: "Programming in C#, VB.NET, C++ (Visual Studio)"}
+  - {ka: "8 სლოტი I-9K და I-97K მოდულებისთვის", en: "8 slots for I-9K and I-97K modules"}
+  - {ka: "4 COM პორტი, 2 × გიგაბიტიანი ეთერნეტი", en: "4 COM ports, 2 × Gigabit Ethernet"}
+description:
+  - {ka: "ტრადიციული PLC-ებისგან განსხვავებით, WP-9000-CE7 სერია მუშაობს .NET Compact Framework 3.5-ზე და პროგრამირდება Microsoft Visual Studio .NET 2008-ით (C#, Visual Basic .NET, C++). ამიტომ მართვის პროგრამების შექმნა და მხარდაჭერა შეუძლიათ ჩვეულებრივ Windows-დეველოპერებს, მწარმოებლის სპეციალური ინსტრუმენტების გარეშე. ჩაშენებულია ვებ-სერვერი, FTP სერვერი და SQL სერვერი მონაცემების ადგილზე შესანახად.", en: "Unlike traditional PLCs, the WP-9000-CE7 series runs .NET Compact Framework 3.5 and is programmed with Microsoft Visual Studio .NET 2008 (C#, Visual Basic .NET, C++). So control applications can be built and maintained by regular Windows developers without vendor-specific tools. A web server, FTP server and SQL server for local data logging are built in."}
+  - {ka: "WP-9821-CE7-ს აქვს რვა სლოტი ICP DAS-ის I-9K სერიის შეტანა-გამოტანის მოდულებისთვის (ანალოგური, ციფრული, მთვლელები) და I-97K სერიის სერიული მოდულებისთვის (RS-232, RS-485, PROFIBUS). ოთხი სერიული პორტიდან ორს აქვს 3000 V DC იზოლაცია, ხოლო ორი დამოუკიდებელი გიგაბიტიანი ეთერნეტ-პორტი საშუალებას იძლევა, მართვის და საოფისე ქსელები ერთმანეთისგან გაიმიჯნოს.", en: "WP-9821-CE7 has eight slots for ICP DAS I-9K I/O modules (analog, digital, counters) and I-97K serial modules (RS-232, RS-485, PROFIBUS). Two of its four serial ports have 3000 VDC isolation, and two independent Gigabit Ethernet ports allow the control and office networks to be separated."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "კედელზე", en: "Wall"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "ARM Cortex A8", en: "ARM Cortex A8"}}
+      - {name: {ka: "მაქსიმალური სიხშირე", en: "Max frequency"}, value: {ka: "1 GHz", en: "1 GHz"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "დაყენებული მეხსიერება", en: "Installed memory"}, value: {ka: "0,5 GB", en: "0.5 GB"}}
+  - group: {ka: "დაყენებული დისკი", en: "Installed drive"}
+    rows:
+      - {name: {ka: "Flash მეხსიერება", en: "Flash memory"}, value: {ka: "256 MB", en: "256 MB"}}
+      - {name: {ka: "EEPROM მეხსიერება", en: "EEPROM"}, value: {ka: "16 kB", en: "16 kB"}}
+      - {name: {ka: "MRAM მეხსიერება", en: "MRAM"}, value: {ka: "128 kB", en: "128 kB"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "SD სლოტები", en: "SD slots"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "გაფართოების მოდულები", en: "Expansion modules"}
+    rows:
+      - {name: {ka: "სლოტების რაოდენობა", en: "Number of slots"}, value: {ka: "8", en: "8"}}
+      - {name: {ka: "მხარდაჭერილი მოდულები", en: "Supported modules"}, value: {ka: "I-9K series, I-97K series", en: "I-9K series, I-97K series"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "დაყენებული ოპერაციული სისტემა", en: "Installed OS"}, value: {ka: "Windows CE 7.0", en: "Windows CE 7.0"}}
+      - {name: {ka: "პროგრამირების მეთოდი", en: "Programming method"}, value: {ka: "C/C++", en: "C/C++"}}
+      - {name: {ka: "პროგრამირების გარემო", en: "Development software"}, value: {ka: "Visual Studio .NET, VC", en: "Visual Studio .NET, VC"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-485", en: "RS-485"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232/485", en: "RS-232/485"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "დამატებითი ფუნქციები", en: "Additional functions"}
+    rows:
+      - {name: {ka: "Watchdog ტაიმერი", en: "Watchdog timer"}, value: {ka: "აპარატურული, პროგრამული", en: "Hardware, software"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "3 × DB9, 2 × RJ45, 2 × USB, DC შესასვლელი, SD სლოტი", en: "3 × DB9, 2 × RJ45, 2 × USB, DC input, SD slot"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "ვიდეოგამოსასვლელი", en: "Video output"}, value: {ka: "VGA", en: "VGA"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "422 mm", en: "422 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "164 mm", en: "164 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "133 mm", en: "133 mm"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "10,,30 V", en: "10..30 V"}}
+      - {name: {ka: "სარეზერვო კვება (DC)", en: "Backup power input (DC)"}, value: {ka: "10,,30 V", en: "10..30 V"}}
+      - {name: {ka: "რეზერვირებული კვება", en: "Redundant power input"}, value: {ka: "დიახ", en: "Yes"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−25…75 °C", en: "−25…75 °C"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC", en: "CE, FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "3,4 kg", en: "3.4 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "3,4 kg", en: "3.4 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/42110/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო (PDF, ინგლისურად)", en: "User manual (PDF)", url: "https://ipc2u.com/product-file/43321/"}
+  - {ka: "სწრაფი დაწყების სახელმძღვანელო (PDF, ინგლისურად)", en: "Quick start guide (PDF)", url: "https://ipc2u.com/product-file/43333/"}

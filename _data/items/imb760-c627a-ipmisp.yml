@@ -1,0 +1,81 @@
+# Product page data: IMB760-C627A-IPMI SP (source: ipc2u.com). ka = Georgian, en = English.
+name: "IMB760-C627A-IPMI SP"
+vendor: "Axiomtek"
+category: "boards"
+url: "https://ipc2u.com/catalog/imb760-c627a-ipmisp/"
+category_name: {ka: "ჩაშენებული დაფები", en: "Embedded boards"}
+type: {ka: "სერვერის ATX დედადაფა", en: "Server ATX motherboard"}
+short: {ka: "ATX დედადაფა ორი LGA4189 სოკეტით Intel Xeon Scalable (Ice Lake-SP) პროცესორებისთვის: Intel C627A, DDR4, VGA, 2 × GbE, IPMI, 1 × COM, 6 × USB 3.2, 6 × USB 2.0, 2 × M.2 Key-M NVMe, 4 × PCIe x16, 2 × PCIe x8.", en: "ATX motherboard with 2 × LGA4189 sockets for Intel Xeon Scalable (Ice Lake-SP): Intel C627A, DDR4, VGA, 2 × GbE, IPMI, 1 × COM, 6 × USB 3.2, 6 × USB 2.0, 2 × M.2 Key-M NVMe, 4 × PCIe x16, 2 × PCIe x8."}
+images:
+  - "/assets/img/items/imb760-c627a-ipmisp/1.jpg"
+  - "/assets/img/items/imb760-c627a-ipmisp/2.jpg"
+highlights:
+  - {ka: "ორი Intel Xeon Scalable (Ice Lake-SP)", en: "Dual Intel Xeon Scalable (Ice Lake-SP)"}
+  - {ka: "Intel C627A, DDR4", en: "Intel C627A, DDR4"}
+  - {ka: "4 × PCIe x16 + 2 × PCIe x8", en: "4 × PCIe x16 + 2 × PCIe x8"}
+  - {ka: "IPMI დისტანციური მართვა, 2 × M.2 NVMe", en: "IPMI remote management, 2 × M.2 NVMe"}
+description:
+  - {ka: "IMB760-C627A-IPMI SP არის სერვერის კლასის ATX დედადაფა ორი Intel Xeon Scalable (Ice Lake-SP) პროცესორისთვის, Intel C627A ჩიპსეტით და DDR4 მეხსიერებით. ოთხი PCIe x16 და ორი PCIe x8 სლოტი იძლევა ვიდეობარათების, AI-ამაჩქარებლებისა და ქსელური ბარათების დაყენების საშუალებას. აქვს IPMI დისტანციური მართვისთვის, 2 × გიგაბიტიანი LAN, VGA, COM, 12 USB და 2 × M.2 NVMe სლოტი.", en: "IMB760-C627A-IPMI SP is a server-class ATX motherboard for two Intel Xeon Scalable (Ice Lake-SP) processors, with the Intel C627A chipset and DDR4 memory. Four PCIe x16 and two PCIe x8 slots take graphics cards, AI accelerators and network cards. It offers IPMI for remote management, 2 × Gigabit LAN, VGA, COM, 12 × USB and 2 × M.2 NVMe slots."}
+specs:
+  - group: {ka: "არქიტექტურა", en: "Architecture"}
+    rows:
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "Extended ATX", en: "Extended ATX"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Ice Lake", en: "Ice Lake"}}
+      - {name: {ka: "მხარდაჭერილი პროცესორები", en: "Supported CPUs"}, value: {ka: "Xeon", en: "Xeon"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "LGA4189", en: "LGA4189"}}
+      - {name: {ka: "პროცესორების რაოდენობა", en: "Number of CPUs"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "Intel C627A", en: "Intel C627A"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "16 × DIMM", en: "16 × DIMM"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "დიახ", en: "Yes"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "1000 GB", en: "1000 GB"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "Aspeed AST 2500", en: "Aspeed AST 2500"}}
+      - {name: {ka: "ვიდეოგამოსასვლელი", en: "Video output"}, value: {ka: "VGA", en: "VGA"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "კონტროლერი", en: "Controller"}, value: {ka: "Intel i210-AT, Intel X550-AT2", en: "Intel i210-AT, Intel X550-AT2"}}
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "12", en: "12"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "6", en: "6"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "6", en: "6"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "RAID დონეები", en: "RAID levels"}, value: {ka: "1, 5, 10", en: "1, 5, 10"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "სულ", en: "Total"}, value: {ka: "7", en: "7"}}
+      - {name: {ka: "PCI Express x16", en: "PCI Express x16"}, value: {ka: "5", en: "5"}}
+      - {name: {ka: "PCI Express x8", en: "PCI Express x8"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "DB9, DB15 VGA, 2 × RJ45, 4 × USB, RJ-45 (IPMI)", en: "DB9, DB15 VGA, 2 × RJ45, 4 × USB, RJ-45 (IPMI)"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Windows 10, Windows Server 2019", en: "Windows 10, Windows Server 2019"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "305 mm", en: "305 mm"}}
+      - {name: {ka: "სიგრძე", en: "Length"}, value: {ka: "330 mm", en: "330 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…35 °C", en: "0…35 °C"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "1 kg", en: "1 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/46668/"}

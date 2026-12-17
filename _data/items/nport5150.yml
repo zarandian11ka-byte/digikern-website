@@ -1,0 +1,70 @@
+# Product page data: NPort 5150 (source: ipc2u.com). ka = Georgian, en = English.
+name: "NPort 5150"
+vendor: "MOXA"
+category: "communication"
+url: "https://ipc2u.com/catalog/nport5150/"
+category_name: {ka: "სამრეწველო კავშირი", en: "Industrial communication"}
+type: {ka: "სერიული მოწყობილობის სერვერი", en: "Serial device server"}
+short: {ka: "1-პორტიანი სერიული მოწყობილობის სერვერი RS-232/422/485 ინტერფეისით — სერიული მოწყობილობების ეთერნეტ-ქსელთან დასაკავშირებლად.", en: "1-port RS-232/422/485 serial device server — connects serial devices to an Ethernet network."}
+images:
+  - "/assets/img/items/nport5150/1.jpg"
+  - "/assets/img/items/nport5150/2.jpg"
+  - "/assets/img/items/nport5150/3.jpg"
+  - "/assets/img/items/nport5150/4.jpg"
+highlights:
+  - {ka: "1 × RS-232/422/485 → ეთერნეტი", en: "1 × RS-232/422/485 → Ethernet"}
+  - {ka: "კონფიგურაცია ვებ-ინტერფეისით, Telnet-ით ან COM პორტით", en: "Configuration via web, Telnet or COM port"}
+  - {ka: "სერიული მოწყობილობების დისტანციური წვდომა", en: "Remote access to serial devices"}
+  - {ka: "MOXA-ს ერთ-ერთი ყველაზე გავრცელებული მოდელი", en: "One of MOXA's most widely used models"}
+description:
+  - {ka: "NPort 5150 აკავშირებს ერთ სერიულ მოწყობილობას (RS-232, RS-422 ან RS-485) ეთერნეტ-ქსელთან, რათა PLC-ები, მრიცხველები, სკანერები და სხვა სერიული მოწყობილობები ქსელიდან იყოს ხელმისაწვდომი. მოწყობილობის კონფიგურაცია შესაძლებელია ვებ-ინტერფეისით, Telnet-ით ან სერიული პორტით.", en: "NPort 5150 connects one serial device (RS-232, RS-422 or RS-485) to an Ethernet network, so PLCs, meters, scanners and other serial equipment can be reached over the network. It can be configured via a web interface, Telnet or the serial port."}
+specs:
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100 Mbit/s", en: "10/100 Mbit/s"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100 Mbit/s პორტი", en: "10/100 Mbit/s port"}, value: {ka: "1 × RJ-45", en: "1 × RJ-45"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "მხარდაჭერილი პროტოკოლები", en: "Supported protocols"}
+    rows:
+      - {name: {ka: "მართვის პროტოკოლები", en: "Management protocols"}, value: {ka: "SMTP, HTTP, Telnet, UDP, DNS, DHCP, BootP, TCP, SNMP V1, ICMP", en: "SMTP, HTTP, Telnet, UDP, DNS, DHCP, BootP, TCP, SNMP V1, ICMP"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "ინდიკატორი", en: "LED"}, value: {ka: "READY LED, TX LED, RX LED, LNK/ACT LED", en: "READY LED, TX LED, RX LED, LNK/ACT LED"}}
+      - {name: {ka: "კონფიგურაცია", en: "Configuration"}, value: {ka: "Telnet, COM პორტით, ვებ-ინტერფეისით", en: "Telnet, via COM port, web interface"}}
+      - {name: {ka: "მართვა", en: "Controls"}, value: {ka: "გადატვირთვის ღილაკი", en: "Reset button"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "DC შესასვლელი", en: "DC input"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "12,,48 V", en: "12..48 V"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…55 °C", en: "0…55 °C"}}
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე, კედელზე", en: "DIN rail, wall"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "75,2 mm", en: "75.2 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "22 mm", en: "22 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "80 mm", en: "80 mm"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC", en: "CE, FCC"}}
+      - {name: {ka: "ელექტრომაგნიტური გამოსხივება (EMI)", en: "EMI"}, value: {ka: "EN 55022, FCC Part 15", en: "EN 55022, FCC Part 15"}}
+      - {name: {ka: "ელექტრომაგნიტური მდგრადობა (EMS)", en: "EMS"}, value: {ka: "EN 55024", en: "EN 55024"}}
+      - {name: {ka: "უსაფრთხოება", en: "Safety"}, value: {ka: "UL 60950-1, EN 60950-1", en: "UL 60950-1, EN 60950-1"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,37 kg", en: "0.37 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,53 kg", en: "0.53 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/88071/"}
+  - {ka: "სწრაფი დაწყების სახელმძღვანელო (PDF, ინგლისურად)", en: "Quick start guide (PDF)", url: "https://ipc2u.com/product-file/84113/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო (PDF, ინგლისურად)", en: "User manual (PDF)", url: "https://ipc2u.com/product-file/87948/"}

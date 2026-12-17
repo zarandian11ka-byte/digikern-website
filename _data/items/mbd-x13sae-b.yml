@@ -1,0 +1,74 @@
+# Product page data: MBD-X13SAE-B (source: ipc2u.com). ka = Georgian, en = English.
+name: "MBD-X13SAE-B"
+vendor: "Supermicro"
+category: "boards"
+url: "https://ipc2u.com/catalog/mbd-x13sae-b/"
+category_name: {ka: "ჩაშენებული დაფები", en: "Embedded boards"}
+type: {ka: "ATX დედადაფა", en: "ATX motherboard"}
+short: {ka: "ATX დედადაფა Intel Core i9/i7/i5/i3 (12/13 თაობა, LGA1700) პროცესორებისთვის: Intel W680, 128 GB-მდე DDR5 ECC/non-ECC, HDMI/DP/DVI-D, 8 × SATA, 1 × GbE + 1 × 2,5 GbE, 4 × USB 2.0, 8 × USB 3.2, 3 × M.2 Key-M, 2 × PCIe x4, 2 × PCIe x16, 0…50 °C.", en: "ATX motherboard for Intel 12th/13th Gen Core i9/i7/i5/i3 (LGA1700): Intel W680, up to 128 GB DDR5 ECC/non-ECC, HDMI/DP/DVI-D, 8 × SATA, 1 × GbE + 1 × 2.5 GbE, 4 × USB 2.0, 8 × USB 3.2, 3 × M.2 Key-M, 2 × PCIe x4, 2 × PCIe x16, 0…50 °C."}
+images:
+  - "/assets/img/items/mbd-x13sae-b/1.jpg"
+highlights:
+  - {ka: "Intel W680, LGA1700 (12/13 თაობა)", en: "Intel W680, LGA1700 (12th/13th Gen)"}
+  - {ka: "128 GB-მდე DDR5, ECC მხარდაჭერა", en: "Up to 128 GB DDR5 with ECC support"}
+  - {ka: "8 × SATA (RAID 1/5/10), 3 × M.2", en: "8 × SATA (RAID 1/5/10), 3 × M.2"}
+  - {ka: "2 × PCIe x16 + 2 × PCIe x4", en: "2 × PCIe x16 + 2 × PCIe x4"}
+description:
+  - {ka: "MBD-X13SAE-B არის Supermicro-ს სამუშაო სადგურის კლასის ATX დედადაფა Intel W680 ჩიპსეტზე, მე-12 და მე-13 თაობის Core პროცესორებისთვის. იღებს 128 GB-მდე DDR5 მეხსიერებას ECC-ის მხარდაჭერით, აქვს HDMI, DisplayPort და DVI-D, 8 SATA პორტი RAID 1/5/10-ით, 3 × M.2, ორი PCIe x16 და ორი PCIe x4 სლოტი, გიგაბიტიანი და 2,5-გიგაბიტიანი LAN და 12 USB.", en: "MBD-X13SAE-B is a Supermicro workstation-class ATX motherboard on the Intel W680 chipset for 12th and 13th Gen Core processors. It takes up to 128 GB DDR5 with ECC support and offers HDMI, DisplayPort and DVI-D, 8 × SATA with RAID 1/5/10, 3 × M.2, two PCIe x16 and two PCIe x4 slots, Gigabit and 2.5 Gigabit LAN and 12 × USB."}
+specs:
+  - group: {ka: "არქიტექტურა", en: "Architecture"}
+    rows:
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "ATX", en: "ATX"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Alder Lake, Raptor Lake", en: "Alder Lake, Raptor Lake"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "LGA1700", en: "LGA1700"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "Intel W680", en: "Intel W680"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "4 × DIMM", en: "4 × DIMM"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "დიახ", en: "Yes"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "128 GB", en: "128 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "მოსახსნელი", en: "Removable"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "პროცესორში ჩაშენებული", en: "Integrated in CPU"}}
+      - {name: {ka: "ვიდეოგამოსასვლელი", en: "Video output"}, value: {ka: "DisplayPort, DVI-D, HDMI", en: "DisplayPort, DVI-D, HDMI"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "კონტროლერი", en: "Controller"}, value: {ka: "Intel i219-LM, Intel i225V", en: "Intel i219-LM, Intel i225V"}}
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "2,5 Gbit/s", en: "2.5 Gbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "12", en: "12"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "4", en: "4"}}
+  - group: {ka: "აუდიო", en: "Audio"}
+    rows:
+      - {name: {ka: "აუდიოკონტროლერი", en: "Audio controller"}, value: {ka: "Realtek ALC888S", en: "Realtek ALC888S"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "RAID დონეები", en: "RAID levels"}, value: {ka: "1, 5, 10", en: "1, 5, 10"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "PCI Express x16", en: "PCI Express x16"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "PCI Express x4", en: "PCI Express x4"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "PCI", en: "PCI"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "შიდა პორტები", en: "Internal ports"}, value: {ka: "COM, 8 × SATA 3", en: "COM, 8 × SATA 3"}}
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "24pin ATX, DVI-D, HDMI, 2 × RJ45, 5 × USB, მიკროფონის შესასვლელი, ხაზოვანი შესასვლელი, ხაზოვანი გამოსასვლელი, DisplayPort, 8-pin ATX, USB Type-A, USB Type-C", en: "24pin ATX, DVI-D, HDMI, 2 × RJ45, 5 × USB, mic in, line in, line out, DisplayPort, 8-pin ATX, USB Type-A, USB Type-C"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "243,8 mm", en: "243.8 mm"}}
+      - {name: {ka: "სიგრძე", en: "Length"}, value: {ka: "304,8 mm", en: "304.8 mm"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,5 kg", en: "0.5 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "1,5 kg", en: "1.5 kg"}}
+files:

@@ -1,0 +1,31 @@
+# Product page data: PWR-960-48 (source: ipc2u.com). ka = Georgian, en = English.
+name: "PWR-960-48"
+vendor: "Planet"
+category: "automation"
+url: "https://ipc2u.com/catalog/pwr-960-48/"
+category_name: {ka: "ინდუსტრიული ავტომატიზაცია", en: "Industrial automation"}
+type: {ka: "სამრეწველო კვების ბლოკი", en: "Industrial power supply"}
+short: {ka: "სამრეწველო კვების ბლოკი DIN-რელსზე სამონტაჟოდ: 960 W, გამოსავალი 48–56 V DC, შესავალი 200–240 V AC, −30…70 °C.", en: "Industrial DIN-rail power supply: 960 W, 48–56 VDC output, 200–240 VAC input, −30…70 °C."}
+images:
+  - "/assets/img/items/pwr-960-48/1.jpg"
+highlights:
+  - {ka: "960 W, 48–56 V DC", en: "960 W, 48–56 VDC"}
+  - {ka: "შესავალი 200–240 V AC", en: "200–240 VAC input"}
+  - {ka: "DIN-რელსზე მონტაჟი", en: "DIN rail mounting"}
+  - {ka: "−30…70 °C", en: "−30…70 °C"}
+description:
+  - {ka: "PWR-960-48 არის მძლავრი სამრეწველო კვების ბლოკი DIN-რელსზე სამონტაჟოდ — მაგალითად, PoE კომუტატორებისა და სხვა 48 V-იანი აპარატურის კვებისთვის. სიმძლავრე 960 W-ია, გამომავალი ძაბვა 48–56 V DC, შემავალი 200–240 V AC, სამუშაო ტემპერატურა −30…70 °C.", en: "PWR-960-48 is a powerful industrial DIN-rail power supply — for example, for PoE switches and other 48 V equipment. It delivers 960 W at 48–56 VDC from a 200–240 VAC input and operates at −30…70 °C."}
+specs:
+  - group: {ka: "ძირითადი მახასიათებლები", en: "Key specifications"}
+    rows:
+      - {name: {ka: "სიმძლავრე", en: "Output power"}, value: {ka: "960 W", en: "960 W"}}
+      - {name: {ka: "გამომავალი ძაბვა", en: "Output voltage"}, value: {ka: "48–56 V DC", en: "48–56 VDC"}}
+      - {name: {ka: "შემავალი ძაბვა", en: "Input voltage"}, value: {ka: "200–240 V AC", en: "200–240 VAC"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე", en: "DIN rail"}}
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−30…70 °C", en: "−30…70 °C"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "2,47 kg", en: "2.47 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "3 kg", en: "3 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/78071/"}

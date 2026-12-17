@@ -1,0 +1,86 @@
+# Product page data: nROK-6222-IMIoT (source: ipc2u.com). ka = Georgian, en = English.
+name: "nROK-6222-IMIoT"
+vendor: "NEXCOM"
+category: "embedded-pc"
+url: "https://ipc2u.com/catalog/nrok-6222-imiot/"
+category_name: {ka: "ჩაშენებული სისტემები", en: "Embedded systems"}
+type: {ka: "სატრანსპორტო ჩაშენებული კომპიუტერი", en: "In-vehicle embedded computer"}
+short: {ka: "სატრანსპორტო ჩაშენებული კომპიუტერი Intel Atom E3950 (1,6–2 GHz) პროცესორით: 4 GB DDR3L, Intel Movidius Myriad X VPU, 2 × HDMI, VGA, DIO, 5 × M12 გიგაბიტიანი LAN, 3 × COM, USB, CAN 2.0B, GPS, 2 × 2,5″ SATA, SD, 3 × mPCIe, 2 × SIM, კვება 9–48 V DC.", en: "In-vehicle embedded computer with Intel Atom E3950 (1.6–2 GHz): 4 GB DDR3L, Intel Movidius Myriad X VPU, 2 × HDMI, VGA, DIO, 5 × M12 Gigabit LAN, 3 × COM, USB, CAN 2.0B, GPS, 2 × 2.5″ SATA, SD, 3 × mPCIe, 2 × SIM, 9–48 VDC."}
+images:
+  - "/assets/img/items/nrok-6222-imiot/1.jpg"
+  - "/assets/img/items/nrok-6222-imiot/2.jpg"
+  - "/assets/img/items/nrok-6222-imiot/3.jpg"
+  - "/assets/img/items/nrok-6222-imiot/4.jpg"
+highlights:
+  - {ka: "Intel Atom E3950 + Myriad X VPU (AI ვიდეოანალიტიკა)", en: "Intel Atom E3950 + Myriad X VPU (AI video analytics)"}
+  - {ka: "5 × M12 გიგაბიტიანი LAN, CAN 2.0B", en: "5 × M12 Gigabit LAN, CAN 2.0B"}
+  - {ka: "GPS, 2 × SIM, 3 × mPCIe", en: "GPS, 2 × SIM, 3 × mPCIe"}
+  - {ka: "კვება 9–48 V DC, MIL-STD-810G", en: "9–48 VDC, MIL-STD-810G"}
+description:
+  - {ka: "nROK-6222-IMIoT არის ჩაშენებული კომპიუტერი რკინიგზისა და ავტოტრანსპორტისთვის. Intel Atom E3950 პროცესორს ავსებს Intel Movidius Myriad X ვიზუალური პროცესორი (VPU) ვიდეოს AI-დამუშავებისთვის. აქვს 5 გიგაბიტიანი LAN M12 კონექტორებით, 2 × HDMI და VGA, 3 × COM, CAN 2.0B, GPS, ორი SIM სლოტი, 3 × mPCIe, ორი 2,5″ SATA დისკი და SD. კვება — 9–48 V DC; ვიბრაციისა და დარტყმისადმი მედეგობა დადასტურებულია MIL-STD-810G სტანდარტით.", en: "nROK-6222-IMIoT is an embedded computer for rail and road vehicles. Its Intel Atom E3950 is complemented by an Intel Movidius Myriad X vision processing unit (VPU) for AI video processing. It offers 5 × Gigabit LAN on M12 connectors, 2 × HDMI and VGA, 3 × COM, CAN 2.0B, GPS, two SIM slots, 3 × mPCIe, two 2.5″ SATA drives and SD. Power: 9–48 VDC; vibration and shock resistance tested to MIL-STD-810G."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "მაგიდაზე", en: "Desktop"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Apollo Lake", en: "Apollo Lake"}}
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "Intel Atom E3950, 1x Intel Movidius Myriad X VPU MA2485", en: "Intel Atom E3950, 1x Intel Movidius Myriad X VPU MA2485"}}
+      - {name: {ka: "მაქსიმალური სიხშირე", en: "Max frequency"}, value: {ka: "2 GHz", en: "2 GHz"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR3L", en: "DDR3L"}}
+      - {name: {ka: "დაყენებული მეხსიერება", en: "Installed memory"}, value: {ka: "4 GB", en: "4 GB"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "8 GB", en: "8 GB"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "ჩიპსეტში ჩაშენებული", en: "Integrated in chipset"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "5", en: "5"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "5", en: "5"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-422/485", en: "RS-422/485"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ციფრული შეტანა-გამოტანა", en: "Digital I/O"}
+    rows:
+      - {name: {ka: "GPIO", en: "GPIO"}, value: {ka: "4 ციფრული შეტანა / 4 ციფრული გამოტანა", en: "4 × digital in / 4 × digital out"}}
+  - group: {ka: "დისკების ადგილები", en: "Drive bays"}
+    rows:
+      - {name: {ka: "2,5″ გარე", en: "2.5″ external"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "Mini-PCIe", en: "Mini-PCIe"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "SIM ბარათის სლოტი", en: "SIM card slot"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "DB15 VGA, 2 × HDMI, 1 × USB, M12", en: "DB15 VGA, 2 × HDMI, 1 × USB, M12"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "24,,36 V", en: "24..36 V"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Windows Embedded Standard 7, Linux OS", en: "Windows Embedded Standard 7, Linux OS"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "260 mm", en: "260 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "196 mm", en: "196 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "66,5 mm", en: "66.5 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−40…70 °C", en: "−40…70 °C"}}
+      - {name: {ka: "ვიბრაცია", en: "Vibration"}, value: {ka: "MIL-STD-810G, მეთოდი 514.6, კატეგორია 4 (სატვირთო ავტომობილის ვიბრაცია)", en: "MIL-STD-810G, Method 514.6, Category 4 (highway truck vibration)"}}
+      - {name: {ka: "დარტყმა", en: "Shock"}, value: {ka: "MIL-STD-810G, მეთოდი 516.6, პროცედურა I, დარტყმა 40 g", en: "MIL-STD-810G, Method 516.6, Procedure I, functional shock 40 g"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC Class A", en: "CE, FCC Class A"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "2,1 kg", en: "2.1 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "3,4 kg", en: "3.4 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/90380/"}

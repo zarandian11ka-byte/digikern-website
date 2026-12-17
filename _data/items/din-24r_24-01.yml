@@ -1,0 +1,31 @@
+# Product page data: DIN-24R/24-01 (source: ipc2u.com). ka = Georgian, en = English.
+name: "DIN-24R/24-01"
+vendor: "ADLink"
+category: "automation"
+url: "https://ipc2u.com/catalog/din-24r_24-01/"
+category_name: {ka: "ინდუსტრიული ავტომატიზაცია", en: "Industrial automation"}
+type: {ka: "რელეების დაფა", en: "Relay board"}
+short: {ka: "24-არხიანი Form C რელეების (24 V) დამხმარე დაფა, Opto-22-თან თავსებადი, DB37 კონექტორი, DIN-რელსზე მონტაჟი.", en: "24-channel Form C relay (24 V) daughter board, Opto-22 compatible, DB37 connector, DIN-rail mounting."}
+images:
+  - "/assets/img/items/din-24r_24-01/1.jpg"
+highlights:
+  - {ka: "24 რელე, Form C, 24 V", en: "24 relays, Form C, 24 V"}
+  - {ka: "Opto-22-თან თავსებადი", en: "Opto-22 compatible"}
+  - {ka: "DB37 კონექტორი", en: "DB37 connector"}
+  - {ka: "DIN-რელსზე მონტაჟი", en: "DIN rail mounting"}
+description:
+  - {ka: "DIN-24R/24-01 არის 24-არხიანი რელეების დამხმარე დაფა Form C (გადამრთველი) რელეებით და 24 V კოჭებით. უერთდება ციფრული გამოტანის ბარათებს DB37 კონექტორით, თავსებადია Opto-22 სტანდარტთან და მონტაჟდება DIN-რელსზე — მართვის კარადებში დატვირთვების გასაკონტროლებლად.", en: "DIN-24R/24-01 is a 24-channel relay daughter board with Form C (changeover) relays and 24 V coils. It connects to digital output cards via a DB37 connector, is Opto-22 compatible and mounts on a DIN rail — for switching loads in control cabinets."}
+specs:
+  - group: {ka: "ძირითადი მახასიათებლები", en: "Key specifications"}
+    rows:
+      - {name: {ka: "არხები", en: "Channels"}, value: {ka: "24 რელე", en: "24 relays"}}
+      - {name: {ka: "რელეს ტიპი", en: "Relay type"}, value: {ka: "Form C, 24 V", en: "Form C, 24 V"}}
+      - {name: {ka: "კონექტორი", en: "Connector"}, value: {ka: "DB37", en: "DB37"}}
+      - {name: {ka: "თავსებადობა", en: "Compatibility"}, value: {ka: "Opto-22", en: "Opto-22"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე", en: "DIN rail"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,8 kg", en: "0.8 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/39010/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო (PDF, ინგლისურად)", en: "User manual (PDF)", url: "https://ipc2u.com/product-file/37817/"}

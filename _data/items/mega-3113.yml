@@ -1,0 +1,93 @@
+# Product page data: MEGA-3113 (source: ipc2u.com). ka = Georgian, en = English.
+name: "MEGA-3113"
+vendor: "Arestech"
+category: "industrial-pc"
+url: "https://ipc2u.com/catalog/mega-3113/"
+category_name: {ka: "სამრეწველო კომპიუტერები", en: "Industrial PCs"}
+type: {ka: "GPU კომპიუტერი", en: "GPU computer"}
+short: {ka: "მაღალი წარმადობის GPU კომპიუტერი Intel Core i3/i5/i7 (8–9 თაობა) პროცესორით: VGA, DVI-D, DP, 3 × GbE, 6 × USB 3.2, 6 × RS-232/422/485, 2 × mSATA, 4 × 2,5″ SATA, 1 × PCIe x16 და 2 × PCIe x8 სლოტი, კვება 9–48 V DC, −40…60 °C.", en: "High-performance GPU computer with Intel 8th/9th Gen Core i3/i5/i7: VGA, DVI-D, DP, 3 × GbE, 6 × USB 3.2, 6 × RS-232/422/485, 2 × mSATA, 4 × 2.5″ SATA bays, 1 × PCIe x16 and 2 × PCIe x8 slots, 9–48 VDC, −40…60 °C."}
+images:
+  - "/assets/img/items/mega-3113/1.jpg"
+  - "/assets/img/items/mega-3113/2.jpg"
+  - "/assets/img/items/mega-3113/3.jpg"
+  - "/assets/img/items/mega-3113/4.jpg"
+highlights:
+  - {ka: "Intel Core i3/i5/i7, მე-8 და მე-9 თაობა (LGA1151)", en: "Intel Core i3/i5/i7, 8th and 9th Gen (LGA1151)"}
+  - {ka: "32 GB-მდე DDR4, ორარხიანი რეჟიმი", en: "Up to 32 GB DDR4, dual channel"}
+  - {ka: "1 × PCIe x16 ვიდეობარათისთვის + 2 × PCIe x8", en: "1 × PCIe x16 for a graphics card + 2 × PCIe x8"}
+  - {ka: "4 SATA დისკი, RAID 0/1/5/10", en: "4 SATA drives, RAID 0/1/5/10"}
+  - {ka: "უქულერო, −40…60 °C, კვება 9–48 V DC", en: "Fanless, −40…60 °C, 9–48 VDC"}
+description:
+  - {ka: "MEGA-3113 არის ჩაშენებული ბლოკური კომპიუტერი Intel Core i3/i5/i7 პროცესორით, 32 GB-მდე DDR4 მეხსიერებით, 4 SATA დისკით RAID-ის მხარდაჭერით, 1 × PCIe x16 და 2 × PCIe x8 სლოტით და 3 LAN პორტით.", en: "MEGA-3113 is an embedded box PC with an Intel Core i3/i5/i7 processor, up to 32 GB DDR4 RAM, 4 × SATA with RAID, 1 × PCIe x16, 2 × PCIe x8 and 3 × LAN."}
+  - {ka: "ცალკე Intel Core i3/i5/i7 პროცესორისა და გამოყოფილი ვიდეობარათის წყალობით MEGA-3113 განსაკუთრებით მაღალ წარმადობას იძლევა გამოთვლითად რთული ამოცანებისთვის. ის აერთიანებს მაღალ ლოკალურ წარმადობას, რეზერვირებულ ქსელურ სტრუქტურას და ინტერფეისების ფართო არჩევანს.", en: "With a discrete Intel Core i3/i5/i7 processor and a dedicated graphics card, MEGA-3113 offers exceptionally high performance for computationally intensive tasks, combining strong local computing power with a redundant network structure and a versatile selection of interfaces."}
+  - {ka: "LGA1151 სოკეტი მხარს უჭერს Intel Core i3/i5/i7-ის მე-8 და მე-9 თაობის პროცესორებს, ამიტომ წარმადობის შერჩევა შესაძლებელია სისტემის ღირებულებისა და ენერგოეფექტურობის გათვალისწინებით. ოპერატიული მეხსიერება — მაქსიმუმ 32 GB DDR4 ორ SODIMM სლოტში, რომლებიც სწრაფ ორარხიან რეჟიმში მუშაობს.", en: "The LGA1151 socket supports a range of 8th and 9th Gen Intel Core i3/i5/i7 processors, so performance can be scaled to the system's cost and energy-efficiency targets. Main memory is up to 32 GB DDR4 in two SODIMM slots running in fast dual-channel mode."}
+  - {ka: "გაფართოებისთვის კომპიუტერს აქვს ერთი PCI Express x16 სლოტი ვიდეობარათისთვის, ორი PCIe x8 სლოტი და ორი CFast, M.2 ან Mini PCIe ბარათის მხარდაჭერა. ეს ავსებს ჩაშენებულ ინტერფეისებს: 3 LAN, 6 სერიული COM პორტი (RS-232/422/485), 16-ბიტიანი GPIO და 6 USB 3.2 პორტი.", en: "For expansion it offers one PCI Express x16 slot for a graphics card, two PCIe x8 slots and support for two CFast, M.2 or Mini PCIe cards. These complement the built-in I/O: triple LAN, six serial COM ports (RS-232/422/485), 16-bit GPIO and six USB 3.2 ports."}
+  - {ka: "დაცული კონსტრუქცია ექსტრემალურ ტემპერატურებზე მუშაობისთვის და ოთხი SATA დისკის ადგილი RAID 0, 1, 5, 10-ის მხარდაჭერით საიმედო, მტყუნებამედეგ სისტემებს უზრუნველყოფს. ამიტომ MEGA-3113 იდეალურია მძლავრი და საიმედო IT-სისტემებისთვის ერთჯერადი ან მრავალჯერადი რეზერვირებით, უსაფრთხოებისთვის კრიტიკულ გამოყენებებში.", en: "A rugged design for extreme temperatures and four SATA drive bays with RAID 0, 1, 5 and 10 support enable redundant, fail-safe systems. This makes MEGA-3113 ideal for powerful, reliable IT systems with single or multiple redundancy in safety-critical applications."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ალუმინის კორპუსი", en: "Aluminium chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "კედელზე", en: "Wall"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Coffee Lake", en: "Coffee Lake"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "LGA1151", en: "LGA1151"}}
+      - {name: {ka: "მხარდაჭერილი პროცესორები", en: "Supported CPUs"}, value: {ka: "Core i3, Core i5, Core i7", en: "Core i3, Core i5, Core i7"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "32 GB", en: "32 GB"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "Intel UHD Graphics 630", en: "Intel UHD Graphics 630"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "კონტროლერი", en: "Controller"}, value: {ka: "Intel i210-AT, Intel i219-LM", en: "Intel i210-AT, Intel i219-LM"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "3", en: "3"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "6", en: "6"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "6", en: "6"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "6", en: "6"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "6", en: "6"}}
+  - group: {ka: "ციფრული შეტანა-გამოტანა", en: "Digital I/O"}
+    rows:
+      - {name: {ka: "GPIO", en: "GPIO"}, value: {ka: "8 ციფრული შეტანა / 8 ციფრული გამოტანა", en: "8 × digital in / 8 × digital out"}}
+  - group: {ka: "დისკების ადგილები", en: "Drive bays"}
+    rows:
+      - {name: {ka: "გარე ადგილები სულ", en: "External bays total"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "2,5″ გარე", en: "2.5″ external"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "2,5″ შიდა", en: "2.5″ internal"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "სულ", en: "Total"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "PCI Express x16", en: "PCI Express x16"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "SIM ბარათის სლოტები", en: "SIM card slots"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "6 × DB9, DVI-D, DB15 VGA, 3 × RJ45, 6 × USB, მიკროფონის შესასვლელი, ხაზოვანი გამოსასვლელი, DisplayPort", en: "6 × DB9, DVI-D, DB15 VGA, 3 × RJ45, 6 × USB, mic in, line out, DisplayPort"}}
+  - group: {ka: "კვება", en: "Power"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "9–48 V", en: "9–48 V"}}
+      - {name: {ka: "სიმძლავრის მოხმარება", en: "Power consumption"}, value: {ka: "1008 W", en: "1008 W"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "356 mm", en: "356 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "168 mm", en: "168 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "241,5 mm", en: "241.5 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−40…60 °C", en: "−40…60 °C"}}
+      - {name: {ka: "ვიბრაცია", en: "Vibration"}, value: {ka: "3 Grms, 5–500 Hz, 3 ღერძი", en: "3 Grms, 5–500 Hz, 3 axes"}}
+      - {name: {ka: "დარტყმა", en: "Shock"}, value: {ka: "30 Grms, ნახევარსინუსი, 11 ms", en: "30 Grms, half-sine, 11 ms"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC", en: "CE, FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "7,55 kg", en: "7.55 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "9,9 kg", en: "9.9 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი — MEGA-3110 სერია (PDF, ინგლისურად)", en: "Datasheet — MEGA-3110 series (PDF)", url: "https://ipc2u.com/product-file/45793/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო v1.0 — MEGA-3110 სერია (PDF, ინგლისურად)", en: "User manual v1.0 — MEGA-3110 series (PDF)", url: "https://ipc2u.com/product-file/46552/"}

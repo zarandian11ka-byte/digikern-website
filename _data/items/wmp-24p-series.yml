@@ -1,0 +1,39 @@
+# Product page data: WMP-24P-Series (source: ipc2u.com). ka = Georgian, en = English.
+name: "WMP-24P-Series"
+vendor: "Wincomm"
+category: "panel-pc"
+url: "https://ipc2u.com/catalog/wmp-24p-series/"
+category_name: {ka: "სენსორული პანელური კომპიუტერები და ეკრანები", en: "Touch panel PCs and displays"}
+type: {ka: "სამედიცინო პანელური კომპიუტერი", en: "Medical panel PC"}
+short: {ka: "23,8″ უქულერო სამედიცინო პანელური კომპიუტერი: 1920 × 1080, PCAP სენსორი, 250 cd/m², Intel Core i7/i5/i3 ან Celeron (12 თაობა), 64 GB-მდე DDR5, DP, 2 × HDMI, 1 × GbE + 1 × 2,5 GbE, 2 × COM, 4 × USB 3.2, PCIe x4, 2 × M.2, აუდიო, კვება 14–24 V DC, 0…40 °C.", en: "23.8″ fanless medical panel PC: 1920 × 1080, PCAP touch, 250 cd/m², Intel 12th Gen Core i7/i5/i3 or Celeron, up to 64 GB DDR5, DP, 2 × HDMI, 1 × GbE + 1 × 2.5 GbE, 2 × COM, 4 × USB 3.2, PCIe x4, 2 × M.2, audio, 14–24 VDC, 0…40 °C."}
+images:
+  - "/assets/img/items/wmp-24p-series/1.jpg"
+  - "/assets/img/items/wmp-24p-series/2.jpg"
+  - "/assets/img/items/wmp-24p-series/3.jpg"
+  - "/assets/img/items/wmp-24p-series/4.jpg"
+highlights:
+  - {ka: "23,8″ Full HD, PCAP სენსორი", en: "23.8″ Full HD, PCAP touch"}
+  - {ka: "Intel-ის მე-12 თაობის პროცესორი, 64 GB-მდე DDR5", en: "12th Gen Intel CPU, up to 64 GB DDR5"}
+  - {ka: "GbE + 2,5 GbE, 2 × COM, 4 × USB 3.2", en: "GbE + 2.5 GbE, 2 × COM, 4 × USB 3.2"}
+  - {ka: "უქულერო, სამედიცინო გამოყენებისთვის", en: "Fanless, for medical use"}
+description:
+  - {ka: "WMP-24P სერია არის 23,8″ უქულერო სამედიცინო პანელური კომპიუტერი Full HD ეკრანით და ტევადური (PCAP) სენსორით. მუშაობს Intel-ის მე-12 თაობის Core i7/i5/i3 ან Celeron პროცესორებზე, იღებს 64 GB-მდე DDR5 მეხსიერებას და აქვს DisplayPort, 2 × HDMI, გიგაბიტიანი და 2,5-გიგაბიტიანი LAN, 2 × COM, 4 × USB 3.2, PCIe x4 და 2 × M.2 სლოტი. კვება — 14–24 V DC ადაპტერით, სამუშაო ტემპერატურა 0…40 °C.", en: "The WMP-24P series is a 23.8″ fanless medical panel PC with a Full HD display and capacitive (PCAP) touch. It runs 12th Gen Intel Core i7/i5/i3 or Celeron processors, takes up to 64 GB DDR5 and offers DisplayPort, 2 × HDMI, Gigabit and 2.5 Gigabit LAN, 2 × COM, 4 × USB 3.2, PCIe x4 and 2 × M.2 slots. Power: 14–24 VDC with adapter; operating temperature 0…40 °C."}
+specs:
+  - group: {ka: "ძირითადი მახასიათებლები", en: "Key specifications"}
+    rows:
+      - {name: {ka: "ეკრანი", en: "Display"}, value: {ka: "23,8″, 1920 × 1080, 250 cd/m²", en: "23.8″, 1920 × 1080, 250 cd/m²"}}
+      - {name: {ka: "სენსორი", en: "Touch"}, value: {ka: "ტევადური (PCAP)", en: "Capacitive (PCAP)"}}
+      - {name: {ka: "პროცესორი", en: "CPU"}, value: {ka: "Intel Core i7/i5/i3 ან Celeron (12 თაობა)", en: "Intel 12th Gen Core i7/i5/i3 or Celeron"}}
+      - {name: {ka: "მეხსიერება", en: "Memory"}, value: {ka: "64 GB-მდე DDR5", en: "Up to 64 GB DDR5"}}
+      - {name: {ka: "ვიდეო", en: "Video"}, value: {ka: "1 × DP, 2 × HDMI", en: "1 × DP, 2 × HDMI"}}
+      - {name: {ka: "ქსელი", en: "Network"}, value: {ka: "1 × GbE, 1 × 2,5 GbE", en: "1 × GbE, 1 × 2.5 GbE"}}
+      - {name: {ka: "ინტერფეისები", en: "Interfaces"}, value: {ka: "2 × COM, 4 × USB 3.2, აუდიო", en: "2 × COM, 4 × USB 3.2, audio"}}
+      - {name: {ka: "გაფართოება", en: "Expansion"}, value: {ka: "1 × PCIe x4, 2 × M.2", en: "1 × PCIe x4, 2 × M.2"}}
+      - {name: {ka: "კვება", en: "Power"}, value: {ka: "14–24 V DC (ადაპტერით)", en: "14–24 VDC (with adapter)"}}
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…40 °C", en: "0…40 °C"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "9 kg", en: "9 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "10,2 kg", en: "10.2 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/79729/"}

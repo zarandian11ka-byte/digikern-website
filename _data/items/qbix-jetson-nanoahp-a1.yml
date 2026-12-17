@@ -1,0 +1,81 @@
+# Product page data: QBiX-Jetson-NanoAHP-A1 (source: ipc2u.com). ka = Georgian, en = English.
+name: "QBiX-Jetson-NanoAHP-A1"
+vendor: "GIGAIPC"
+category: "embedded-pc"
+url: "https://ipc2u.com/catalog/qbix-jetson-nanoahp-a1/"
+category_name: {ka: "ჩაშენებული სისტემები", en: "Embedded systems"}
+type: {ka: "AI კომპიუტერი NVIDIA Jetson-ზე", en: "NVIDIA Jetson AI computer"}
+short: {ka: "უქულერო სამრეწველო კომპიუტერი NVIDIA Jetson Nano-ზე: Arm Cortex-A57 ოთხბირთვიანი პროცესორი, 4 GB LPDDR4, NVIDIA Maxwell GPU (128 CUDA ბირთვი), 2 × GbE, 8 × GbE PoE (სულ 120 W), HDMI, DP, 5 × USB, 4 × COM, DIO, 16 GB eMMC, 2,5″ SATA, Mini PCIe, კვება 54 V DC, −20…70 °C.", en: "Fanless industrial PC on NVIDIA Jetson Nano: Arm Cortex-A57 quad-core, 4 GB LPDDR4, NVIDIA Maxwell GPU (128 CUDA cores), 2 × GbE, 8 × GbE PoE (120 W total), HDMI, DP, 5 × USB, 4 × COM, DIO, 16 GB eMMC, 2.5″ SATA, Mini PCIe, 54 VDC, −20…70 °C."}
+images:
+  - "/assets/img/items/qbix-jetson-nanoahp-a1/1.jpg"
+  - "/assets/img/items/qbix-jetson-nanoahp-a1/2.jpg"
+highlights:
+  - {ka: "NVIDIA Jetson Nano, 128 CUDA ბირთვი", en: "NVIDIA Jetson Nano, 128 CUDA cores"}
+  - {ka: "8 × PoE პორტი IP კამერებისთვის (120 W)", en: "8 × PoE ports for IP cameras (120 W)"}
+  - {ka: "4 × COM, DIO, 5 × USB", en: "4 × COM, DIO, 5 × USB"}
+  - {ka: "უქულერო, −20…70 °C", en: "Fanless, −20…70 °C"}
+description:
+  - {ka: "QBiX-Jetson-NanoAHP-A1 არის უქულერო სამრეწველო კომპიუტერი NVIDIA Jetson Nano პლატფორმაზე — ვიდეოს AI-ანალიტიკისთვის ადგილზე. Maxwell GPU 128 CUDA ბირთვით ამუშავებს ნეირონულ ქსელებს, 8 PoE პორტი (სულ 120 W) კი IP კამერების პირდაპირ მიერთებისა და კვების საშუალებას იძლევა. დამატებით აქვს 2 გიგაბიტიანი LAN, HDMI, DP, 5 × USB, 4 × COM, DIO, 16 GB eMMC, 2,5″ SATA და Mini PCIe. კვება — 54 V DC, სამუშაო ტემპერატურა −20…70 °C.", en: "QBiX-Jetson-NanoAHP-A1 is a fanless industrial PC on the NVIDIA Jetson Nano platform for on-site AI video analytics. The Maxwell GPU with 128 CUDA cores runs neural networks, and 8 PoE ports (120 W total) connect and power IP cameras directly. It also offers 2 × Gigabit LAN, HDMI, DP, 5 × USB, 4 × COM, DIO, 16 GB eMMC, 2.5″ SATA and Mini PCIe. Power: 54 VDC; operating temperature −20…70 °C."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "ჩაშენებული, მაგიდაზე", en: "Embedded, desktop"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "ARM Cortex A57", en: "ARM Cortex A57"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "დაყენებული მეხსიერება", en: "Installed memory"}, value: {ka: "4 GB", en: "4 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "დაფაზე ფიქსირებული", en: "Fixed on board"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "NVIDIA Maxwell, 128 CUDA ბირთვი", en: "NVIDIA Maxwell, 128 CUDA cores"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "5", en: "5"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "4", en: "4"}}
+  - group: {ka: "ციფრული შეტანა-გამოტანა", en: "Digital I/O"}
+    rows:
+      - {name: {ka: "GPIO", en: "GPIO"}, value: {ka: "4 ციფრული შეტანა / 4 ციფრული გამოტანა", en: "4 × digital in / 4 × digital out"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "MicroSD", en: "MicroSD"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "სულ", en: "Total"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "Mini-PCIe", en: "Mini-PCIe"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "HDMI, 2 × RJ45, 4 × USB, DisplayPort, DC შესასვლელი (კლემური ბლოკი), GPIO (კლემური ბლოკი), 1 × Micro USB, 4 × DB9 (male), 8 × RJ45", en: "HDMI, 2 × RJ45, 4 × USB, DisplayPort, DC input (terminal block), GPIO (terminal block), 1 × Micro USB, 4 × DB9 (male), 8 × RJ45"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "54 V", en: "54 V"}}
+  - group: {ka: "კვების ბლოკი", en: "Power supply"}
+    rows:
+      - {name: {ka: "კვების ბლოკის ტიპი", en: "Power supply type"}, value: {ka: "გარე AC/DC ადაპტერი", en: "External AC/DC adapter"}}
+      - {name: {ka: "სიმძლავრე", en: "Output power"}, value: {ka: "180 W", en: "180 W"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "210 mm", en: "210 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "55,2 mm", en: "55.2 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "169,8 mm", en: "169.8 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−20…70 °C", en: "−20…70 °C"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "4,3 kg", en: "4.3 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "5 kg", en: "5 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/46334/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო (PDF, ინგლისურად)", en: "User manual (PDF)", url: "https://ipc2u.com/product-file/46605/"}

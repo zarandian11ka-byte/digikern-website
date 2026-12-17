@@ -1,0 +1,65 @@
+# Product page data: IFA-1610 (source: ipc2u.com). ka = Georgian, en = English.
+name: "IFA-1610"
+vendor: "NEXCOM"
+category: "communication"
+url: "https://ipc2u.com/catalog/ifa-1610/"
+category_name: {ka: "სამრეწველო კავშირი", en: "Industrial communication"}
+type: {ka: "სამრეწველო როუტერი ფაირვოლით", en: "Industrial firewall router"}
+short: {ka: "სამრეწველო როუტერი ფაირვოლითა და VPN-ით: 1 × გიგაბიტიანი WAN, 1 × გიგაბიტიანი LAN, 2 × USB, 1 × RS-232/422/485, კვება 24 V DC, 0…60 °C.", en: "Industrial firewall router with VPN: 1 × Gigabit WAN, 1 × Gigabit LAN, 2 × USB, 1 × RS-232/422/485, 24 VDC, 0…60 °C."}
+images:
+  - "/assets/img/items/ifa-1610/1.jpg"
+  - "/assets/img/items/ifa-1610/2.jpg"
+  - "/assets/img/items/ifa-1610/3.jpg"
+  - "/assets/img/items/ifa-1610/4.jpg"
+highlights:
+  - {ka: "ფაირვოლი, NAT, VPN", en: "Firewall, NAT, VPN"}
+  - {ka: "DES, 3DES, AES დაშიფვრა", en: "DES, 3DES, AES encryption"}
+  - {ka: "გიგაბიტიანი WAN + LAN, RS-232/422/485", en: "Gigabit WAN + LAN, RS-232/422/485"}
+  - {ka: "DIN-რელსზე ან კედელზე მონტაჟი", en: "DIN rail or wall mounting"}
+description:
+  - {ka: "IFA-1610 არის მართვადი ქსელური უსაფრთხოების როუტერი ჩაშენებული ფაირვოლით, NAT-ით და VPN-ით. შიდა ქსელს დისტანციურ კავშირებთან აკავშირებს გიგაბიტიანი WAN (ზემავალი) და LAN (ქვემავალი) პორტებით; აქვს ასევე 2 × USB 2.0 და სერიული პორტი RS-232/422/485.", en: "IFA-1610 is a managed network security router with a built-in firewall, NAT and VPN. It connects an internal network to remote links via Gigabit WAN (uplink) and LAN (downlink) ports, and also offers 2 × USB 2.0 and an RS-232/422/485 serial port."}
+  - {ka: "VPN-ის წყალობით როუტერი უსაფრთხოდ ერთვება დისტანციურ ინფრასტრუქტურაში დაუცველი არხებითაც: ყველა კავშირი დაშიფრულია DES, 3DES ან AES მეთოდებით, ჩაშენებული ფაირვოლი კი შიდა ქსელს გარე წვდომისგან იცავს. კონფიგურაცია ხდება მოსახერხებელი ვებ-ინტერფეისით. მონტაჟი — DIN-რელსზე ან კედელზე; გამოიყენება ოფისებში, მონაცემთა ცენტრებში, საწარმოებში და ქვექსელებს შორის უსაფრთხო კარიბჭედ.", en: "Thanks to VPN, the router joins a remote infrastructure securely even over unsafe links: all traffic is encrypted with DES, 3DES or AES, and the built-in firewall shields the internal network from outside access. Configuration is via a convenient web interface. It mounts on a DIN rail or wall and is used in offices, data centers, factories and as a secure gateway between subnets."}
+specs:
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s პორტი", en: "10/100/1000 Mbit/s port"}, value: {ka: "2 × RJ-45", en: "2 × RJ-45"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ქსელური მახასიათებლები", en: "Network properties"}
+    rows:
+      - {name: {ka: "მართვადი", en: "Managed"}, value: {ka: "დიახ, როუტერი", en: "Yes, router"}}
+  - group: {ka: "მხარდაჭერილი პროტოკოლები", en: "Supported protocols"}
+    rows:
+      - {name: {ka: "მართვის პროტოკოლები", en: "Management protocols"}, value: {ka: "SNMPv1/v2c/v3, DNS, DHCP", en: "SNMPv1/v2c/v3, DNS, DHCP"}}
+      - {name: {ka: "უსაფრთხოების პროტოკოლები", en: "Security protocols"}, value: {ka: "SSH, SSL, NAT, Firewall, VPN, DES, 3DES, AES", en: "SSH, SSL, NAT, Firewall, VPN, DES, 3DES, AES"}}
+  - group: {ka: "ციფრული შეტანა", en: "Digital input"}
+    rows:
+      - {name: {ka: "ციფრული შეტანის არხები", en: "Digital input channels"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ციფრული გამოტანა", en: "Digital output"}
+    rows:
+      - {name: {ka: "ციფრული გამოტანის არხები", en: "Digital output channels"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე, მაგიდაზე, კედელზე", en: "DIN rail, desktop, wall"}}
+      - {name: {ka: "კორპუსის დაცვის კლასი", en: "Chassis protection"}, value: {ka: "IP30", en: "IP30"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "25,4 mm", en: "25.4 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "100 mm", en: "100 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "110 mm", en: "110 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…60 °C", en: "0…60 °C"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE/FCC", en: "CE/FCC"}}
+      - {name: {ka: "უსაფრთხოება", en: "Safety"}, value: {ka: "UL 508", en: "UL 508"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,51 kg", en: "0.51 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,71 kg", en: "0.71 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/91069/"}

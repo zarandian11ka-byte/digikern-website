@@ -1,0 +1,57 @@
+# Product page data: STE100A-232 (source: ipc2u.com). ka = Georgian, en = English.
+name: "STE100A-232"
+vendor: "CTC Union"
+category: "communication"
+url: "https://ipc2u.com/catalog/ste100a-232/"
+category_name: {ka: "სამრეწველო კავშირი", en: "Industrial communication"}
+type: {ka: "სერიული მოწყობილობის სერვერი", en: "Serial device server"}
+short: {ka: "სერიული მოწყობილობის სერვერი: 1 × RS-232 → ეთერნეტი (10/100 Mbps), კვება 12–48 V DC, 0…60 °C.", en: "Serial device server: 1 × RS-232 to Ethernet (10/100 Mbps), 12–48 VDC, 0…60 °C."}
+images:
+  - "/assets/img/items/ste100a-232/1.jpg"
+highlights:
+  - {ka: "1 × RS-232 → 10/100 Mbps ეთერნეტი", en: "1 × RS-232 → 10/100 Mbps Ethernet"}
+  - {ka: "კონფიგურაცია ვებ-ინტერფეისით", en: "Web-based configuration"}
+  - {ka: "კვება 12–48 V DC", en: "12–48 VDC power"}
+  - {ka: "კომპაქტური, კედელზე მონტაჟი", en: "Compact, wall mounting"}
+description:
+  - {ka: "STE100A-232 არის კომპაქტური სერიული მოწყობილობის სერვერი, რომელიც ერთ RS-232 მოწყობილობას 10/100 Mbps ეთერნეტ-ქსელთან აკავშირებს. კონფიგურაცია ხდება ვებ-ინტერფეისით, კვება — 12–48 V DC, სამუშაო ტემპერატურა 0…60 °C.", en: "STE100A-232 is a compact serial device server that connects one RS-232 device to a 10/100 Mbps Ethernet network. It is configured via a web interface, powered by 12–48 VDC and operates at 0…60 °C."}
+specs:
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100 Mbit/s", en: "10/100 Mbit/s"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100 Mbit/s პორტი", en: "10/100 Mbit/s port"}, value: {ka: "1 × RJ-45", en: "1 × RJ-45"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "მხარდაჭერილი პროტოკოლები", en: "Supported protocols"}
+    rows:
+      - {name: {ka: "მართვის პროტოკოლები", en: "Management protocols"}, value: {ka: "HTTP, UDP, DHCP, ARP, TCP, ICMP", en: "HTTP, UDP, DHCP, ARP, TCP, ICMP"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "ინდიკატორი", en: "LED"}, value: {ka: "READY LED, LNK/ACT LED, TRANSMIT LED", en: "READY LED, LNK/ACT LED, TRANSMIT LED"}}
+      - {name: {ka: "კონფიგურაცია", en: "Configuration"}, value: {ka: "ვებ-ინტერფეისი", en: "Web interface"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "DC შესასვლელი", en: "DC input"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…60 °C", en: "0…60 °C"}}
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "კედელზე", en: "Wall"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "84,2 mm", en: "84.2 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "80,7 mm", en: "80.7 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "22 mm", en: "22 mm"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC", en: "CE, FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,35 kg", en: "0.35 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,6 kg", en: "0.6 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/40352/"}

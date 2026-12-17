@@ -1,0 +1,35 @@
+# Product page data: WL051-ECC-8145UE (source: ipc2u.com). ka = Georgian, en = English.
+name: "WL051-ECC-8145UE"
+vendor: "DFI"
+category: "boards"
+url: "https://ipc2u.com/catalog/wl051-ecc-8145ue/"
+category_name: {ka: "ჩაშენებული დაფები", en: "Embedded boards"}
+type: {ka: "Pico-ITX დაფა", en: "Pico-ITX board"}
+short: {ka: "2,5″ Pico-ITX დაფა Intel Core i3-8145UE (2,2–3,9 GHz) პროცესორით: 16 GB-მდე DDR4 2400, DP++, HDMI + eDP, 2 × GbE, 4 × USB, 1 × RS-232/422/485, 8-ბიტიანი DIO, აუდიო, M.2 E-Key 2230, 2 × M.2 B-Key 3042, −30…80 °C.", en: "2.5″ Pico-ITX board with Intel Core i3-8145UE (2.2–3.9 GHz): up to 16 GB DDR4 2400, DP++, HDMI + eDP, 2 × GbE, 4 × USB, 1 × RS-232/422/485, 8-bit DIO, audio, M.2 E-Key 2230, 2 × M.2 B-Key 3042, −30…80 °C."}
+images:
+  - "/assets/img/items/wl051-ecc-8145ue/1.jpg"
+  - "/assets/img/items/wl051-ecc-8145ue/2.jpg"
+  - "/assets/img/items/wl051-ecc-8145ue/3.jpg"
+  - "/assets/img/items/wl051-ecc-8145ue/4.jpg"
+highlights:
+  - {ka: "2,5″ Pico-ITX — ძალიან კომპაქტური", en: "2.5″ Pico-ITX — very compact"}
+  - {ka: "Intel Core i3-8145UE, 16 GB-მდე DDR4", en: "Intel Core i3-8145UE, up to 16 GB DDR4"}
+  - {ka: "2 × GbE, RS-232/422/485, DIO", en: "2 × GbE, RS-232/422/485, DIO"}
+  - {ka: "ფართო ტემპერატურა: −30…80 °C", en: "Wide temperature: −30…80 °C"}
+description:
+  - {ka: "WL051-ECC-8145UE არის 2,5″ Pico-ITX ფორმატის დაფა Intel Core i3-8145UE პროცესორით — მცირე ზომის მოწყობილობებისთვის, სადაც ადგილი შეზღუდულია. იღებს 16 GB-მდე DDR4 2400 მეხსიერებას, აქვს DP++, HDMI და eDP, 2 გიგაბიტიანი LAN, 4 × USB, RS-232/422/485, 8-ბიტიანი DIO, აუდიო, M.2 E-Key და ორი M.2 B-Key სლოტი. მუშაობს ფართო ტემპერატურულ დიაპაზონში: −30…80 °C.", en: "WL051-ECC-8145UE is a 2.5″ Pico-ITX board with an Intel Core i3-8145UE for small devices where space is limited. It takes up to 16 GB DDR4 2400 and offers DP++, HDMI and eDP, 2 × Gigabit LAN, 4 × USB, RS-232/422/485, 8-bit DIO, audio, an M.2 E-Key and two M.2 B-Key slots. It operates across a wide temperature range: −30…80 °C."}
+specs:
+  - group: {ka: "ძირითადი მახასიათებლები", en: "Key specifications"}
+    rows:
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "2,5″ Pico-ITX", en: "2.5″ Pico-ITX"}}
+      - {name: {ka: "პროცესორი", en: "CPU"}, value: {ka: "Intel Core i3-8145UE, 2,2 GHz (3,9 GHz-მდე)", en: "Intel Core i3-8145UE, 2.2 GHz (up to 3.9 GHz)"}}
+      - {name: {ka: "მეხსიერება", en: "Memory"}, value: {ka: "16 GB-მდე DDR4 2400", en: "Up to 16 GB DDR4 2400"}}
+      - {name: {ka: "ვიდეო", en: "Video"}, value: {ka: "DP++, HDMI, eDP", en: "DP++, HDMI, eDP"}}
+      - {name: {ka: "ქსელი", en: "Network"}, value: {ka: "2 × GbE", en: "2 × GbE"}}
+      - {name: {ka: "ინტერფეისები", en: "Interfaces"}, value: {ka: "4 × USB, 1 × RS-232/422/485, 8-ბიტიანი DIO, აუდიო", en: "4 × USB, 1 × RS-232/422/485, 8-bit DIO, audio"}}
+      - {name: {ka: "გაფართოება", en: "Expansion"}, value: {ka: "M.2 E-Key 2230, 2 × M.2 B-Key 3042", en: "M.2 E-Key 2230, 2 × M.2 B-Key 3042"}}
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−30…80 °C", en: "−30…80 °C"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "1,2 kg", en: "1.2 kg"}}
+files:

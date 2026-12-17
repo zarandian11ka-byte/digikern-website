@@ -1,0 +1,65 @@
+# Product page data: ioLogik R1210 (source: ipc2u.com). ka = Georgian, en = English.
+name: "ioLogik R1210"
+vendor: "MOXA"
+category: "automation"
+url: "https://ipc2u.com/catalog/iologikr1210/"
+category_name: {ka: "ინდუსტრიული ავტომატიზაცია", en: "Industrial automation"}
+type: {ka: "დისტანციური შეტანა-გამოტანის მოდული", en: "Remote I/O module"}
+short: {ka: "დისტანციური შეტანა-გამოტანის მოდული: 16 ციფრული შეტანა, RS-485 (Modbus RTU), კვება 12–48 V DC.", en: "Remote I/O module: 16 digital inputs, RS-485 (Modbus RTU), 12–48 VDC power."}
+images:
+  - "/assets/img/items/iologikr1210/1.jpg"
+  - "/assets/img/items/iologikr1210/2.jpg"
+  - "/assets/img/items/iologikr1210/3.jpg"
+  - "/assets/img/items/iologikr1210/4.jpg"
+  - "/assets/img/items/iologikr1210/5.jpg"
+highlights:
+  - {ka: "16 ციფრული შეტანა (მშრალი/სველი კონტაქტი)", en: "16 digital inputs (dry/wet contact)"}
+  - {ka: "RS-485, Modbus RTU", en: "RS-485, Modbus RTU"}
+  - {ka: "3000 V იზოლაცია, მთვლელები 2,5 kHz", en: "3000 V isolation, 2.5 kHz counters"}
+  - {ka: "DIN-რელსზე, −10…75 °C", en: "DIN rail, −10…75 °C"}
+description:
+  - {ka: "ioLogik R1210 არის კომპაქტური დისტანციური შეტანა-გამოტანის მოდული 16 ციფრული შეტანით (მშრალი და სველი კონტაქტი), რომელიც კონტროლერს RS-485 ხაზით Modbus RTU პროტოკოლით უერთდება. შეტანებს აქვს 3000 V იზოლაცია და 2,5 kHz მთვლელის რეჟიმი. კორპუსი პლასტმასისაა, მონტაჟი DIN-რელსზე, კვება 12–48 V DC, სამუშაო ტემპერატურა −10…75 °C.", en: "ioLogik R1210 is a compact remote I/O module with 16 digital inputs (dry and wet contact) that connects to a controller over RS-485 using Modbus RTU. Inputs have 3000 V isolation and a 2.5 kHz counter mode. Plastic housing, DIN-rail mounting, 12–48 VDC power, −10…75 °C."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "პლასტმასის კორპუსი", en: "Plastic chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე", en: "DIN rail"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "RS-485", en: "RS-485"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "მხარდაჭერილი პროტოკოლები", en: "Supported protocols"}
+    rows:
+      - {name: {ka: "სამრეწველო პროტოკოლები", en: "Industrial protocols"}, value: {ka: "Modbus RTU slave", en: "Modbus RTU slave"}}
+  - group: {ka: "ციფრული შეტანა", en: "Digital input"}
+    rows:
+      - {name: {ka: "ციფრული შეტანის არხები", en: "Digital input channels"}, value: {ka: "16", en: "16"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "მშრალი და სველი კონტაქტი", en: "Dry and wet contact"}}
+      - {name: {ka: "ლოგიკური „0“", en: "Logic level 0"}, value: {ka: "0~3 V", en: "0~3 V"}}
+      - {name: {ka: "ლოგიკური „1“", en: "Logic level 1"}, value: {ka: "10~30 V", en: "10~30 V"}}
+      - {name: {ka: "შეტანის იზოლაცია", en: "Input isolation"}, value: {ka: "3000 V", en: "3000 V"}}
+      - {name: {ka: "მთვლელი", en: "Counter"}, value: {ka: "2,5 kHz, 16 bit", en: "2.5 kHz, 16 bit"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "12,,48 V", en: "12..48 V"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "27,8 mm", en: "27.8 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "84 mm", en: "84 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "124 mm", en: "124 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−10…75 °C", en: "−10…75 °C"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "ელექტრომაგნიტური გამოსხივება (EMI)", en: "EMI"}, value: {ka: "EN 55022, FCC Part 15, EN 61000-3-2, EN 61000-3-3", en: "EN 55022, FCC Part 15, EN 61000-3-2, EN 61000-3-3"}}
+      - {name: {ka: "ელექტრომაგნიტური მდგრადობა (EMS)", en: "EMS"}, value: {ka: "EN 55024, IEC 61000-4, IEC 61000-6, EN 61000-4-2, EN 61000-4-5", en: "EN 55024, IEC 61000-4, IEC 61000-6, EN 61000-4-2, EN 61000-4-5"}}
+      - {name: {ka: "თავისუფალი ვარდნა", en: "Free fall"}, value: {ka: "IEC 60068-2-32", en: "IEC 60068-2-32"}}
+      - {name: {ka: "უსაფრთხოება", en: "Safety"}, value: {ka: "UL 508", en: "UL 508"}}
+      - {name: {ka: "ვიბრაცია და დარტყმა", en: "Vibration and shock"}, value: {ka: "IEC 60068-2-6, IEC 60068-2-27", en: "IEC 60068-2-6, IEC 60068-2-27"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,24 kg", en: "0.24 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/39270/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო (PDF, ინგლისურად)", en: "User manual (PDF)", url: "https://ipc2u.com/product-file/39944/"}
+  - {ka: "სწრაფი დაწყების სახელმძღვანელო (PDF, ინგლისურად)", en: "Quick start guide (PDF)", url: "https://ipc2u.com/product-file/86994/"}

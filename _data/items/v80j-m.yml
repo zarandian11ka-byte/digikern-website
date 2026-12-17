@@ -1,0 +1,121 @@
+# Product page data: V80J-M (source: ipc2u.com). ka = Georgian, en = English.
+name: "V80J-M"
+vendor: "ONERugged"
+category: "panel-pc"
+url: "https://ipc2u.com/catalog/v80j-m/"
+category_name: {ka: "სენსორული პანელური კომპიუტერები და ეკრანები", en: "Touch panel PCs and displays"}
+type: {ka: "ავტომობილის პანელური კომპიუტერი", en: "Vehicle panel PC"}
+short: {ka: "8″ ავტომობილის პანელური კომპიუტერი, სრული IP65: PCAP სენსორი, 1280 × 800, 1000 cd/m², Intel Celeron N5100, 8 GB LPDDR3, 128 GB eMMC, M12 GbE LAN, USB 3.0, M12 (USB/CAN/CVBS), M12 (RS-232/RS-485), SIM, Wi-Fi/Bluetooth, GPS, სურვილისამებრ აკუმულატორი, კვება 19 V DC (M12), −20…60 °C.", en: "8″ vehicle panel PC, full IP65: PCAP touch, 1280 × 800, 1000 cd/m², Intel Celeron N5100, 8 GB LPDDR3, 128 GB eMMC, M12 GbE LAN, USB 3.0, M12 (USB/CAN/CVBS), M12 (RS-232/RS-485), SIM, Wi-Fi/Bluetooth, GPS, optional battery, 19 VDC (M12), −20…60 °C."}
+images:
+  - "/assets/img/items/v80j-m/1.jpg"
+  - "/assets/img/items/v80j-m/2.jpg"
+highlights:
+  - {ka: "სრული IP65 დაცვა, M12 კონექტორები", en: "Full IP65, M12 connectors"}
+  - {ka: "8″ ეკრანი, 1000 cd/m² — იკითხება მზეზე", en: "8″ display, 1000 cd/m² — sunlight readable"}
+  - {ka: "CAN, RS-232/485, GPS, Wi-Fi/Bluetooth, SIM", en: "CAN, RS-232/485, GPS, Wi-Fi/Bluetooth, SIM"}
+  - {ka: "−20…60 °C, ავტომობილებისა და ტექნიკისთვის", en: "−20…60 °C, for vehicles and machinery"}
+description:
+  - {ka: "V80J-M არის 8″ დაცული პანელური კომპიუტერი ავტომობილებისა და სპეცტექნიკისთვის, სრული IP65 კორპუსით და M12 კონექტორებით. აქვს 1280 × 800 ეკრანი 1000 cd/m² სიკაშკაშით და ტევადური სენსორით, Intel Celeron N5100 პროცესორი, 8 GB LPDDR3 მეხსიერება და 128 GB eMMC. ინტერფეისებია M12 გიგაბიტიანი LAN, USB 3.0, M12 (USB/CAN/CVBS), M12 (RS-232/RS-485), SIM ბარათი, Wi-Fi/Bluetooth და GPS; სურვილისამებრ — აკუმულატორი. კვება — 19 V DC, სამუშაო ტემპერატურა −20…60 °C.", en: "V80J-M is an 8″ rugged panel PC for vehicles and special machinery, with a full IP65 housing and M12 connectors. It has a 1280 × 800 display with 1000 cd/m² brightness and capacitive touch, an Intel Celeron N5100, 8 GB LPDDR3 and 128 GB eMMC. Interfaces include M12 Gigabit LAN, USB 3.0, M12 (USB/CAN/CVBS), M12 (RS-232/RS-485), SIM, Wi-Fi/Bluetooth and GPS; a battery is optional. Power: 19 VDC; operating temperature −20…60 °C."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "პანელში, კედელზე (VESA 100 / VESA 75)", en: "Panel, wall (VESA 100 / VESA 75)"}}
+      - {name: {ka: "წინა პანელის დაცვის კლასი", en: "Front panel protection"}, value: {ka: "IP65", en: "IP65"}}
+      - {name: {ka: "კორპუსის დაცვის კლასი", en: "Chassis protection"}, value: {ka: "IP65", en: "IP65"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "ეკრანი", en: "Display"}
+    rows:
+      - {name: {ka: "ეკრანის ტიპი", en: "Display type"}, value: {ka: "LCD IPS", en: "LCD IPS"}}
+      - {name: {ka: "დიაგონალი", en: "Diagonal"}, value: {ka: "8″", en: "8″"}}
+      - {name: {ka: "გარჩევადობა", en: "Resolution"}, value: {ka: "1280 × 800", en: "1280 × 800"}}
+      - {name: {ka: "გვერდების თანაფარდობა", en: "Aspect ratio"}, value: {ka: "16:10", en: "16:10"}}
+      - {name: {ka: "სიკაშკაშე", en: "Brightness"}, value: {ka: "1000 cd/m²", en: "1000 cd/m²"}}
+  - group: {ka: "სენსორული ეკრანი", en: "Touch screen"}
+    rows:
+      - {name: {ka: "სენსორის ტიპი", en: "Touch type"}, value: {ka: "ტევადური (PCAP)", en: "Capacitive (PCAP)"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Jasper Lake", en: "Jasper Lake"}}
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "Intel Celeron N5100", en: "Intel Celeron N5100"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "დაფაზე ჩაშენებული", en: "Onboard"}}
+      - {name: {ka: "მაქსიმალური სიხშირე", en: "Max frequency"}, value: {ka: "2,8 GHz", en: "2.8 GHz"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "Intel SoC", en: "Intel SoC"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR3", en: "DDR3"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "დაფაზე მირჩილული", en: "Soldered"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "არა", en: "No"}}
+      - {name: {ka: "დაყენებული მეხსიერება", en: "Installed memory"}, value: {ka: "8 GB", en: "8 GB"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "8 GB", en: "8 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "დაფაზე ფიქსირებული", en: "Fixed on board"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "პროცესორში ჩაშენებული, Intel UHD Graphics", en: "Integrated in CPU, Intel UHD Graphics"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "Wi-Fi", en: "Wi-Fi"}
+    rows:
+      - {name: {ka: "Wi-Fi სტანდარტი", en: "Wi-Fi standard"}, value: {ka: "802.11a/b/g/n/ac", en: "802.11a/b/g/n/ac"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-485", en: "RS-485"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "სამრეწველო ინტერფეისები", en: "Industrial interfaces"}
+    rows:
+      - {name: {ka: "CAN პორტი", en: "CAN port"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "დაყენებული დისკი", en: "Installed drive"}
+    rows:
+      - {name: {ka: "დისკის ტიპი", en: "Drive type"}, value: {ka: "SSD", en: "SSD"}}
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "eMMC", en: "eMMC"}}
+      - {name: {ka: "მოცულობა", en: "Capacity"}, value: {ka: "128 GB", en: "128 GB"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "SIM ბარათის სლოტი", en: "SIM card slot"}, value: {ka: "დიახ, 1", en: "Yes, 1"}}
+  - group: {ka: "უკაბელო კავშირი", en: "Wireless"}
+    rows:
+      - {name: {ka: "მობილური კავშირი", en: "Cellular"}, value: {ka: "4G (სურვილისამებრ)", en: "4G (optional)"}}
+  - group: {ka: "დამატებითი ფუნქციები", en: "Additional functions"}
+    rows:
+      - {name: {ka: "GPS", en: "GPS"}, value: {ka: "GPS, GLONASS", en: "GPS, GLONASS"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "ინდიკატორი", en: "LED"}, value: {ka: "კვების ინდიკატორი", en: "Power LED"}}
+      - {name: {ka: "მართვა", en: "Controls"}, value: {ka: "ჩართვა/გამორთვა, ფუნქციური ღილაკები", en: "On/Off, function keys"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "M12, M12 USB, USB Type-A, M12 DC-in, M12 LAN", en: "M12, M12 USB, USB Type-A, M12 DC-in, M12 LAN"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "19 V", en: "19 V"}}
+  - group: {ka: "კვების ბლოკი", en: "Power supply"}
+    rows:
+      - {name: {ka: "კვების ტიპი", en: "Power supply type"}, value: {ka: "გარე AC/DC ადაპტერი", en: "External AC/DC adapter"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Windows 10 IoT Enterprise, Windows 10", en: "Windows 10 IoT Enterprise, Windows 10"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "218,1 mm", en: "218.1 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "154,5 mm", en: "154.5 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "23 mm", en: "23 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−20…60 °C", en: "−20…60 °C"}}
+      - {name: {ka: "ტენიანობა", en: "Humidity"}, value: {ka: "5-95%", en: "5-95%"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE", en: "CE"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,62 kg", en: "0.62 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,87 kg", en: "0.87 kg"}}
+files:

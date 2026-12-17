@@ -1,0 +1,62 @@
+# Product page data: JBC511F9K-1047-B (source: ipc2u.com). ka = Georgian, en = English.
+name: "JBC511F9K-1047-B"
+vendor: "JetWay"
+category: "industrial-pc"
+url: "https://ipc2u.com/catalog/jbc511f9k-1047-b/"
+category_name: {ka: "სამრეწველო კომპიუტერები", en: "Industrial PCs"}
+type: {ka: "ჩაშენებული მინი-კომპიუტერი", en: "Embedded mini PC"}
+short: {ka: "ჩაშენებული მინი-კომპიუტერი Intel Celeron 1047UE (1,4 GHz) პროცესორით: 16 GB-მდე DDR3L, VGA, HDMI, 1 × GbE, 7 × USB, 4 × COM, 2,5″ დისკის ადგილი, Mini-PCIe, აუდიო, კვება 9–24 V DC.", en: "Embedded mini PC with Intel Celeron 1047UE (1.4 GHz): up to 16 GB DDR3L, VGA, HDMI, 1 × GbE, 7 × USB, 4 × COM, 2.5″ drive bay, Mini-PCIe, audio, 9–24 VDC."}
+images:
+  - "/assets/img/items/jbc511f9k-1047-b/1.jpg"
+  - "/assets/img/items/jbc511f9k-1047-b/2.jpg"
+highlights:
+  - {ka: "Intel Celeron 1047UE, 1,4 GHz, HM65 ჩიპსეტი", en: "Intel Celeron 1047UE, 1.4 GHz, HM65 chipset"}
+  - {ka: "16 GB-მდე DDR3L SODIMM", en: "Up to 16 GB DDR3L SODIMM"}
+  - {ka: "4 × COM (2 × RS-232/422/485), 7 × USB", en: "4 × COM (2 × RS-232/422/485), 7 × USB"}
+  - {ka: "VGA + HDMI, 1 × გიგაბიტიანი LAN", en: "VGA + HDMI, 1 × Gigabit LAN"}
+  - {ka: "უქულერო, DIN-რელსზე, მაგიდაზე ან კედელზე მონტაჟი", en: "Fanless; DIN rail, desktop or wall mounting"}
+description:
+  - {ka: "JBC511F9K-1047-B არის კომპაქტური უქულერო ჩაშენებული მინი-კომპიუტერი ალუმინის კორპუსში. მუშაობს Intel Celeron 1047UE (1,4 GHz) პროცესორზე HM65 ჩიპსეტით, იღებს 16 GB-მდე DDR3L SODIMM მეხსიერებას და აქვს VGA, HDMI, 1 გიგაბიტიანი LAN, 7 × USB, 4 × COM, ერთი 2,5″ დისკის ადგილი, Mini-PCIe სლოტი და აუდიო. კვება — 9–24 V DC; მონტაჟი შესაძლებელია DIN-რელსზე, მაგიდაზე ან კედელზე.", en: "JBC511F9K-1047-B is a compact fanless embedded mini PC in an aluminium chassis. It runs an Intel Celeron 1047UE (1.4 GHz) with the HM65 chipset, takes up to 16 GB DDR3L SODIMM and offers VGA, HDMI, 1 × Gigabit LAN, 7 × USB, 4 × COM, one 2.5″ drive bay, a Mini-PCIe slot and audio. Power: 9–24 VDC; mounts on a DIN rail, desktop or wall."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ალუმინის კორპუსი", en: "Aluminium chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე, მაგიდაზე, კედელზე", en: "DIN rail, desktop, wall"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "Intel Celeron 1047UE", en: "Intel Celeron 1047UE"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "16 GB", en: "16 GB"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "7", en: "7"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "7", en: "7"}}
+  - group: {ka: "დისკების ადგილები", en: "Drive bays"}
+    rows:
+      - {name: {ka: "2,5″ შიდა", en: "2.5″ internal"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "4 × DB9, DB15 VGA, HDMI, RJ45, 7 × USB, აუდიო, DC შესასვლელი", en: "4 × DB9, DB15 VGA, HDMI, RJ45, 7 × USB, audio, DC input"}}
+  - group: {ka: "კვების ბლოკი", en: "Power supply"}
+    rows:
+      - {name: {ka: "კვების ბლოკის ტიპი", en: "Power supply type"}, value: {ka: "გარე AC/DC ადაპტერი", en: "External AC/DC adapter"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "264 mm", en: "264 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "199,4 mm", en: "199.4 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "38 mm", en: "38 mm"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC", en: "CE, FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "1,3 kg", en: "1.3 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/79429/"}

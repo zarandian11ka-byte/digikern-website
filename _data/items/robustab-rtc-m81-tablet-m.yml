@@ -1,0 +1,127 @@
+# Product page data: ROBUSTAB-RTC-M81-Tablet-M (source: ipc2u.com). ka = Georgian, en = English.
+name: "ROBUSTAB-RTC-M81-Tablet-M"
+vendor: "IPC2U"
+category: "industrial-pc"
+url: "https://ipc2u.com/catalog/robustab-rtc-m81-tablet-m/"
+category_name: {ka: "სამრეწველო კომპიუტერები", en: "Industrial PCs"}
+type: {ka: "დაცული პლანშეტი", en: "Rugged tablet"}
+short: {ka: "8″ დაცული IP67 პლანშეტი: MTK6771 რვაბირთვიანი პროცესორი, 1280 × 800, 700 nits, 4–6 GB მეხსიერება, 64–128 GB საცავი, USB-C, Mini-HDMI, LAN, NFC, LTE, GPS, Wi-Fi, Bluetooth 4.2, 13 და 5 MP კამერები, 10 000 mAh აკუმულატორი, Android 11.", en: "8″ rugged IP67 tablet: MTK6771 octa-core, 1280 × 800, 700 nits, 4–6 GB RAM, 64–128 GB storage, USB-C, Mini-HDMI, LAN, NFC, LTE, GPS, Wi-Fi, Bluetooth 4.2, 13 and 5 MP cameras, 10,000 mAh battery, Android 11."}
+images:
+  - "/assets/img/items/robustab-rtc-m81-tablet-m/1.jpg"
+  - "/assets/img/items/robustab-rtc-m81-tablet-m/2.jpg"
+highlights:
+  - {ka: "IP67 დაცვა, ვარდნა 1,22 მ სიმაღლიდან", en: "IP67 protection, 1.22 m drop resistance"}
+  - {ka: "8″ ეკრანი, 700 nits — იკითხება მზეზეც", en: "8″ display, 700 nits — readable in sunlight"}
+  - {ka: "4G LTE, GPS, Wi-Fi 5, Bluetooth 4.2, NFC", en: "4G LTE, GPS, Wi-Fi 5, Bluetooth 4.2, NFC"}
+  - {ka: "10 000 mAh აკუმულატორი, ~8 სთ მუშაობა", en: "10,000 mAh battery, ~8 h run time"}
+  - {ka: "Android 11, სურვილისამებრ 2D შტრიხკოდის სკანერი", en: "Android 11, optional 2D barcode scanner"}
+description:
+  - {ka: "ROBUSTAB-RTC-M81 არის 8″ დაცული სამრეწველო პლანშეტი IP67 კორპუსით საველე სამუშაოებისთვის, საწყობებისა და ლოჯისტიკისთვის. მუშაობს MediaTek MTK6771 რვაბირთვიან პროცესორზე და Android 11-ზე. ეკრანი — 1280 × 800, 700 nits სიკაშკაშით და ტევადური სენსორით. აქვს USB 2.0, USB Type-C, Mini-HDMI, RJ45, NFC, 4G LTE, GPS, Wi-Fi (2,4/5 GHz) და Bluetooth 4.2, 13 MP უკანა და 5 MP წინა კამერა და 10 000 mAh აკუმულატორი.", en: "ROBUSTAB-RTC-M81 is an 8″ rugged industrial tablet in an IP67 housing for field work, warehouses and logistics. It runs a MediaTek MTK6771 octa-core processor and Android 11. The display is 1280 × 800 with 700 nits brightness and capacitive touch. It offers USB 2.0, USB Type-C, Mini-HDMI, RJ45, NFC, 4G LTE, GPS, Wi-Fi (2.4/5 GHz) and Bluetooth 4.2, a 13 MP rear and 5 MP front camera and a 10,000 mAh battery."}
+configs:
+  - {name: "RTC-M81-DM54AN0A", ka: "6 GB მეხსიერება, 128 GB საცავი (სტანდარტული კონფიგურაცია).", en: "6 GB RAM, 128 GB storage (standard configuration)."}
+  - {name: "RTC-M81-DM54A20A", ka: "6 GB მეხსიერება, 128 GB საცავი, 2D შტრიხკოდის სკანერი.", en: "6 GB RAM, 128 GB storage, 2D barcode scanner."}
+  - {name: "RTC-M81-DM24AN0A", ka: "4 GB მეხსიერება, 64 GB საცავი.", en: "4 GB RAM, 64 GB storage."}
+  - {name: "RTC-M81-DM24A20A", ka: "4 GB მეხსიერება, 64 GB საცავი, 2D შტრიხკოდის სკანერი.", en: "4 GB RAM, 64 GB storage, 2D barcode scanner."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "რეზინის", en: "Rubber"}}
+      - {name: {ka: "წინა პანელის დაცვის კლასი", en: "Front panel protection"}, value: {ka: "IP67", en: "IP67"}}
+      - {name: {ka: "კორპუსის დაცვის კლასი", en: "Chassis protection"}, value: {ka: "IP67", en: "IP67"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "ეკრანი", en: "Display"}
+    rows:
+      - {name: {ka: "ეკრანის ტიპი", en: "Display type"}, value: {ka: "LCD TFT", en: "LCD TFT"}}
+      - {name: {ka: "დიაგონალი", en: "Diagonal"}, value: {ka: "8″", en: "8″"}}
+      - {name: {ka: "გარჩევადობა", en: "Resolution"}, value: {ka: "1280 × 800", en: "1280 × 800"}}
+      - {name: {ka: "გვერდების თანაფარდობა", en: "Aspect ratio"}, value: {ka: "16:10", en: "16:10"}}
+      - {name: {ka: "სიკაშკაშე", en: "Brightness"}, value: {ka: "700 cd/m²", en: "700 cd/m²"}}
+  - group: {ka: "სენსორული ეკრანი", en: "Touch screen"}
+    rows:
+      - {name: {ka: "სენსორის ტიპი", en: "Touch type"}, value: {ka: "ტევადური (PCAP)", en: "Capacitive (PCAP)"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "MediaTek MTK6771", en: "MediaTek MTK6771"}}
+      - {name: {ka: "მაქსიმალური სიხშირე", en: "Max frequency"}, value: {ka: "2 GHz", en: "2 GHz"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "SoC", en: "SoC"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "დაფაზე მირჩილული", en: "Soldered"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "არა", en: "No"}}
+      - {name: {ka: "დაყენებული მეხსიერება", en: "Installed memory"}, value: {ka: "6 GB", en: "6 GB"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "6 GB", en: "6 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "დაფაზე ფიქსირებული", en: "Fixed on board"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "პროცესორში ჩაშენებული", en: "Integrated in CPU"}}
+      - {name: {ka: "ვიდეოგამოსასვლელი", en: "Video output"}, value: {ka: "HDMI", en: "HDMI"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "Wi-Fi", en: "Wi-Fi"}
+    rows:
+      - {name: {ka: "Wi-Fi სტანდარტი", en: "Wi-Fi standard"}, value: {ka: "802.11a/b/g/n/ac", en: "802.11a/b/g/n/ac"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "დაყენებული დისკი", en: "Installed drive"}
+    rows:
+      - {name: {ka: "დისკის ტიპი", en: "Drive type"}, value: {ka: "SSD", en: "SSD"}}
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "eMMC", en: "eMMC"}}
+      - {name: {ka: "მოცულობა", en: "Capacity"}, value: {ka: "128 GB", en: "128 GB"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "SIM ბარათის სლოტი", en: "SIM card slot"}, value: {ka: "1 × Micro-SIM", en: "1 × Micro-SIM"}}
+  - group: {ka: "დამატებითი ფუნქციები", en: "Additional functions"}
+    rows:
+      - {name: {ka: "წინა კამერა", en: "Front camera"}, value: {ka: "5 MP", en: "5 MP"}}
+      - {name: {ka: "უკანა კამერა", en: "Rear camera"}, value: {ka: "13 MP", en: "13 MP"}}
+      - {name: {ka: "GPS", en: "GPS"}, value: {ka: "GPS", en: "GPS"}}
+      - {name: {ka: "RFID წამკითხველი", en: "RFID reader"}, value: {ka: "სურვილისამებრ", en: "Optional"}}
+      - {name: {ka: "NFC", en: "NFC"}, value: {ka: "სურვილისამებრ", en: "Optional"}}
+      - {name: {ka: "სენსორები", en: "Sensors"}, value: {ka: "განათების სენსორი, აქსელერომეტრი, გიროსკოპი, ელექტრონული კომპასი", en: "Light sensor, G-sensor, gyroscope, e-compass"}}
+      - {name: {ka: "თითის ანაბეჭდის სკანერი", en: "Fingerprint scanner"}, value: {ka: "სურვილისამებრ", en: "Optional"}}
+  - group: {ka: "უკაბელო კავშირი", en: "Wireless"}
+    rows:
+      - {name: {ka: "მობილური კავშირი", en: "Cellular"}, value: {ka: "4G", en: "4G"}}
+      - {name: {ka: "Bluetooth", en: "Bluetooth"}, value: {ka: "4.2", en: "4.2"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "RJ45, 1 × USB, ხაზოვანი გამოსასვლელი, Mini HDMI, Micro-SIM სლოტი, USB Type-C", en: "RJ45, 1 × USB, line out, Mini HDMI, Micro-SIM slot, USB Type-C"}}
+      - {name: {ka: "სადოკო სადგური", en: "Docking station"}, value: {ka: "დიახ", en: "Yes"}}
+  - group: {ka: "აკუმულატორი", en: "Battery"}
+    rows:
+      - {name: {ka: "ტექნოლოგია", en: "Technology"}, value: {ka: "Li-ion", en: "Li-ion"}}
+      - {name: {ka: "ტევადობა", en: "Capacity"}, value: {ka: "10000 mAh", en: "10000 mAh"}}
+      - {name: {ka: "მუშაობის დრო", en: "Run time"}, value: {ka: "8 სთ", en: "8 h"}}
+      - {name: {ka: "ცხელი ჩანაცვლება", en: "Hot swap"}, value: {ka: "არა", en: "No"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Android", en: "Android"}}
+      - {name: {ka: "დაყენებული ოპერაციული სისტემა", en: "Installed OS"}, value: {ka: "Android", en: "Android"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "236,5 mm", en: "236.5 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "156 mm", en: "156 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "23 mm", en: "23 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−10…50 °C", en: "−10…50 °C"}}
+      - {name: {ka: "ტენიანობა", en: "Humidity"}, value: {ka: "0-95%", en: "0-95%"}}
+      - {name: {ka: "დარტყმა", en: "Shock"}, value: {ka: "ვარდნა 1,22 მ სიმაღლიდან (4 ფუტი)", en: "Drop from 1.22 m (4 ft)"}}
+      - {name: {ka: "შენახვის ტემპერატურა", en: "Storage temperature"}, value: {ka: "−20…60 °C", en: "−20…60 °C"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE", en: "CE"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,84 kg", en: "0.84 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "1,2 kg", en: "1.2 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/78683/"}

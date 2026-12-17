@@ -1,0 +1,96 @@
+# Product page data: mITX-Q67EB (source: ipc2u.com). ka = Georgian, en = English.
+name: "mITX-Q67EB"
+vendor: "GIGAIPC"
+category: "boards"
+url: "https://ipc2u.com/catalog/mitx-q67eb/"
+category_name: {ka: "ჩაშენებული დაფები", en: "Embedded boards"}
+type: {ka: "Mini-ITX დედადაფა", en: "Mini-ITX motherboard"}
+short: {ka: "Mini-ITX დედადაფა Intel Core i9/i7/i5/i3, Pentium ან Celeron (12/13 თაობა) პროცესორებისთვის: Q670E ჩიპსეტი, 64 GB-მდე DDR4, HDMI, DP, VGA, 1 × 2,5 GbE + 1 × GbE, 2 × COM, 4 × USB 3.2, 6 × USB 2.0, 4 × SATA, 2 × M.2, PCIe x16, 8-ბიტიანი GPIO, აუდიო, TPM, 0…60 °C.", en: "Mini-ITX motherboard for Intel 12th/13th Gen Core i9/i7/i5/i3, Pentium or Celeron: Q670E chipset, up to 64 GB DDR4, HDMI, DP, VGA, 1 × 2.5 GbE + 1 × GbE, 2 × COM, 4 × USB 3.2, 6 × USB 2.0, 4 × SATA, 2 × M.2, PCIe x16, 8-bit GPIO, audio, TPM, 0…60 °C."}
+images:
+  - "/assets/img/items/mitx-q67eb/1.jpg"
+  - "/assets/img/items/mitx-q67eb/2.jpg"
+  - "/assets/img/items/mitx-q67eb/3.jpg"
+highlights:
+  - {ka: "Intel-ის მე-12/13 თაობა (LGA1700), Q670E", en: "Intel 12th/13th Gen (LGA1700), Q670E"}
+  - {ka: "64 GB-მდე DDR4", en: "Up to 64 GB DDR4"}
+  - {ka: "2,5 GbE + GbE, 2 × COM, 10 × USB", en: "2.5 GbE + GbE, 2 × COM, 10 × USB"}
+  - {ka: "4 × SATA, 2 × M.2, PCIe x16", en: "4 × SATA, 2 × M.2, PCIe x16"}
+description:
+  - {ka: "mITX-Q67EB არის სამრეწველო Mini-ITX დედადაფა Intel-ის მე-12 და მე-13 თაობის პროცესორებისთვის Q670E ჩიპსეტით. იღებს 64 GB-მდე DDR4 მეხსიერებას, აქვს სამი ვიდეოგამოსასვლელი (HDMI, DP, VGA), 2,5-გიგაბიტიანი და გიგაბიტიანი LAN, 2 × COM, 4 × USB 3.2 და 6 × USB 2.0, 4 × SATA, 2 × M.2, PCIe x16 სლოტი, 8-ბიტიანი GPIO, აუდიო და TPM. სამუშაო ტემპერატურა — 0…60 °C.", en: "mITX-Q67EB is an industrial Mini-ITX motherboard for 12th and 13th Gen Intel processors with the Q670E chipset. It takes up to 64 GB DDR4 and offers three video outputs (HDMI, DP, VGA), 2.5 Gigabit and Gigabit LAN, 2 × COM, 4 × USB 3.2 and 6 × USB 2.0, 4 × SATA, 2 × M.2, a PCIe x16 slot, 8-bit GPIO, audio and TPM. Operating temperature: 0…60 °C."}
+specs:
+  - group: {ka: "არქიტექტურა", en: "Architecture"}
+    rows:
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "Mini-ITX", en: "Mini-ITX"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Alder Lake, Raptor Lake", en: "Alder Lake, Raptor Lake"}}
+      - {name: {ka: "მხარდაჭერილი პროცესორები", en: "Supported CPUs"}, value: {ka: "Core i3, Core i5, Celeron, Core i7, Core i9, Pentium", en: "Core i3, Core i5, Celeron, Core i7, Core i9, Pentium"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "LGA1700", en: "LGA1700"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "Intel Q670E", en: "Intel Q670E"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "2 × SODIMM", en: "2 × SODIMM"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "არა", en: "No"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "64 GB", en: "64 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "მოსახსნელი", en: "Removable"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "პროცესორში ჩაშენებული", en: "Integrated in CPU"}}
+      - {name: {ka: "ვიდეოგამოსასვლელი", en: "Video output"}, value: {ka: "DisplayPort, HDMI, VGA", en: "DisplayPort, HDMI, VGA"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "კონტროლერი", en: "Controller"}, value: {ka: "Intel i219-LM, Intel i226V", en: "Intel i219-LM, Intel i226V"}}
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "2,5 Gbit/s", en: "2.5 Gbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "10", en: "10"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "6", en: "6"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "4", en: "4"}}
+  - group: {ka: "ციფრული შეტანა-გამოტანა", en: "Digital I/O"}
+    rows:
+      - {name: {ka: "DIO არხები", en: "DIO channels"}, value: {ka: "8", en: "8"}}
+  - group: {ka: "აუდიო", en: "Audio"}
+    rows:
+      - {name: {ka: "აუდიოკონტროლერი", en: "Audio controller"}, value: {ka: "Realtek ALC897", en: "Realtek ALC897"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "SATA 3", en: "SATA 3"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "სულ", en: "Total"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "PCI Express x16", en: "PCI Express x16"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "M.2 ფორმ-ფაქტორი", en: "M.2 form factor"}, value: {ka: "2280 M-Key, 2230 E-Key", en: "2280 M-Key, 2230 E-Key"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "24pin ATX, DB9, DB15 VGA, HDMI, 2 × RJ45, 4 × USB, მიკროფონის შესასვლელი, ხაზოვანი გამოსასვლელი, DisplayPort, 8-pin ATX", en: "24pin ATX, DB9, DB15 VGA, HDMI, 2 × RJ45, 4 × USB, mic in, line out, DisplayPort, 8-pin ATX"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Windows 10, Windows 11", en: "Windows 10, Windows 11"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "170 mm", en: "170 mm"}}
+      - {name: {ka: "სიგრძე", en: "Length"}, value: {ka: "170 mm", en: "170 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…60 °C", en: "0…60 °C"}}
+      - {name: {ka: "ტენიანობა", en: "Humidity"}, value: {ka: "0-95%", en: "0-95%"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE", en: "CE"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,5 kg", en: "0.5 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,8 kg", en: "0.8 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/81932/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო (PDF, ინგლისურად)", en: "User manual (PDF)", url: "https://ipc2u.com/product-file/81936/"}

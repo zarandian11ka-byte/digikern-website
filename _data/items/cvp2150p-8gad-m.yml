@@ -1,0 +1,101 @@
+# Product page data: CVP2150P-8GAD-M (source: ipc2u.com). ka = Georgian, en = English.
+name: "CVP2150P-8GAD-M"
+vendor: "IPC2U"
+category: "panel-pc"
+url: "https://ipc2u.com/catalog/cvp2150p-8gad-m/"
+category_name: {ka: "სენსორული პანელური კომპიუტერები და ეკრანები", en: "Touch panel PCs and displays"}
+type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+short: {ka: "21,5″ სენსორული პანელური კომპიუტერი Intel Core i9/i7/i5/i3, Pentium ან Celeron (10 თაობა) პროცესორით: H410 ჩიპსეტი, 32 GB-მდე DDR4, 2 × HDMI, 4 × USB 3.0, 2 × USB 2.0, 2 × M.2, Mini PCIe, 2 × RS-232 (სურვილისამებრ 2 × RS-232/422/485), 2 × LAN, აუდიო, კვება 12 V DC, 0…60 °C.", en: "21.5″ touch panel PC with Intel 10th Gen Core i9/i7/i5/i3, Pentium or Celeron: H410 chipset, up to 32 GB DDR4, 2 × HDMI, 4 × USB 3.0, 2 × USB 2.0, 2 × M.2, Mini PCIe, 2 × RS-232 (optional 2 × RS-232/422/485), 2 × LAN, audio, 12 VDC, 0…60 °C."}
+images:
+  - "/assets/img/items/cvp2150p-8gad-m/1.jpg"
+  - "/assets/img/items/cvp2150p-8gad-m/2.jpg"
+  - "/assets/img/items/cvp2150p-8gad-m/3.jpg"
+highlights:
+  - {ka: "21,5″ სენსორული ეკრანი", en: "21.5″ touch display"}
+  - {ka: "Intel Core i9/i7/i5/i3 (10 თაობა), H410", en: "Intel 10th Gen Core i9/i7/i5/i3, H410"}
+  - {ka: "32 GB-მდე DDR4, 2 × M.2, Mini PCIe", en: "Up to 32 GB DDR4, 2 × M.2, Mini PCIe"}
+  - {ka: "2 × LAN, 2–4 COM პორტი, 6 × USB", en: "2 × LAN, 2–4 COM ports, 6 × USB"}
+description:
+  - {ka: "CVP2150P-8GAD-M არის 21,5″ სამრეწველო სენსორული პანელური კომპიუტერი Intel-ის მე-10 თაობის პროცესორებზე (Core i9/i7/i5/i3, Pentium, Celeron) და H410 ჩიპსეტზე. იღებს 32 GB-მდე DDR4 SO-DIMM მეხსიერებას, აქვს 2 × HDMI, 4 × USB 3.0 და 2 × USB 2.0, 2 × M.2, სრული ზომის Mini PCIe, 2 × RS-232 (სურვილისამებრ კიდევ 2 × RS-232/422/485), 2 LAN პორტი და აუდიო. კვება — 12 V DC, სამუშაო ტემპერატურა 0…60 °C.", en: "CVP2150P-8GAD-M is a 21.5″ industrial touch panel PC based on 10th Gen Intel processors (Core i9/i7/i5/i3, Pentium, Celeron) and the H410 chipset. It takes up to 32 GB DDR4 SO-DIMM and offers 2 × HDMI, 4 × USB 3.0 and 2 × USB 2.0, 2 × M.2, a full-size Mini PCIe, 2 × RS-232 (optional 2 more RS-232/422/485), 2 × LAN and audio. Power: 12 VDC; operating temperature 0…60 °C."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "კედელზე (VESA 100 / VESA 75)", en: "Wall (VESA 100 / VESA 75)"}}
+      - {name: {ka: "წინა პანელის დაცვის კლასი", en: "Front panel protection"}, value: {ka: "IP67", en: "IP67"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "ვენტილატორით", en: "Fan"}}
+  - group: {ka: "ეკრანი", en: "Display"}
+    rows:
+      - {name: {ka: "ეკრანის ტიპი", en: "Display type"}, value: {ka: "LCD", en: "LCD"}}
+      - {name: {ka: "დიაგონალი", en: "Diagonal"}, value: {ka: "21,5″", en: "21.5″"}}
+      - {name: {ka: "გვერდების თანაფარდობა", en: "Aspect ratio"}, value: {ka: "16:9", en: "16:9"}}
+      - {name: {ka: "სიკაშკაშე", en: "Brightness"}, value: {ka: "250 cd/m²", en: "250 cd/m²"}}
+  - group: {ka: "სენსორული ეკრანი", en: "Touch screen"}
+    rows:
+      - {name: {ka: "სენსორის ტიპი", en: "Touch type"}, value: {ka: "ტევადური (PCAP)", en: "Capacitive (PCAP)"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Comet Lake", en: "Comet Lake"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "LGA1200", en: "LGA1200"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "Intel H410", en: "Intel H410"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "2 × SODIMM", en: "2 × SODIMM"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "არა", en: "No"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "32 GB", en: "32 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "მოსახსნელი", en: "Removable"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "პროცესორში ჩაშენებული", en: "Integrated in CPU"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "Wi-Fi", en: "Wi-Fi"}
+    rows:
+      - {name: {ka: "Wi-Fi სტანდარტი", en: "Wi-Fi standard"}, value: {ka: "დიახ", en: "Yes"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "6", en: "6"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ციფრული შეტანა-გამოტანა", en: "Digital I/O"}
+    rows:
+      - {name: {ka: "DIO არხები", en: "DIO channels"}, value: {ka: "8", en: "8"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "სულ", en: "Total"}, value: {ka: "3", en: "3"}}
+      - {name: {ka: "PCI Express x16", en: "PCI Express x16"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "Mini-PCIe", en: "Mini-PCIe"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "ინდიკატორი", en: "LED"}, value: {ka: "კვების ინდიკატორი", en: "Power LED"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "შიდა პორტები", en: "Internal ports"}, value: {ka: "2 × COM, 2 × SATA 3, GPIO", en: "2 × COM, 2 × SATA 3, GPIO"}}
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "2 × DB9, 2 × HDMI, 2 × RJ45, 6 × USB, მიკროფონის შესასვლელი, ხაზოვანი გამოსასვლელი, DC შესასვლელი", en: "2 × DB9, 2 × HDMI, 2 × RJ45, 6 × USB, mic in, line out, DC input"}}
+  - group: {ka: "კვების ბლოკი", en: "Power supply"}
+    rows:
+      - {name: {ka: "კვების ბლოკის ტიპი", en: "Power supply type"}, value: {ka: "გარე AC/DC ადაპტერი", en: "External AC/DC adapter"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Windows 7, Windows 8, Linux OS, Windows 10 IoT Enterprise", en: "Windows 7, Windows 8, Linux OS, Windows 10 IoT Enterprise"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "537,8 mm", en: "537.8 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "329,28 mm", en: "329.28 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "61 mm", en: "61 mm"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE/FCC", en: "CE/FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "5,5 kg", en: "5.5 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "7,2 kg", en: "7.2 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/79156/"}

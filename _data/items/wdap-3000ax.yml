@@ -1,0 +1,71 @@
+# Product page data: WDAP-3000AX (source: ipc2u.com). ka = Georgian, en = English.
+name: "WDAP-3000AX"
+vendor: "Planet"
+category: "communication"
+url: "https://ipc2u.com/catalog/wdap-3000ax/"
+category_name: {ka: "სამრეწველო კავშირი", en: "Industrial communication"}
+type: {ka: "გარე უკაბელო წვდომის წერტილი", en: "Outdoor wireless access point"}
+short: {ka: "გარე უკაბელო წვდომის წერტილი IP67: Wi-Fi 6 (802.11ax), ორი დიაპაზონი 2,4/5 GHz, 1 × გიგაბიტიანი პორტი PoE+ კვებით, 4 გარე ანტენა (N-ტიპი), 8 SSID, 4094 VLAN, −40…70 °C.", en: "Outdoor wireless AP, IP67: Wi-Fi 6 (802.11ax), dual-band 2.4/5 GHz, 1 × Gigabit port with PoE+ power, 4 external antennas (N-type), 8 SSIDs, 4094 VLANs, −40…70 °C."}
+images:
+  - "/assets/img/items/wdap-3000ax/1.jpg"
+  - "/assets/img/items/wdap-3000ax/2.jpg"
+  - "/assets/img/items/wdap-3000ax/3.jpg"
+  - "/assets/img/items/wdap-3000ax/4.jpg"
+  - "/assets/img/items/wdap-3000ax/5.jpg"
+  - "/assets/img/items/wdap-3000ax/6.jpg"
+highlights:
+  - {ka: "Wi-Fi 6, 2,4 და 5 GHz", en: "Wi-Fi 6, 2.4 and 5 GHz"}
+  - {ka: "IP67, −40…70 °C, ანძაზე მონტაჟი", en: "IP67, −40…70 °C, mast mounting"}
+  - {ka: "კვება PoE+-ით, დამატებითი კაბელის გარეშე", en: "Powered via PoE+, no extra cabling"}
+  - {ka: "რეჟიმები: Gateway, Repeater, WISP, MESH", en: "Modes: Gateway, Repeater, WISP, MESH"}
+description:
+  - {ka: "WDAP-3000AX არის მძლავრი გარე უკაბელო წვდომის წერტილი, რომლითაც სწრაფად იქმნება ფართო Wi-Fi ქსელები შენობაში და გარეთ. მუშაობს რეჟიმებში Gateway, Repeater, Router (WISP) და Master (MESH).", en: "WDAP-3000AX is a powerful outdoor wireless access point for quickly setting up extensive Wi-Fi networks indoors and outdoors. It works in Gateway, Repeater, Router (WISP) and Master (MESH) modes."}
+  - {ka: "მხარს უჭერს 802.11a/b/g/n/ac/ax სტანდარტებს ორ დიაპაზონში — 2,4 GHz (13 არხამდე) და 5 GHz (24 არხამდე). თითო დიაპაზონი იყოფა ოთხამდე ქვექსელად საკუთარი SSID-ით. ერთ მოწყობილობას ერთდროულად 256-მდე კლიენტი უერთდება.", en: "It supports 802.11a/b/g/n/ac/ax in two bands — 2.4 GHz (up to 13 channels) and 5 GHz (up to 24 channels). Each band can be split into up to four subnets with their own SSIDs. One unit handles up to 256 simultaneous clients."}
+  - {ka: "უსაფრთხოებისთვის მხარდაჭერილია WPA, WPA2 და WPA3 დაშიფვრა, MAC მისამართების ფილტრაცია, მომხმარებლების იზოლაცია და 4094-მდე VLAN. მართვა ხდება ქსელით (NMS, ICG და სხვ.) ან ვებ-ინტერფეისით.", en: "For security it supports WPA, WPA2 and WPA3 encryption, MAC address filtering, user isolation and up to 4094 VLANs. It is managed over the network (NMS, ICG, etc.) or via a web interface."}
+  - {ka: "კორპუსი სრულად IP67 კლასისაა და განკუთვნილია ანძებზე და გარე სივრცეში მონტაჟისთვის. კვება მიეწოდება PoE+-ით გიგაბიტიანი LAN-ით, დამატებითი კაბელის გარეშე. მუშაობს −40…70 °C ტემპერატურაზე და აქვს ESD-დაცვა 8 kV (ინდუქციური) და 4 kV (კაბელით გადაცემული) იმპულსებისგან.", en: "The housing is fully IP67 and designed for mast and outdoor mounting. Power comes via PoE+ over Gigabit LAN without extra cabling. It operates at −40…70 °C and has 8 kV (inductive) and 4 kV (cable-borne) ESD protection."}
+specs:
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "PoE 10/100/1000 Mbit/s", en: "PoE 10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "PoE+ 10/100/1000 Mbit/s", en: "PoE+ 10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "Wi-Fi", en: "Wi-Fi"}
+    rows:
+      - {name: {ka: "Wi-Fi სტანდარტი", en: "Wi-Fi standard"}, value: {ka: "802.11k, 802.11r, 802.11v, 802.11a/b/g/n/ac/ax", en: "802.11k, 802.11r, 802.11v, 802.11a/b/g/n/ac/ax"}}
+  - group: {ka: "უკაბელო კავშირი", en: "Wireless"}
+    rows:
+      - {name: {ka: "ფუნქცია", en: "Function"}, value: {ka: "Wi-Fi", en: "Wi-Fi"}}
+  - group: {ka: "მხარდაჭერილი პროტოკოლები", en: "Supported protocols"}
+    rows:
+      - {name: {ka: "მართვის პროტოკოლები", en: "Management protocols"}, value: {ka: "IGMP, DHCP Client, ICMP", en: "IGMP, DHCP Client, ICMP"}}
+      - {name: {ka: "უსაფრთხოების პროტოკოლები", en: "Security protocols"}, value: {ka: "RADIUS, PPTP, L2TP", en: "RADIUS, PPTP, L2TP"}}
+      - {name: {ka: "IEEE სტანდარტები", en: "IEEE standards"}, value: {ka: "IEEE 802.3 (10BaseT), IEEE 802.3u (100BaseT(X)), IEEE 802.3ab (1000BaseT(X)), IEEE 802.3x (ნაკადის მართვა), IEEE 802.11a/b/g/n (უკაბელო LAN), IEEE 802.11i (უკაბელო ქსელის უსაფრთხოება)", en: "IEEE 802.3 (10BaseT), IEEE 802.3u (100BaseT(X)), IEEE 802.3ab (1000BaseT(X)), IEEE 802.3x (flow control), IEEE 802.11a/b/g/n (wireless LAN), IEEE 802.11i (wireless security)"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "ინდიკატორი", en: "LED"}, value: {ka: "კვების ინდიკატორი", en: "Power LED"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "კვება ეთერნეტით (PoE)", en: "Power over Ethernet (PoE)"}, value: {ka: "PoE, IEEE 802.3at", en: "PoE, IEEE 802.3at"}}
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ალუმინის კორპუსი", en: "Aluminium chassis"}}
+      - {name: {ka: "კორპუსის დაცვის კლასი", en: "Chassis protection"}, value: {ka: "IP67", en: "IP67"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "231 mm", en: "231 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "80 mm", en: "80 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "295 mm", en: "295 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−40…70 °C", en: "−40…70 °C"}}
+      - {name: {ka: "ტენიანობა", en: "Humidity"}, value: {ka: "10-90%", en: "10-90%"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE", en: "CE"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "2,53 kg", en: "2.53 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "3 kg", en: "3 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/78832/"}

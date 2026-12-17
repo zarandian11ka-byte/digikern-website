@@ -1,0 +1,78 @@
+# Product page data: X200-i5 (source: ipc2u.com). ka = Georgian, en = English.
+name: "X200-i5"
+vendor: "NEXCOM"
+category: "boards"
+url: "https://ipc2u.com/catalog/x200-i5/"
+category_name: {ka: "ჩაშენებული დაფები", en: "Embedded boards"}
+type: {ka: "ჩაშენებული დაფა", en: "Embedded board"}
+short: {ka: "დაბალი მოხმარების ჩაშენებული დაფა Intel Core i5-1145G7E პროცესორით: DDR4, HDMI, DP++, eDP, 2 × GbE, 4 × USB 3.2, 4 × USB 2.0, M.2 2280 Key-M, M.2 2230 Key-E, SATA 3, GPIO, აუდიო, კვება 12 V DC, −20…70 °C.", en: "Low-power embedded board with Intel Core i5-1145G7E: DDR4, HDMI, DP++, eDP, 2 × GbE, 4 × USB 3.2, 4 × USB 2.0, M.2 2280 Key-M, M.2 2230 Key-E, SATA 3, GPIO, audio, 12 VDC, −20…70 °C."}
+images:
+  - "/assets/img/items/x200-i5/1.jpg"
+highlights:
+  - {ka: "Intel Core i5-1145G7E (11 თაობა)", en: "Intel Core i5-1145G7E (11th Gen)"}
+  - {ka: "3 ეკრანი: HDMI, DP++, eDP", en: "3 displays: HDMI, DP++, eDP"}
+  - {ka: "2 × GbE, 8 × USB, M.2 Key-M + Key-E", en: "2 × GbE, 8 × USB, M.2 Key-M + Key-E"}
+  - {ka: "12 V DC, −20…70 °C", en: "12 VDC, −20…70 °C"}
+description:
+  - {ka: "X200-i5 არის დაბალი ენერგომოხმარების ჩაშენებული დაფა Intel Core i5-1145G7E პროცესორით, განკუთვნილი კომპაქტური მოწყობილობებისა და პანელური სისტემებისთვის. აქვს DDR4 მეხსიერება, სამი ვიდეოგამოსასვლელი (HDMI, DP++, eDP), 2 გიგაბიტიანი LAN, 4 × USB 3.2 და 4 × USB 2.0, M.2 2280 Key-M და M.2 2230 Key-E, SATA 3, GPIO და აუდიო. კვება — 12 V DC, სამუშაო ტემპერატურა −20…70 °C.", en: "X200-i5 is a low-power embedded board with an Intel Core i5-1145G7E for compact devices and panel systems. It has DDR4 memory, three video outputs (HDMI, DP++, eDP), 2 × Gigabit LAN, 4 × USB 3.2 and 4 × USB 2.0, M.2 2280 Key-M and M.2 2230 Key-E, SATA 3, GPIO and audio. Power: 12 VDC; operating temperature −20…70 °C."}
+specs:
+  - group: {ka: "არქიტექტურა", en: "Architecture"}
+    rows:
+      - {name: {ka: "ფორმ-ფაქტორი", en: "Form factor"}, value: {ka: "3.5\"", en: "3.5\""}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Tiger Lake", en: "Tiger Lake"}}
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "Intel Core i5-1145G7E", en: "Intel Core i5-1145G7E"}}
+      - {name: {ka: "მაქსიმალური სიხშირე", en: "Max frequency"}, value: {ka: "4,1 GHz", en: "4.1 GHz"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "1 × SODIMM", en: "1 × SODIMM"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "32 GB", en: "32 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "მოსახსნელი", en: "Removable"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "Intel UHD Graphics", en: "Intel UHD Graphics"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "კონტროლერი", en: "Controller"}, value: {ka: "Intel i211-AT 10/100/1000 Mbps, Intel i219-LM", en: "Intel i211-AT 10/100/1000 Mbps, Intel i219-LM"}}
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "RS-232", en: "RS-232"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "8", en: "8"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "4", en: "4"}}
+  - group: {ka: "აუდიო", en: "Audio"}
+    rows:
+      - {name: {ka: "აუდიოკონტროლერი", en: "Audio controller"}, value: {ka: "Realtek ALC888", en: "Realtek ALC888"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "HDMI, 2 × RJ45, 4 × USB, 4-pin DC შესასვლელი", en: "HDMI, 2 × RJ45, 4 × USB, 4-pin DC input"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Linux, Windows 10", en: "Linux, Windows 10"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "146 mm", en: "146 mm"}}
+      - {name: {ka: "სიგრძე", en: "Length"}, value: {ka: "102 mm", en: "102 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−20…70 °C", en: "−20…70 °C"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE/FCC", en: "CE/FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "1 kg", en: "1 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/90425/"}

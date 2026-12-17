@@ -1,0 +1,91 @@
+# Product page data: R12FA3S-GCM2 (source: ipc2u.com). ka = Georgian, en = English.
+name: "R12FA3S-GCM2"
+vendor: "Winmate"
+category: "industrial-pc"
+url: "https://ipc2u.com/catalog/r12fa3s-gcm2/"
+category_name: {ka: "სამრეწველო კომპიუტერები", en: "Industrial PCs"}
+type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+short: {ka: "12,1″ უქულერო პანელური კომპიუტერი: 1024 × 768, PCAP სენსორი, Freescale (NXP) iMX6 ორბირთვიანი პროცესორი (1 GHz), 1 GB მეხსიერება, 64 GB eMMC, წინა პანელი IP65, კვება 9–24 V DC, Android 4.4.", en: "12.1″ fanless panel PC: 1024 × 768, PCAP touch, Freescale (NXP) iMX6 dual-core (1 GHz), 1 GB RAM, 64 GB eMMC, IP65 front, 9–24 VDC, Android 4.4."}
+images:
+  - "/assets/img/items/r12fa3s-gcm2/1.jpg"
+highlights:
+  - {ka: "12,1″ ეკრანი, 1024 × 768, ტევადური სენსორი", en: "12.1″ display, 1024 × 768, capacitive touch"}
+  - {ka: "ARM პროცესორი NXP i.MX6, 1 GHz, ორბირთვიანი", en: "ARM processor NXP i.MX6, 1 GHz, dual-core"}
+  - {ka: "წინა პანელი IP65, ლითონის კორპუსი", en: "IP65 front panel, metal chassis"}
+  - {ka: "2 × RS-232/422/485, LAN, USB, MicroSD", en: "2 × RS-232/422/485, LAN, USB, MicroSD"}
+  - {ka: "უქულერო, −10…55 °C, Android", en: "Fanless, −10…55 °C, Android"}
+description:
+  - {ka: "R12FA3S-GCM2 არის 12,1″ უქულერო პანელური კომპიუტერი ARM პლატფორმაზე, ოპერატორის პანელებისა და HMI-სთვის. აქვს 1024 × 768 ეკრანი ტევადური (PCAP) სენსორით, Freescale (NXP) i.MX6 ორბირთვიანი 1 GHz პროცესორი, 1 GB მეხსიერება და 64 GB eMMC. წინა პანელი IP65 კლასისაა, ინტერფეისებია 2 × RS-232/422/485, LAN, USB და MicroSD. ოპერაციული სისტემა — Android 4.4.", en: "R12FA3S-GCM2 is a 12.1″ fanless ARM-based panel PC for operator panels and HMI. It has a 1024 × 768 display with capacitive (PCAP) touch, a Freescale (NXP) i.MX6 dual-core 1 GHz processor, 1 GB RAM and 64 GB eMMC. The front panel is IP65; interfaces include 2 × RS-232/422/485, LAN, USB and MicroSD. Operating system: Android 4.4."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ლითონის კორპუსი", en: "Metal chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "პანელში, კედელზე (VESA 75)", en: "Panel, wall (VESA 75)"}}
+      - {name: {ka: "წინა პანელის დაცვის კლასი", en: "Front panel protection"}, value: {ka: "IP65", en: "IP65"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "ეკრანი", en: "Display"}
+    rows:
+      - {name: {ka: "ეკრანის ტიპი", en: "Display type"}, value: {ka: "LCD TFT", en: "LCD TFT"}}
+      - {name: {ka: "დიაგონალი", en: "Diagonal"}, value: {ka: "12,1″", en: "12.1″"}}
+      - {name: {ka: "გარჩევადობა", en: "Resolution"}, value: {ka: "1024 × 768", en: "1024 × 768"}}
+      - {name: {ka: "გვერდების თანაფარდობა", en: "Aspect ratio"}, value: {ka: "4:3", en: "4:3"}}
+      - {name: {ka: "სიკაშკაშე", en: "Brightness"}, value: {ka: "700 cd/m²", en: "700 cd/m²"}}
+      - {name: {ka: "კონტრასტი", en: "Contrast ratio"}, value: {ka: "500:1", en: "500:1"}}
+  - group: {ka: "სენსორული ეკრანი", en: "Touch screen"}
+    rows:
+      - {name: {ka: "სენსორის ტიპი", en: "Touch type"}, value: {ka: "ტევადური (PCAP)", en: "Capacitive (PCAP)"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "NXP i.MX6, ორბირთვიანი", en: "NXP i.MX6, dual-core"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "დაფაზე ჩაშენებული", en: "Onboard"}}
+      - {name: {ka: "მაქსიმალური სიხშირე", en: "Max frequency"}, value: {ka: "1 GHz", en: "1 GHz"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR3", en: "DDR3"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "დაფაზე მირჩილული", en: "Soldered"}}
+      - {name: {ka: "დაყენებული მეხსიერება", en: "Installed memory"}, value: {ka: "1 GB", en: "1 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "დაფაზე ფიქსირებული", en: "Fixed on board"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB 2.0", en: "USB 2.0"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "MicroSD", en: "MicroSD"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "მართვა", en: "Controls"}, value: {ka: "მართვის ღილაკები", en: "Control buttons"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "2 × DB9, RJ45, DC შესასვლელი, MicroSD სლოტი, USB Type-A", en: "2 × DB9, RJ45, DC input, MicroSD slot, USB Type-A"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "12 V", en: "12 V"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "დაყენებული ოპერაციული სისტემა", en: "Installed OS"}, value: {ka: "Android", en: "Android"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "252,4 mm", en: "252.4 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "198 mm", en: "198 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "36,4 mm", en: "36.4 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−10…55 °C", en: "−10…55 °C"}}
+      - {name: {ka: "ვიბრაცია", en: "Vibration"}, value: {ka: "2,18 g rms, XYZ ღერძები, 5–500 Hz", en: "2.18 g rms, XYZ axes, 5–500 Hz"}}
+      - {name: {ka: "დარტყმა", en: "Shock"}, value: {ka: "30 g, 18 ms", en: "30 g, 18 ms"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC", en: "CE, FCC"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "4 kg", en: "4 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "5 kg", en: "5 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/42180/"}

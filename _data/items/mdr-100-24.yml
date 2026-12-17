@@ -1,0 +1,33 @@
+# Product page data: MDR-100-24 (source: ipc2u.com). ka = Georgian, en = English.
+name: "MDR-100-24"
+vendor: "Korenix"
+category: "automation"
+url: "https://ipc2u.com/catalog/mdr-100-24/"
+category_name: {ka: "ინდუსტრიული ავტომატიზაცია", en: "Industrial automation"}
+type: {ka: "სამრეწველო კვების ბლოკი", en: "Industrial power supply"}
+short: {ka: "სამრეწველო კვების ბლოკი DIN-რელსზე: შესავალი 85–264 V AC / 120–370 V DC, გამოსავალი 24 V DC / 4 A.", en: "Industrial DIN-rail power supply: input 85–264 VAC / 120–370 VDC, output 24 VDC / 4 A."}
+images:
+  - "/assets/img/items/mdr-100-24/1.jpg"
+highlights:
+  - {ka: "გამოსავალი 24 V DC, 4 A", en: "24 VDC, 4 A output"}
+  - {ka: "შესავალი 85–264 V AC ან 120–370 V DC", en: "85–264 VAC or 120–370 VDC input"}
+  - {ka: "DIN-რელსზე მონტაჟი", en: "DIN rail mounting"}
+  - {ka: "კომპაქტური: 100 × 90 × 55 mm", en: "Compact: 100 × 90 × 55 mm"}
+description:
+  - {ka: "MDR-100-24 არის კომპაქტური სამრეწველო კვების ბლოკი DIN-რელსზე სამონტაჟოდ. იღებს 85–264 V AC ან 120–370 V DC ძაბვას და იძლევა 24 V DC-ს 4 A-მდე დენით — კონტროლერების, სენსორებისა და ქსელური აპარატურის კვებისთვის.", en: "MDR-100-24 is a compact industrial DIN-rail power supply. It accepts 85–264 VAC or 120–370 VDC and delivers 24 VDC at up to 4 A — for powering controllers, sensors and network equipment."}
+specs:
+  - group: {ka: "ძირითადი მახასიათებლები", en: "Key specifications"}
+    rows:
+      - {name: {ka: "გამომავალი ძაბვა / დენი", en: "Output"}, value: {ka: "24 V DC, 4 A", en: "24 VDC, 4 A"}}
+      - {name: {ka: "შემავალი ძაბვა", en: "Input voltage"}, value: {ka: "85–264 V AC / 120–370 V DC", en: "85–264 VAC / 120–370 VDC"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "DIN-რელსზე", en: "DIN rail"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "100 mm", en: "100 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "55 mm", en: "55 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "90 mm", en: "90 mm"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "0,52 kg", en: "0.52 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "0,8 kg", en: "0.8 kg"}}
+files:

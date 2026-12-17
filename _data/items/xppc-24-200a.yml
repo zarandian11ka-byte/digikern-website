@@ -1,0 +1,121 @@
+# Product page data: XPPC-24-200A (source: ipc2u.com). ka = Georgian, en = English.
+name: "XPPC-24-200A"
+vendor: "NEXCOM"
+category: "industrial-pc"
+url: "https://ipc2u.com/catalog/xppc-24-200a/"
+category_name: {ka: "სამრეწველო კომპიუტერები", en: "Industrial PCs"}
+type: {ka: "პანელური კომპიუტერი", en: "Panel PC"}
+short: {ka: "23,8″ უქულერო პანელური კომპიუტერი: 1920 × 1080, 350 cd/m², ოპტიკური შეწებება, PCAP სენსორი, Intel Core i5/i3 (11 თაობა), 32 GB-მდე DDR4, HDMI, DP, 2 × GbE, 1 × RS-232/422/485, 4 × USB 3.0, 2 × M.2, 0…50 °C.", en: "23.8″ fanless panel PC: 1920 × 1080, 350 cd/m², optical bonding, PCAP touch, Intel 11th Gen Core i5/i3, up to 32 GB DDR4, HDMI, DP, 2 × GbE, 1 × RS-232/422/485, 4 × USB 3.0, 2 × M.2, 0…50 °C."}
+images:
+  - "/assets/img/items/xppc-24-200a/1.jpg"
+  - "/assets/img/items/xppc-24-200a/2.jpg"
+  - "/assets/img/items/xppc-24-200a/3.jpg"
+  - "/assets/img/items/xppc-24-200a/4.jpg"
+  - "/assets/img/items/xppc-24-200a/5.jpg"
+  - "/assets/img/items/xppc-24-200a/6.jpg"
+highlights:
+  - {ka: "23,8″ Full HD ეკრანი, 350 cd/m², ოპტიკური შეწებება", en: "23.8″ Full HD display, 350 cd/m², optical bonding"}
+  - {ka: "ტევადური (PCAP) სენსორი, წინა პანელი IP65", en: "Capacitive (PCAP) touch, IP65 front panel"}
+  - {ka: "Intel Core i5-1145G7E ან i3-1115G4E (11 თაობა)", en: "Intel Core i5-1145G7E or i3-1115G4E (11th Gen)"}
+  - {ka: "32 GB-მდე DDR4, M.2 2280 M-Key + M.2 2230 E-Key", en: "Up to 32 GB DDR4, M.2 2280 M-Key + M.2 2230 E-Key"}
+  - {ka: "უქულერო, პანელში ან კედელზე (VESA 100) მონტაჟი", en: "Fanless, panel or wall (VESA 100) mounting"}
+description:
+  - {ka: "XPPC-24-200A არის 23,8″ უქულერო სამრეწველო პანელური კომპიუტერი Full HD (1920 × 1080) ეკრანით, 350 cd/m² სიკაშკაშით, ოპტიკური შეწებებითა და ტევადური (PCAP) სენსორით. მუშაობს Intel Core i5/i3 (11 თაობა) პროცესორზე, იღებს 32 GB-მდე DDR4 მეხსიერებას და აქვს HDMI, DisplayPort, 2 გიგაბიტიანი LAN, 1 × RS-232/422/485, 4 × USB 3.0, M.2 2280 M-Key და M.2 2230 E-Key სლოტები და აუდიო. კვება — 19 V DC ადაპტერით, სამუშაო ტემპერატურა 0…50 °C.", en: "XPPC-24-200A is a 23.8″ fanless industrial panel PC with a Full HD (1920 × 1080) display, 350 cd/m² brightness, optical bonding and capacitive (PCAP) touch. It runs on an Intel 11th Gen Core i5/i3, takes up to 32 GB DDR4 and offers HDMI, DisplayPort, 2 × Gigabit LAN, 1 × RS-232/422/485, 4 × USB 3.0, M.2 2280 M-Key and M.2 2230 E-Key slots and audio. Power: 19 VDC with adapter; operating temperature 0…50 °C."}
+configs:
+  - {name: "XPPC-24-200A-i3", ka: "Intel Core i3-1115G4E პროცესორით.", en: "With Intel Core i3-1115G4E."}
+  - {name: "XPPC-24-200A-i5", ka: "Intel Core i5-1145G7E პროცესორით (სტანდარტული კონფიგურაცია).", en: "With Intel Core i5-1145G7E (standard configuration)."}
+specs:
+  - group: {ka: "კონსტრუქცია", en: "Construction"}
+    rows:
+      - {name: {ka: "კორპუსი", en: "Chassis"}, value: {ka: "ღია ჩარჩო, ალუმინის კორპუსი", en: "Open frame, aluminium chassis"}}
+      - {name: {ka: "მონტაჟი", en: "Mounting"}, value: {ka: "პანელში, კედელზე (VESA 100)", en: "Panel, wall (VESA 100)"}}
+      - {name: {ka: "წინა პანელის დაცვის კლასი", en: "Front panel protection"}, value: {ka: "IP65", en: "IP65"}}
+      - {name: {ka: "გაგრილება", en: "Cooling"}, value: {ka: "უქულერო", en: "Fanless"}}
+  - group: {ka: "ეკრანი", en: "Display"}
+    rows:
+      - {name: {ka: "ეკრანის ტიპი", en: "Display type"}, value: {ka: "LCD", en: "LCD"}}
+      - {name: {ka: "დიაგონალი", en: "Diagonal"}, value: {ka: "23,8″", en: "23.8″"}}
+      - {name: {ka: "გარჩევადობა", en: "Resolution"}, value: {ka: "1920 × 1080", en: "1920 × 1080"}}
+      - {name: {ka: "გვერდების თანაფარდობა", en: "Aspect ratio"}, value: {ka: "16:9", en: "16:9"}}
+      - {name: {ka: "სიკაშკაშე", en: "Brightness"}, value: {ka: "350 cd/m²", en: "350 cd/m²"}}
+      - {name: {ka: "კონტრასტი", en: "Contrast ratio"}, value: {ka: "1000:1", en: "1000:1"}}
+      - {name: {ka: "ვიდეოშესასვლელი", en: "Video input"}, value: {ka: "HDMI", en: "HDMI"}}
+  - group: {ka: "სენსორული ეკრანი", en: "Touch screen"}
+    rows:
+      - {name: {ka: "სენსორის ტიპი", en: "Touch type"}, value: {ka: "ტევადური (PCAP)", en: "Capacitive (PCAP)"}}
+  - group: {ka: "პროცესორი", en: "CPU"}
+    rows:
+      - {name: {ka: "თაობა / ოჯახი", en: "Generation / family"}, value: {ka: "Tiger Lake", en: "Tiger Lake"}}
+      - {name: {ka: "პროცესორი", en: "Processor"}, value: {ka: "Intel Core i5-1145G7E ან Intel Core i3-1115G4E", en: "Intel Core i5-1145G7E or Intel Core i3-1115G4E"}}
+      - {name: {ka: "სოკეტი", en: "Socket"}, value: {ka: "FCBGA 1449", en: "FCBGA 1449"}}
+      - {name: {ka: "მხარდაჭერილი პროცესორები", en: "Supported CPUs"}, value: {ka: "Core i3, Core i5", en: "Core i3, Core i5"}}
+  - group: {ka: "ჩიპსეტი", en: "Chipset"}
+    rows:
+      - {name: {ka: "ჩიპსეტი", en: "Chipset"}, value: {ka: "Intel SoC", en: "Intel SoC"}}
+  - group: {ka: "მეხსიერება", en: "Memory"}
+    rows:
+      - {name: {ka: "ტიპი", en: "Type"}, value: {ka: "DDR4", en: "DDR4"}}
+      - {name: {ka: "სლოტი", en: "Slot"}, value: {ka: "1 × SODIMM", en: "1 × SODIMM"}}
+      - {name: {ka: "ECC", en: "ECC"}, value: {ka: "არა", en: "No"}}
+      - {name: {ka: "მაქსიმალური მოცულობა", en: "Maximum memory"}, value: {ka: "32 GB", en: "32 GB"}}
+      - {name: {ka: "დაყენება", en: "Installation"}, value: {ka: "მოსახსნელი", en: "Removable"}}
+  - group: {ka: "გრაფიკა", en: "Graphics"}
+    rows:
+      - {name: {ka: "გრაფიკული კონტროლერი", en: "Graphics controller"}, value: {ka: "პროცესორში ჩაშენებული: Intel Iris Xe Graphics, Intel UHD Graphics", en: "Integrated in CPU: Intel Iris Xe Graphics, Intel UHD Graphics"}}
+  - group: {ka: "ეთერნეტი", en: "Ethernet"}
+    rows:
+      - {name: {ka: "ეთერნეტ პორტები სულ", en: "Ethernet ports total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "10/100/1000 Mbit/s", en: "10/100/1000 Mbit/s"}, value: {ka: "2", en: "2"}}
+  - group: {ka: "ინტერფეისები", en: "Interfaces"}
+    rows:
+      - {name: {ka: "COM პორტები სულ", en: "COM total"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "RS-232/422/485", en: "RS-232/422/485"}, value: {ka: "1", en: "1"}}
+      - {name: {ka: "USB სულ", en: "USB total"}, value: {ka: "4", en: "4"}}
+      - {name: {ka: "USB 3.x", en: "USB 3.x"}, value: {ka: "4", en: "4"}}
+  - group: {ka: "დისკის ინტერფეისები", en: "Drive interfaces"}
+    rows:
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "1", en: "1"}}
+  - group: {ka: "გაფართოების სლოტები", en: "Expansion slots"}
+    rows:
+      - {name: {ka: "სულ", en: "Total"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "M.2", en: "M.2"}, value: {ka: "2", en: "2"}}
+      - {name: {ka: "M.2 ფორმ-ფაქტორი", en: "M.2 form factor"}, value: {ka: "2280 M-Key, 2230 E-Key", en: "2280 M-Key, 2230 E-Key"}}
+  - group: {ka: "ინდიკატორები და მართვა", en: "LEDs and controls"}
+    rows:
+      - {name: {ka: "ინდიკატორი", en: "LED"}, value: {ka: "კვების ინდიკატორი", en: "Power LED"}}
+      - {name: {ka: "მართვა", en: "Controls"}, value: {ka: "ჩართვა/გამორთვა", en: "On/Off"}}
+  - group: {ka: "კონექტორები", en: "Connectors"}
+    rows:
+      - {name: {ka: "კონექტორები", en: "Connectors"}, value: {ka: "DB9, HDMI, 2 × RJ45, 4 × USB, ხაზოვანი გამოსასვლელი, DC შესასვლელი, DisplayPort", en: "DB9, HDMI, 2 × RJ45, 4 × USB, line out, DC input, DisplayPort"}}
+  - group: {ka: "კვება", en: "Power input"}
+    rows:
+      - {name: {ka: "შემავალი ძაბვა (DC)", en: "Input voltage (DC)"}, value: {ka: "12 V", en: "12 V"}}
+  - group: {ka: "კვების ბლოკი", en: "Power supply"}
+    rows:
+      - {name: {ka: "კვების ბლოკის ტიპი", en: "Power supply type"}, value: {ka: "გარე AC/DC ადაპტერი", en: "External AC/DC adapter"}}
+      - {name: {ka: "სიმძლავრე", en: "Output power"}, value: {ka: "96 W", en: "96 W"}}
+      - {name: {ka: "შემავალი ძაბვა (AC)", en: "AC input voltage"}, value: {ka: "100–240 V", en: "100–240 V"}}
+  - group: {ka: "პროგრამული უზრუნველყოფა", en: "Software"}
+    rows:
+      - {name: {ka: "თავსებადი ოპერაციული სისტემები", en: "Compatible OS"}, value: {ka: "Linux, Windows 10", en: "Linux, Windows 10"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "557 mm", en: "557 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "336,7 mm", en: "336.7 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "55 mm", en: "55 mm"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "0…50 °C", en: "0…50 °C"}}
+      - {name: {ka: "ტენიანობა", en: "Humidity"}, value: {ka: "10-90%", en: "10-90%"}}
+      - {name: {ka: "ვიბრაცია", en: "Vibration"}, value: {ka: "IEC 68-2-64: 2 G (სინუსოიდური), 5–500 Hz, 1 სთ/ღერძი; 2,2 Grms (შემთხვევითი), 5–500 Hz, 0,5 სთ/ღერძი (გამორთულ მდგომარეობაში)", en: "IEC 68-2-64: 2 G sine, 5–500 Hz, 1 h/axis; 2.2 Grms random, 5–500 Hz, 0.5 h/axis (non-operating)"}}
+      - {name: {ka: "დარტყმა", en: "Shock"}, value: {ka: "IEC 68-2-27: 20 g პიკური აჩქარება, 11 ms", en: "IEC 68-2-27: 20 g peak acceleration, 11 ms"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "სერტიფიკატები", en: "Certifications"}, value: {ka: "CE, FCC Class A", en: "CE, FCC Class A"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "5,8 kg", en: "5.8 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "7,85 kg", en: "7.85 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/80197/"}
+  - {ka: "მომხმარებლის სახელმძღვანელო, 02/2024 (PDF, ინგლისურად)", en: "User manual, 02/2024 (PDF)", url: "https://ipc2u.com/product-file/88538/"}

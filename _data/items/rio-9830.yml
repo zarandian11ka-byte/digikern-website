@@ -1,0 +1,42 @@
+# Product page data: RIO-9830 (source: ipc2u.com). ka = Georgian, en = English.
+name: "RIO-9830"
+vendor: "ICP DAS"
+category: "communication"
+url: "https://ipc2u.com/catalog/rio-9830/"
+category_name: {ka: "სამრეწველო კავშირი", en: "Industrial communication"}
+type: {ka: "განაწილებული შეტანა-გამოტანის სისტემა", en: "Distributed I/O system"}
+short: {ka: "რეზერვირებული განაწილებული შეტანა-გამოტანის სისტემა Modbus TCP სერვერით: 8 გაფართოების სლოტი, კომპლექტში 2 × RPM-D24 და 2 × RCM-MTCP, კვება 24 V DC, რეზერვირებული კვება, −25…70 °C.", en: "Redundant distributed I/O system with Modbus TCP server: 8 expansion slots, includes 2 × RPM-D24 and 2 × RCM-MTCP, 24 VDC, redundant power, −25…70 °C."}
+images:
+  - "/assets/img/items/rio-9830/1.jpg"
+  - "/assets/img/items/rio-9830/2.jpg"
+  - "/assets/img/items/rio-9830/3.jpg"
+  - "/assets/img/items/rio-9830/4.jpg"
+highlights:
+  - {ka: "რეზერვირებული კვება და საკომუნიკაციო მოდულები", en: "Redundant power and communication modules"}
+  - {ka: "Modbus TCP სერვერი", en: "Modbus TCP server"}
+  - {ka: "8 სლოტი შეტანა-გამოტანის მოდულებისთვის", en: "8 slots for I/O modules"}
+  - {ka: "−25…70 °C", en: "−25…70 °C"}
+description:
+  - {ka: "RIO-9830 არის რეზერვირებული განაწილებული შეტანა-გამოტანის სისტემა კრიტიკული პროცესებისთვის: კომპლექტში შედის ორი კვების მოდული (RPM-D24) და ორი Modbus TCP საკომუნიკაციო მოდული (RCM-MTCP), ამიტომ ერთის მწყობრიდან გამოსვლისას სისტემა მუშაობას აგრძელებს. აქვს 8 სლოტი შეტანა-გამოტანის მოდულებისთვის, კვება — 24 V DC, სამუშაო ტემპერატურა −25…70 °C.", en: "RIO-9830 is a redundant distributed I/O system for critical processes: it includes two power modules (RPM-D24) and two Modbus TCP communication modules (RCM-MTCP), so the system keeps running if one fails. It has 8 slots for I/O modules, 24 VDC power and an operating temperature of −25…70 °C."}
+specs:
+  - group: {ka: "გაფართოების მოდულები", en: "Expansion modules"}
+    rows:
+      - {name: {ka: "სლოტების რაოდენობა", en: "Number of slots"}, value: {ka: "8", en: "8"}}
+  - group: {ka: "სამუშაო პირობები", en: "Operating conditions"}
+    rows:
+      - {name: {ka: "სამუშაო ტემპერატურა", en: "Operating temperature"}, value: {ka: "−25…70 °C", en: "−25…70 °C"}}
+      - {name: {ka: "ტენიანობა", en: "Humidity"}, value: {ka: "5-95%", en: "5-95%"}}
+  - group: {ka: "ზომები", en: "Dimensions"}
+    rows:
+      - {name: {ka: "სიგანე", en: "Width"}, value: {ka: "133 mm", en: "133 mm"}}
+      - {name: {ka: "სიღრმე", en: "Depth"}, value: {ka: "396 mm", en: "396 mm"}}
+      - {name: {ka: "სიმაღლე", en: "Height"}, value: {ka: "151 mm", en: "151 mm"}}
+  - group: {ka: "სტანდარტები და სერტიფიკატები", en: "Standards and certifications"}
+    rows:
+      - {name: {ka: "ელექტრომაგნიტური მდგრადობა (EMS)", en: "EMS"}, value: {ka: "IEC 61000-4-2, IEC 61000-4-4", en: "IEC 61000-4-2, IEC 61000-4-4"}}
+  - group: {ka: "წონა", en: "Weight"}
+    rows:
+      - {name: {ka: "ნეტო", en: "Net weight"}, value: {ka: "2 kg", en: "2 kg"}}
+      - {name: {ka: "ბრუტო", en: "Gross weight"}, value: {ka: "3 kg", en: "3 kg"}}
+files:
+  - {ka: "მონაცემთა ფურცელი (PDF, ინგლისურად)", en: "Datasheet (PDF)", url: "https://ipc2u.com/product-file/90136/"}
